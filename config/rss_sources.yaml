@@ -1,0 +1,4 @@
+# Add only verified RSS/Atom subscription URLs, not ordinary web pages.
+# Each source needs: name, url, enabled (true/false), category.
+# No RSS URLs have been provided; do not invent or enable example sources.
+sources: []
