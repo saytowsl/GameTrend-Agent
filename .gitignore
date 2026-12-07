@@ -48,6 +48,8 @@ data/*
 *.sqlite3-*
 *.log
 logs/
+# Local documentation and acceptance artifacts are not published
+/docs/
 node_modules/
 playwright-report/
 test-results/

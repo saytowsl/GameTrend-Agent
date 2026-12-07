@@ -9,21 +9,9 @@
 
 从 Steam / RSS 获取游戏资讯，将资讯、社区内容统一存入 SQLite，再通过热点聚合、信息价值评分和有证据约束的单 Agent，形成可追溯的分析与运营建议。
 
-[功能与页面](#功能与页面) · [快速启动](#快速启动) · [Agent 工作流](#agent-工作流) · [测试与评测](#测试与评测) · [可改进的地方](#可改进的地方) · [开发参考](docs/DEVELOPMENT_GUIDE.md)
+[功能与页面](#功能与页面) · [快速启动](#快速启动) · [Agent 工作流](#agent-工作流) · [测试与评测](#测试与评测) · [可改进的地方](#可改进的地方)
 
 > 本项目处于持续开发和验收阶段。资讯数量不等于玩家热度，模拟讨论不代表真实玩家需求，运营建议不代表已取得增长效果。真实 LLM 的多轮在线能力仍需独立验收。
-
-## 界面预览
-
-深色背景、荧光绿色强调色，围绕任务执行、证据和报告组织信息。
-
-![Agent 对话工作区](docs/test-evidence/agent-ui-2026-12-07/release/01-workspace-1440.png)
-
-![实际任务状态与执行摘要](docs/test-evidence/agent-ui-2026-12-07/release/02-execution-1440.png)
-
-以上为本地实际页面截图。第二张来自真实 SQLite 资料上的 Rule 任务；缺少真实评论时保持“部分完成”，没有将规则结果标成真实 LLM 输出。
-
-[查看证据中心](docs/test-evidence/agent-ui-2026-12-07/release/03-evidence-1440.png) · [查看工具时间线](docs/test-evidence/agent-ui-2026-12-07/release/07-tool-timeline-1440.png) · [查看空证据状态](docs/test-evidence/agent-ui-2026-12-07/release/08-empty-evidence-1280.png)
 
 ## 功能与页面
 
@@ -79,7 +67,7 @@ python -m streamlit run app.py
 
 环境变量优先于 `.env`。修改后重启服务，页面中打开模型开关并提交任务才会调用。缺少配置、认证失败、限流、超时、非法 JSON 和证据校验失败都会明确报告；Agent 不以规则内容冒充模型成功。
 
-`.env`、密钥文件、SQLite 数据库、日志和虚拟环境由 `.gitignore` 排除；`.env.example` 只保留空密钥模板。完整配置表见 [开发参考](docs/DEVELOPMENT_GUIDE.md#配置)。
+`.env`、密钥文件、SQLite 数据库、日志和虚拟环境由 `.gitignore` 排除；`.env.example` 只保留空密钥模板。其他配置项可查阅 `.env.example` 与 `config.py`。
 
 ## Agent 工作流
 
@@ -134,9 +122,7 @@ python -B -m tests.agent_evaluation.run --mode rules --output /tmp/agent-eval/ru
 python -B -m tests.agent_evaluation.run --mode mock --output /tmp/agent-eval/mock
 ```
 
-40 条人工定义任务、独立评分器和失败轨迹均保留。优化后规则32/32、Mock40/40符合相应固定预期，包含数据不足、澄清和安全拒绝；不能解释为真实 LLM 任务完成率100%。历史四条在线任务仍存在失败，尚未对优化后版本完成新的在线验收。
-
-[固定评测集](docs/AGENT_EVALUATION_DATASET.md) · [评测对照](docs/AGENT_EVALUATION_COMPARISON.md) · [真实 LLM 验收记录](docs/AGENT_REAL_LLM_ACCEPTANCE_REPORT.md) · [完整测试报告](docs/TEST_REPORT.md)
+仓库保留 40 条人工定义任务与独立评分器，位于 `tests/agent_evaluation/`；运行后将轨迹写入指定输出目录。优化后规则32/32、Mock40/40符合相应固定预期，包含数据不足、澄清和安全拒绝；不能解释为真实 LLM 任务完成率100%。历史四条在线任务仍存在失败，尚未对优化后版本完成新的在线验收。历史验收文档与轨迹仅在本地保留，不随本仓库发布；`historical-live` 追溯模式需要这些本地资料。
 
 ## 可改进的地方
 
@@ -150,7 +136,7 @@ python -B -m tests.agent_evaluation.run --mode mock --output /tmp/agent-eval/moc
 | P2 | 执行与持久化 | 增加阶段事件、可取消后台任务和可追溯报告存档；当前结果主要保留在会话中 |
 | P2 | 部署与质量工程 | 建立CI、多Python版本验证、全局任务控制、正式迁移和多用户访问方案 |
 
-这些是后续路线，不代表已实现。[详细改进计划与验收建议](docs/ROADMAP.md)
+这些是后续路线，不代表已实现。
 
 ## 项目结构与文档
 
@@ -164,11 +150,7 @@ GameTrend-Agent/
 ├── agents/ / tools/        # 单Agent、注册工具与证据执行
 ├── ui_pages/               # 各业务页面与Agent展示适配
 ├── tests/                  # 单元/集成测试、固定能力评测
-├── docs/                   # 开发参考、验收、路线图与截图
 └── data/                   # 本地运行数据，不提交数据库
 ```
 
-- [开发与接口参考](docs/DEVELOPMENT_GUIDE.md)：完整配置、采集、Python接口与评分说明。
-- [Agent 专项优化](docs/AGENT_OPTIMIZATION_REPORT.md)：根因、修复与尚未解决的问题。
-- [Agent UI/UX 报告](docs/AGENT_UI_UX_OPTIMIZATION_REPORT.md)：字段依赖、状态映射、实际截图和展示边界。
 - [AI 使用说明](AI_USAGE.md)：辅助开发与数据真实性约定。
