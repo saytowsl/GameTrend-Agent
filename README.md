@@ -5,7 +5,6 @@
 ![Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/UI-Streamlit-FF4B4B?logo=streamlit&logoColor=white)
 ![SQLite](https://img.shields.io/badge/Storage-SQLite-003B57?logo=sqlite&logoColor=white)
-![Tests](https://img.shields.io/badge/Tests-719%20passed-76B900)
 
 从 Steam / RSS 获取游戏资讯，将资讯、社区内容统一存入 SQLite，再通过热点聚合、信息价值评分和有证据约束的单 Agent，形成可追溯的分析与运营建议。
 
@@ -114,15 +113,7 @@ flowchart LR
 
 最近完整回归记录：**719 passed**（2026-12-07），包含临时 SQLite、采集器离线响应、Agent、证据边界和 Streamlit 页面测试。该数字是验收快照，不是自动更新的 CI 状态。
 
-```bash
-python -B -m pytest -q -p no:cacheprovider --tb=short
-
-# 同一固定集：规则32条适用任务；Mock40条，分别统计
-python -B -m tests.agent_evaluation.run --mode rules --output /tmp/agent-eval/rules
-python -B -m tests.agent_evaluation.run --mode mock --output /tmp/agent-eval/mock
-```
-
-仓库保留 40 条人工定义任务与独立评分器，位于 `tests/agent_evaluation/`；运行后将轨迹写入指定输出目录。优化后规则32/32、Mock40/40符合相应固定预期，包含数据不足、澄清和安全拒绝；不能解释为真实 LLM 任务完成率100%。历史四条在线任务仍存在失败，尚未对优化后版本完成新的在线验收。历史验收文档与轨迹仅在本地保留，不随本仓库发布；`historical-live` 追溯模式需要这些本地资料。
+测试代码、40 条人工定义任务、独立评分器及历史验收资料仅在本地保留，不随当前仓库版本发布，因此从本仓库克隆后无法直接复现这些历史测试。优化后规则32/32、Mock40/40符合相应固定预期，包含数据不足、澄清和安全拒绝；不能解释为真实 LLM 任务完成率100%。历史四条在线任务仍存在失败，尚未对优化后版本完成新的在线验收。
 
 ## 可改进的地方
 
@@ -149,7 +140,6 @@ GameTrend-Agent/
 ├── analyzers/              # 事件、相关性、评分与结构化分析
 ├── agents/ / tools/        # 单Agent、注册工具与证据执行
 ├── ui_pages/               # 各业务页面与Agent展示适配
-├── tests/                  # 单元/集成测试、固定能力评测
 └── data/                   # 本地运行数据，不提交数据库
 ```
 
