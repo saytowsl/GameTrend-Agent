@@ -67,6 +67,12 @@ class Settings(BaseModel):
     def strip_llm_names(cls, value):
         return value.strip() if isinstance(value, str) else value
 
+    @field_validator("llm_api_key", mode="before")
+    @classmethod
+    def normalize_llm_key(cls, value):
+        # Normalize configuration input without unwrapping SecretStr or logging it.
+        return (value.strip() or None) if isinstance(value, str) else value
+
     @field_validator("database_path", "rss_sources_path", mode="before")
     @classmethod
     def resolve_database_path(cls, value: str | Path) -> Path:

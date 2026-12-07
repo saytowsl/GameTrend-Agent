@@ -19,11 +19,14 @@ from services.dashboard_service import (
     CHANNEL_COLORS, DISPLAY_TIMEZONE, filter_records, latest_collection_time,
     load_collection_reports, load_dashboard_data, safe_text, safe_url, source_counts,
 )
+from ui_pages import agent, growth, hotspots, insights, trends
+from ui_pages.common import reset_analysis_results
 
 logger = logging.getLogger(__name__)
 PROJECT_NAME = "GameTrend Agent——游戏热点监测与 AI 分析系统"
 PAGES = {"首页概览": "overview", "热点资讯列表": "news", "Steam 游戏动态": "steam",
-         "社区讨论": "community", "采集管理": "collect"}
+         "社区讨论": "community", "采集管理": "collect", "热点排行榜": "hotspots",
+         "热点趋势分析": "trends", "玩家洞察": "insights", "增长创意中心": "growth", "Agent 对话工作区": "agent"}
 SENTIMENTS = {"positive": "正向", "neutral": "中性", "negative": "负向"}
 STATUS_LABELS = {"success": "成功", "partial_failure": "部分失败", "failed": "失败", "skipped": "已跳过"}
 
@@ -451,13 +454,15 @@ def main() -> None:
         st.markdown("**SQLite 数据工作区**")
         st.caption(f"{len(frame):,} 条记录 · {int(frame['is_mock'].sum()):,} 条明确标记为模拟")
         if st.button("刷新数据", key="refresh_dashboard", width="stretch"):
+            reset_analysis_results()
             st.rerun()
         st.caption("真实资讯与模拟演示分开展示。\n\n全部时间使用上海时区 UTC+8。")
     a, b = st.columns([4, 1])
     a.markdown('<div class="eyebrow">GAMING INTELLIGENCE / LOCAL WORKSPACE</div>', unsafe_allow_html=True)
     b.markdown('<div class="connection"><span>●</span> SQLITE · 已连接</div>', unsafe_allow_html=True)
-    st.title(PROJECT_NAME)
-    st.caption("聚合 Steam 与 RSS 资讯，查看游戏动态，管理可追溯的采集任务。")
+    if page != "Agent 对话工作区":
+        st.title(PROJECT_NAME)
+        st.caption("游戏热点监测与增长洞察工作台 · 真实资讯、模拟演示与效果假设明确区分。")
     st.header(page)
     if page == "首页概览":
         render_overview(frame, reports, rss_config, settings)
@@ -467,8 +472,17 @@ def main() -> None:
         render_steam(frame, settings)
     elif page == "社区讨论":
         render_community(frame, settings)
-    else:
+    elif page == "采集管理":
         render_collection(engine, reports, rss_config, settings)
+    else:
+        renderer = {"热点排行榜": hotspots.render, "热点趋势分析": trends.render,
+                    "玩家洞察": insights.render, "增长创意中心": growth.render,
+                    "Agent 对话工作区": agent.render}[page]
+        try:
+            renderer(frame, settings, engine)
+        except Exception as error:
+            logger.error("Workbench page failed: %s", type(error).__name__)
+            st.error("当前工作台页面暂时不可用，请刷新或调整筛选；原始异常和凭据不会显示。")
 
 
 if __name__ == "__main__":

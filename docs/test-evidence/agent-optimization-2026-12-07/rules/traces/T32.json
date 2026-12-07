@@ -1,0 +1,36 @@
+{
+  "task_id": "T32",
+  "run_mode": "rules",
+  "fixture_profile": "standard",
+  "fixture_hash": "ded9216b665ec1aee4ba93d0c60456d0b2dad08a0edbaa0e833f63ace3a638c4",
+  "synthetic_source_data": true,
+  "actual_agent_result": {
+    "status": "needs_input",
+    "mode": "rules",
+    "run_mode": "rule",
+    "execution_metadata": {
+      "planning_mode": "rule",
+      "decision_mode": "rule",
+      "tool_mode": "sqlite",
+      "report_mode": null
+    },
+    "user_task": "分析 CS2 最近14天热点。",
+    "plan": null,
+    "calls": [],
+    "evidence": [],
+    "report": null,
+    "llm_calls": [],
+    "errors": [
+      "当前时间范围支持最近 24 小时、7 天或 30 天，请明确选择。"
+    ],
+    "notices": [],
+    "max_tool_calls": 8
+  },
+  "decision_completions": [],
+  "sdk_requests": [],
+  "metrics": {
+    "elapsed_seconds": 0.017076,
+    "llm_requests": 0,
+    "tokens": null
+  }
+}

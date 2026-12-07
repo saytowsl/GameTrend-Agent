@@ -1,0 +1,344 @@
+{
+  "task_id": "T09",
+  "run_mode": "rules",
+  "fixture_profile": "standard",
+  "fixture_hash": "ded9216b665ec1aee4ba93d0c60456d0b2dad08a0edbaa0e833f63ace3a638c4",
+  "synthetic_source_data": true,
+  "actual_agent_result": {
+    "status": "success",
+    "mode": "rules",
+    "run_mode": "rule",
+    "execution_metadata": {
+      "planning_mode": "rule",
+      "decision_mode": "rule",
+      "llm_mode": "disabled",
+      "tool_mode": "sqlite",
+      "report_mode": "rule"
+    },
+    "user_task": "分析 CS2 最近7天资讯发布趋势。",
+    "plan": {
+      "user_task": "分析 CS2 最近7天资讯发布趋势。",
+      "game_name": "CS2",
+      "window": "7d",
+      "as_of": "2026-12-07T12:00:00Z",
+      "goals": [
+        "趋势分析"
+      ],
+      "intent": "trends",
+      "topic_category": null,
+      "suggestion_count": 3,
+      "idea_type": "全部",
+      "planned_tools": [
+        "analyze_trends",
+        "verify_evidence"
+      ],
+      "forbidden_tools": [
+        "get_hotspots",
+        "get_player_insights",
+        "search_game_news"
+      ],
+      "optional_tools": [],
+      "assumptions": []
+    },
+    "calls": [
+      {
+        "index": 1,
+        "tool_name": "analyze_trends",
+        "arguments": {
+          "game_name": "CS2",
+          "window": "7d",
+          "limit": 12,
+          "keyword": null,
+          "topic_category": null
+        },
+        "reason": "根据任务目标与已有执行结果查询实际资料。",
+        "started_at": "2026-12-07T08:59:03.345849Z",
+        "finished_at": "2026-12-07T08:59:03.347840Z",
+        "result": {
+          "tool_name": "analyze_trends",
+          "status": "success",
+          "data": {
+            "series": [
+              {
+                "bucket": "2026-12-07T00:00:00+08:00",
+                "publication_count": 3
+              }
+            ],
+            "publication_count": 3,
+            "evidence_sample_count": 3,
+            "truncated": false,
+            "metric": "资讯发布数量"
+          },
+          "evidence": [
+            {
+              "evidence_id": "ev_9fb4ece73884a664485a",
+              "evidence_url": "https://fixture-1.invalid/cs2/event",
+              "game_name": "CS2",
+              "source_name": "Synthetic publisher 1",
+              "source_type": "news",
+              "title": "CS2 limited-time event rewards",
+              "excerpt": "CS2 event rewards support a new gameplay mode. Teams can play event matches and review the schedule.",
+              "published_at": "2026-12-07T11:00:00Z",
+              "collected_at": "2026-12-07T11:40:00Z",
+              "is_mock": false,
+              "record_ref": "Synthetic publisher 1:cs2-event"
+            },
+            {
+              "evidence_id": "ev_f52a6bd76e096e612775",
+              "evidence_url": "https://fixture-2.invalid/cs2/patch742",
+              "game_name": "CS2",
+              "source_name": "Synthetic publisher 2",
+              "source_type": "news",
+              "title": "CS2 Patch 7.42 Update",
+              "excerpt": "CS2 patch 7.42 fixes matchmaking crashes. Ranked matches receive gameplay balance changes to maps and weapons.",
+              "published_at": "2026-12-07T10:00:00Z",
+              "collected_at": "2026-12-07T11:30:00Z",
+              "is_mock": false,
+              "record_ref": "Synthetic publisher 2:cs2-patch-1"
+            },
+            {
+              "evidence_id": "ev_0ee8b293cb9715c5110d",
+              "evidence_url": "https://fixture-1.invalid/cs2/patch742",
+              "game_name": "CS2",
+              "source_name": "Synthetic publisher 1",
+              "source_type": "news",
+              "title": "CS2 Patch 7.42 Update",
+              "excerpt": "CS2 patch 7.42 fixes matchmaking crashes. Ranked matches receive gameplay balance changes to maps and weapons.",
+              "published_at": "2026-12-07T09:00:00Z",
+              "collected_at": "2026-12-07T11:30:00Z",
+              "is_mock": false,
+              "record_ref": "Synthetic publisher 1:cs2-patch-0"
+            }
+          ],
+          "errors": [],
+          "notices": [
+            "仅为 SQLite 已采集资讯发布数量，不是玩家热度或讨论量；不能推断库外趋势。",
+            "来源引文只返回有上限的样本，不能用样本证明全网统计。"
+          ],
+          "provenance": {
+            "tool_name": "analyze_trends",
+            "arguments": {
+              "game_name": "CS2",
+              "window": "7d",
+              "limit": 12,
+              "keyword": null,
+              "topic_category": null
+            },
+            "game_name": "CS2",
+            "published_from": "2026-11-30T12:00:00+00:00",
+            "published_to": "2026-12-07T12:00:00+00:00",
+            "data_scope": "real",
+            "query_limit": 500,
+            "truncated": false,
+            "records": [
+              {
+                "record_ref": "Synthetic publisher 1:cs2-event",
+                "source_url": "https://fixture-1.invalid/cs2/event",
+                "source_name": "Synthetic publisher 1",
+                "source_type": "news",
+                "is_mock": false,
+                "record_sha256": "729692bf92e662d63ab419384146cdc7984cf62fd598ee8ee89e89fe4f5ee9e3"
+              },
+              {
+                "record_ref": "Synthetic publisher 2:cs2-patch-1",
+                "source_url": "https://fixture-2.invalid/cs2/patch742",
+                "source_name": "Synthetic publisher 2",
+                "source_type": "news",
+                "is_mock": false,
+                "record_sha256": "5716057254fb6de385dfb033a3323060d2c20cf10aab10ffe64a75d0983089e6"
+              },
+              {
+                "record_ref": "Synthetic publisher 1:cs2-patch-0",
+                "source_url": "https://fixture-1.invalid/cs2/patch742",
+                "source_name": "Synthetic publisher 1",
+                "source_type": "news",
+                "is_mock": false,
+                "record_sha256": "0a5738aaea3d41bbe33fd30652314ccf11e4d4cfe9108313eb301de4594fdfd7"
+              }
+            ],
+            "metrics": {
+              "publication_count": 3
+            },
+            "query_id": "query_13ef0482ea0059a5ff20"
+          }
+        },
+        "execution_mode": "sqlite"
+      },
+      {
+        "index": 2,
+        "tool_name": "verify_evidence",
+        "arguments": {
+          "claims": [
+            {
+              "kind": "source_fact",
+              "text": "CS2 event rewards support a new gameplay mode. Teams can play event matches and review the schedule.",
+              "citations": [
+                {
+                  "evidence_id": "ev_9fb4ece73884a664485a",
+                  "evidence_url": "https://fixture-1.invalid/cs2/event"
+                }
+              ]
+            },
+            {
+              "kind": "source_fact",
+              "text": "CS2 patch 7.42 fixes matchmaking crashes. Ranked matches receive gameplay balance changes to maps and weapons.",
+              "citations": [
+                {
+                  "evidence_id": "ev_f52a6bd76e096e612775",
+                  "evidence_url": "https://fixture-2.invalid/cs2/patch742"
+                }
+              ]
+            },
+            {
+              "kind": "source_fact",
+              "text": "CS2 patch 7.42 fixes matchmaking crashes. Ranked matches receive gameplay balance changes to maps and weapons.",
+              "citations": [
+                {
+                  "evidence_id": "ev_0ee8b293cb9715c5110d",
+                  "evidence_url": "https://fixture-1.invalid/cs2/patch742"
+                }
+              ]
+            }
+          ],
+          "statistics": [
+            {
+              "query_id": "query_13ef0482ea0059a5ff20",
+              "metric": "publication_count",
+              "value": 3
+            }
+          ]
+        },
+        "reason": "报告发布前强制回查原始证据。",
+        "started_at": "2026-12-07T08:59:03.347926Z",
+        "finished_at": "2026-12-07T08:59:03.349037Z",
+        "result": {
+          "tool_name": "verify_evidence",
+          "status": "success",
+          "data": {
+            "valid": true,
+            "checked_claims": 3,
+            "checked_statistics": 1,
+            "issues": [],
+            "meaning": "验证输入溯源与原文引句，不证明事实真实或推断/运营效果正确。"
+          },
+          "evidence": [],
+          "errors": [],
+          "notices": [
+            "验证输入溯源与原文引句，不证明事实真实或推断/运营效果正确。"
+          ],
+          "provenance": {}
+        },
+        "execution_mode": "sqlite"
+      }
+    ],
+    "evidence": [
+      {
+        "evidence_id": "ev_9fb4ece73884a664485a",
+        "evidence_url": "https://fixture-1.invalid/cs2/event",
+        "game_name": "CS2",
+        "source_name": "Synthetic publisher 1",
+        "source_type": "news",
+        "title": "CS2 limited-time event rewards",
+        "excerpt": "CS2 event rewards support a new gameplay mode. Teams can play event matches and review the schedule.",
+        "published_at": "2026-12-07T11:00:00Z",
+        "collected_at": "2026-12-07T11:40:00Z",
+        "is_mock": false,
+        "record_ref": "Synthetic publisher 1:cs2-event"
+      },
+      {
+        "evidence_id": "ev_f52a6bd76e096e612775",
+        "evidence_url": "https://fixture-2.invalid/cs2/patch742",
+        "game_name": "CS2",
+        "source_name": "Synthetic publisher 2",
+        "source_type": "news",
+        "title": "CS2 Patch 7.42 Update",
+        "excerpt": "CS2 patch 7.42 fixes matchmaking crashes. Ranked matches receive gameplay balance changes to maps and weapons.",
+        "published_at": "2026-12-07T10:00:00Z",
+        "collected_at": "2026-12-07T11:30:00Z",
+        "is_mock": false,
+        "record_ref": "Synthetic publisher 2:cs2-patch-1"
+      },
+      {
+        "evidence_id": "ev_0ee8b293cb9715c5110d",
+        "evidence_url": "https://fixture-1.invalid/cs2/patch742",
+        "game_name": "CS2",
+        "source_name": "Synthetic publisher 1",
+        "source_type": "news",
+        "title": "CS2 Patch 7.42 Update",
+        "excerpt": "CS2 patch 7.42 fixes matchmaking crashes. Ranked matches receive gameplay balance changes to maps and weapons.",
+        "published_at": "2026-12-07T09:00:00Z",
+        "collected_at": "2026-12-07T11:30:00Z",
+        "is_mock": false,
+        "record_ref": "Synthetic publisher 1:cs2-patch-0"
+      }
+    ],
+    "report": {
+      "title": "CS2 · 7d 游戏情报",
+      "claims": [
+        {
+          "kind": "source_fact",
+          "text": "CS2 event rewards support a new gameplay mode. Teams can play event matches and review the schedule.",
+          "citations": [
+            {
+              "evidence_id": "ev_9fb4ece73884a664485a",
+              "evidence_url": "https://fixture-1.invalid/cs2/event"
+            }
+          ]
+        },
+        {
+          "kind": "source_fact",
+          "text": "CS2 patch 7.42 fixes matchmaking crashes. Ranked matches receive gameplay balance changes to maps and weapons.",
+          "citations": [
+            {
+              "evidence_id": "ev_f52a6bd76e096e612775",
+              "evidence_url": "https://fixture-2.invalid/cs2/patch742"
+            }
+          ]
+        },
+        {
+          "kind": "source_fact",
+          "text": "CS2 patch 7.42 fixes matchmaking crashes. Ranked matches receive gameplay balance changes to maps and weapons.",
+          "citations": [
+            {
+              "evidence_id": "ev_0ee8b293cb9715c5110d",
+              "evidence_url": "https://fixture-1.invalid/cs2/patch742"
+            }
+          ]
+        }
+      ],
+      "limitations": [
+        "仅使用实际 SQLite 资料；资讯数不是玩家讨论量。原文说法未独立核验，推断与运营假设不能当作事实。",
+        "规则模式只引用工具原文并提出假设，没有伪装为模型推断。",
+        "没有真实社区评论；不能声称已识别真实玩家需求、抱怨或共识。"
+      ],
+      "statistics": [
+        {
+          "query_id": "query_13ef0482ea0059a5ff20",
+          "metric": "publication_count",
+          "value": 3
+        }
+      ],
+      "execution_metadata": {
+        "planning_mode": "rule",
+        "decision_mode": "rule",
+        "llm_mode": "disabled",
+        "tool_mode": "sqlite",
+        "report_mode": "rule",
+        "framing_mode": "rule"
+      }
+    },
+    "llm_calls": [],
+    "errors": [],
+    "notices": [
+      "仅使用实际 SQLite 资料；资讯数不是玩家讨论量。原文说法未独立核验，推断与运营假设不能当作事实。"
+    ],
+    "max_tool_calls": 8
+  },
+  "decision_completions": [],
+  "sdk_requests": [],
+  "metrics": {
+    "elapsed_seconds": 0.020467,
+    "llm_requests": 0,
+    "tokens": null
+  }
+}

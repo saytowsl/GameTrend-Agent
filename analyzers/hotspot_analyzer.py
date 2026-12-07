@@ -360,3 +360,103 @@ def score_evidence_summary(score: HotspotScore) -> dict[str, object]:
         "heat_evidence_sufficient": score.heat_evidence_sufficient,
         "confidence": score.confidence,
     }
+
+
+class ReviewedHotspotScore(BaseModel):
+    """v2 ranking contract. Legacy HotspotScore remains available for existing callers."""
+
+    version: Literal["evidence_v2"] = "evidence_v2"
+    reliability_score: float | None = Field(default=None, ge=0, le=100)
+    trend_score: float | None = Field(default=None, ge=0, le=100)
+    consistency_score: float | None = Field(default=None, ge=0, le=100)
+    relevance_score: float | None = Field(default=None, ge=0, le=100)
+    composite_score: float | None = Field(default=None, ge=0, le=100)
+    information_value_score: float | None = Field(default=None, ge=0, le=100)
+    player_heat_score: float | None = Field(default=None, ge=0, le=100)
+    information_evidence_coverage: float = Field(ge=0, le=1)
+    missing_metrics: list[str]
+    evidence: dict[str, str]
+    weights: HotspotWeights
+    heat_notice: str = "暂无真实热度数据"
+    score_notice: str
+
+
+def assess_hotspot_evidence(
+    items: list[ContentItem], *, legacy: HotspotScore, source_reliability: dict[str, int] | None = None,
+) -> ReviewedHotspotScore:
+    """No zero-fill totals. Information ranking requires an observed source/consistency metric.
+
+    Full S is only returned when all positive-weight dimensions exist. Information score excludes
+    T, and requires all positive-weight R/C/G values; partial scores never rank as full scores.
+    """
+    from analyzers.event_aggregator import content_terms, normalized
+
+    if not items or len({(item.game_name, item.is_mock) for item in items}) != 1:
+        logger.error("Reviewed score requires one game and provenance group")
+        raise ValueError("评分输入必须为同一游戏与真实性的非空组")
+    ratings = get_settings().hotspot_source_reliability if source_reliability is None else source_reliability
+    if any(type(value) is not int or not 0 <= value <= 100 for value in ratings.values()):
+        logger.error("Reviewed score source configuration invalid")
+        raise ValueError("来源评级必须为 0–100 整数")
+    sources = sorted({item.source_name for item in items})
+    R = sum(ratings[name] for name in sources)/len(sources) if all(name in ratings for name in sources) else None
+    R_reason = ("全部来源有明确配置评级，按来源名称去重平均；评级是政策先验，不是事实概率。"
+                if R is not None else "证据不足：至少一个来源没有明确评级，不自动给 Steam 或聚合转载高分。")
+    independent = source_unit_count(items)
+    C = None
+    C_reason = "证据不足：不足两个独立候选来源单元；单一来源或完全转载不等于观点不一致。"
+    if independent >= 2:
+        pairs = []
+        for index, left in enumerate(items):
+            for right in items[index+1:]:
+                if source_unit_count([left, right]) < 2:
+                    continue
+                a, b = content_terms(left.content), content_terms(right.content)
+                if len(a) >= 5 and len(b) >= 5:
+                    pairs.append(len(a & b)/min(len(a), len(b)))
+        if pairs:
+            C = 100 * sum(pairs)/len(pairs)
+            C_reason = (f"{len(pairs)} 对不同候选来源正文主题词重合率的均值×100={C:.2f}；"
+                        "同名来源、保守域名后缀、完整转载归为一单元。这是内容一致性代理，不是事实核验。")
+        else:
+            C_reason = "证据不足：有不同来源但缺少至少五个正文主题词的可比文本。"
+    contributions = []
+    for item in items:
+        topic = classify_topic(item)
+        known = 25 if item.game_name else 0
+        game_in_text = 15 if item.game_name and normalized(item.game_name) in normalized(item.title+" "+item.content) else 0
+        topical = 35 * topic.confidence if topic.topic_category != "其他" else 0
+        impacts = ("matchmaking", "balance", "weapon", "hero", "guide", "tournament", "event", "patch",
+                   "更新", "匹配", "平衡", "攻略", "角色", "赛事", "活动", "反馈", "需求")
+        impact_hits = sum(bool(re.search(r"\b"+re.escape(term)+r"\b", normalized(item.title+" "+item.content)))
+                          if term.isascii() else term in normalized(item.title+" "+item.content) for term in impacts)
+        actionable = 25 * min(impact_hits, 3)/3
+        contributions.append((known, game_in_text, topical, actionable))
+    G = sum(sum(row) for row in contributions)/len(contributions)
+    G_reason = ("逐条计算后等权平均：已知游戏25 + 原文明确提及游戏15 + 非其他主题的规则置信值×35 "
+                "+ 玩家相关操作主题词种类min(k,3)/3×25；不因新闻数或AppID加满分。"
+                f"本组各项均值={[round(sum(row[i] for row in contributions)/len(contributions), 2) for i in range(4)]}。"
+                "该规则未校准，不是玩家需求测量；聚合条数不增加分值。")
+    T = legacy.trend_score
+    weights = legacy.score_evidence.weights
+    values = {"R": R, "T": T, "C": C, "G": G}
+    w = dict(zip(values, (weights.alpha, weights.beta, weights.gamma, weights.delta), strict=True))
+    full = all(values[name] is not None or w[name] == 0 for name in values)
+    S = sum(w[name]*values[name] for name in values if w[name] and values[name] is not None) if full else None
+    information_weight = weights.alpha + weights.gamma + weights.delta
+    coverage = (sum(w[name] for name in ("R", "C", "G") if values[name] is not None)/information_weight
+                if information_weight else 0)
+    information = None
+    if information_weight and all(values[name] is not None or w[name] == 0 for name in ("R", "C", "G")):
+        information = sum(w[name]*values[name] for name in ("R", "C", "G") if w[name])/information_weight
+    heat = T if not items[0].is_mock and legacy.heat_evidence_sufficient else None
+    return ReviewedHotspotScore(reliability_score=R, trend_score=T, consistency_score=C,
+        relevance_score=round(G, 2), composite_score=round(S, 2) if S is not None else None,
+        information_value_score=round(information, 2) if information is not None else None,
+        player_heat_score=heat, information_evidence_coverage=round(coverage, 4),
+        missing_metrics=[name for name, value in values.items() if value is None],
+        evidence={"R": R_reason, "T": legacy.score_evidence.trend, "C": C_reason, "G": G_reason,
+                  "S": "S=αR+βT+γC+δG；正权重维度有缺失则为空，不填零、不重分配权重。",
+                  "information": "信息价值=(αR+γC+δG)/(α+γ+δ)，仅全部正权重信息维度可用时计算。"},
+        weights=weights, heat_notice="真实互动变化指标，不等于独立玩家人数或全社区热度" if heat is not None else "暂无真实热度数据",
+        score_notice="评分证据完整" if information is not None else "信息价值评分证据不足；只展示已知维度，不生成伪完整分数。")

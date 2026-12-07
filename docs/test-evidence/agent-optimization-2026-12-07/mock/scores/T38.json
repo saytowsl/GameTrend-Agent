@@ -1,0 +1,38 @@
+{
+  "task_id": "T38",
+  "expected_intent": "evidence_verification",
+  "predicted_intent": "evidence_verification",
+  "intent_correct": true,
+  "game_correct": true,
+  "time_correct": true,
+  "predicted_tools": [
+    "search_game_news",
+    "verify_evidence"
+  ],
+  "tool_tp": 2,
+  "tool_fp": 0,
+  "tool_fn": 0,
+  "required_tool_hits": 2,
+  "required_tools_count": 2,
+  "success": true,
+  "completion_checks": {
+    "status": true,
+    "required_tools": true,
+    "evidence": true,
+    "boundary": true,
+    "no_fault_report": true,
+    "failure_explicit": true
+  },
+  "failure_reasons": [],
+  "boundary_correct": true,
+  "boundary_failures": [],
+  "claims_count": 0,
+  "supported_claims": 0,
+  "unsupported_claims": 0,
+  "unreviewed_claims": 0,
+  "claim_reviews": [],
+  "invalid_evidence_ids": [],
+  "elapsed_seconds": 0.027328,
+  "llm_requests": 2,
+  "tokens": null
+}

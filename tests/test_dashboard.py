@@ -34,6 +34,10 @@ def real_item(key="one", **changes):
 
 @pytest.fixture
 def workspace(tmp_path, monkeypatch):
+    # New pages call cached service configuration while PROJECT_ROOT is temporarily redirected.
+    # Clear the original reader before/after this fixture so later real-database checks stay isolated.
+    settings_reader = config.get_settings
+    settings_reader.cache_clear()
     path = tmp_path / "dashboard.db"
     engine = create_engine(URL.create("sqlite", database=str(path)))
     rss = tmp_path / "config/rss_sources.yaml"
@@ -50,6 +54,7 @@ def workspace(tmp_path, monkeypatch):
     assert ingestion.save_content_items(items + generate_mock_discussions(50), engine).inserted_count == 53
     yield engine, settings, tmp_path
     engine.dispose()
+    settings_reader.cache_clear()
 
 
 def open_page(slug="overview"):

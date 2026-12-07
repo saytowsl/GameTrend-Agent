@@ -1,0 +1,326 @@
+{
+  "task_id": "T01",
+  "retrospective": true,
+  "original_trace_path": "docs/test-evidence/agent-real-llm-2026-12-07/task_A.json",
+  "original_trace_sha256": "7629222592d6503922599d602bceeb6fbaff61a31fd0995f3359060751c31abe",
+  "actual_agent_result": {
+    "status": "insufficient_data",
+    "mode": "llm",
+    "user_task": "帮我查询 CS2 最近 7 天的重要游戏动态，并列出主要事件及其原始来源。",
+    "plan": {
+      "user_task": "帮我查询 CS2 最近 7 天的重要游戏动态，并列出主要事件及其原始来源。",
+      "game_name": "CS2",
+      "window": "7d",
+      "as_of": "2026-12-07T08:01:28.444005Z",
+      "goals": [
+        "综合情报报告"
+      ],
+      "topic_category": null,
+      "suggestion_count": 3,
+      "idea_type": "全部",
+      "planned_tools": [
+        "search_game_news",
+        "get_hotspots",
+        "analyze_trends",
+        "get_player_insights",
+        "verify_evidence"
+      ],
+      "assumptions": []
+    },
+    "calls": [
+      {
+        "index": 1,
+        "tool_name": "search_game_news",
+        "arguments": {
+          "game_name": "CS2",
+          "window": "7d",
+          "limit": 20
+        },
+        "reason": "先查询 CS2 最近 7 天的真实资讯，获取事件与原始来源。",
+        "started_at": "2026-12-07T08:01:31.082087Z",
+        "finished_at": "2026-12-07T08:01:31.097133Z",
+        "result": {
+          "tool_name": "search_game_news",
+          "status": "insufficient_data",
+          "data": {
+            "items": [],
+            "matched_count": 1,
+            "truncated": false
+          },
+          "evidence": [],
+          "errors": [],
+          "notices": [
+            "真实 SQLite 资讯样本；明确低相关记录仅从本结果排除，未删除原文。",
+            "未返回全部记录或查询截断时，不能据此判断完整网络覆盖。"
+          ]
+        }
+      },
+      {
+        "index": 2,
+        "tool_name": "search_game_news",
+        "arguments": {
+          "game_name": "CS2",
+          "window": "7d",
+          "limit": 15
+        },
+        "reason": "先用实际查询工具获取 CS2 最近 7 天的资讯证据，再决定是否继续查询其他维度。",
+        "started_at": "2026-12-07T08:01:32.618741Z",
+        "finished_at": "2026-12-07T08:01:32.624538Z",
+        "result": {
+          "tool_name": "search_game_news",
+          "status": "insufficient_data",
+          "data": {
+            "items": [],
+            "matched_count": 1,
+            "truncated": false
+          },
+          "evidence": [],
+          "errors": [],
+          "notices": [
+            "真实 SQLite 资讯样本；明确低相关记录仅从本结果排除，未删除原文。",
+            "未返回全部记录或查询截断时，不能据此判断完整网络覆盖。"
+          ]
+        }
+      },
+      {
+        "index": 3,
+        "tool_name": "get_hotspots",
+        "arguments": {
+          "game_name": "CS2",
+          "window": "7d",
+          "limit": 12
+        },
+        "reason": "前两次 search_game_news 均在 7d 窗口返回 insufficient_data 且证据为空，改用 get_hotspots 查询同一游戏与窗口，检查是否存在可引用的热点条目。",
+        "started_at": "2026-12-07T08:01:45.037704Z",
+        "finished_at": "2026-12-07T08:01:45.051083Z",
+        "result": {
+          "tool_name": "get_hotspots",
+          "status": "insufficient_data",
+          "data": {
+            "hotspots": [],
+            "input_count": 1,
+            "excluded_count": 1
+          },
+          "evidence": [],
+          "errors": [],
+          "notices": [
+            "资讯发布数量和来源数量不是玩家讨论量。",
+            "没有真实、同口径的时间序列互动快照时，trend_score=null，热点仅为资讯线索，不构成玩家热度排名。",
+            "模拟数据与真实数据分别计分和排序；模拟互动指标不用于真实热点结论。",
+            "publication_* 仅描述已采集资讯发布量变化，不是完整媒体覆盖、玩家热度或观测连续性证明。",
+            "本轮榜单使用 reviewed_score/evidence_v2；原顶层评分只为旧接口兼容保留，不能解读为当前完整评分。",
+            "关联资讯数不是玩家讨论数；证据不足的评分保持未知。"
+          ]
+        }
+      },
+      {
+        "index": 4,
+        "tool_name": "get_player_insights",
+        "arguments": {
+          "game_name": "CS2",
+          "window": "7d",
+          "limit": 12
+        },
+        "reason": "现有新闻/热点查询均返回证据不足且无任何证据条目；需核实玩家评论数据是否存在，以如实说明限制。",
+        "started_at": "2026-12-07T08:01:48.306068Z",
+        "finished_at": "2026-12-07T08:01:48.309644Z",
+        "result": {
+          "tool_name": "get_player_insights",
+          "status": "insufficient_data",
+          "data": {
+            "comments": [],
+            "sample_count": 0,
+            "analysis_level": "raw_feedback_evidence"
+          },
+          "evidence": [],
+          "errors": [],
+          "notices": [
+            "返回真实原始评论及已有标签，未伪装成已持久化的 LLM 洞察；语义推断由 Agent 明确标记。",
+            "评论样本不等于独立玩家人数或总体需求；没有真实评论时不会用新闻/模拟数据替代。",
+            "已按任务范围读取实际评论。"
+          ]
+        }
+      },
+      {
+        "index": 5,
+        "tool_name": "verify_evidence",
+        "arguments": {
+          "claims": []
+        },
+        "reason": "已有查询均返回数据不足且无证据条目；按流程先用剩余预算回查一次证据库，若仍为空则以空 claims 和限制说明收尾。",
+        "started_at": "2026-12-07T08:01:50.158462Z",
+        "finished_at": "2026-12-07T08:01:50.162636Z",
+        "result": {
+          "tool_name": "verify_evidence",
+          "status": "success",
+          "data": {
+            "valid": true,
+            "checked_claims": 0,
+            "issues": [],
+            "meaning": "验证输入溯源与原文引句，不证明事实真实或推断/运营效果正确。"
+          },
+          "evidence": [],
+          "errors": [],
+          "notices": [
+            "验证输入溯源与原文引句，不证明事实真实或推断/运营效果正确。"
+          ]
+        }
+      },
+      {
+        "index": 6,
+        "tool_name": "verify_evidence",
+        "arguments": {
+          "claims": []
+        },
+        "reason": "报告发布前强制回查原始证据。",
+        "started_at": "2026-12-07T08:01:55.273014Z",
+        "finished_at": "2026-12-07T08:01:55.276814Z",
+        "result": {
+          "tool_name": "verify_evidence",
+          "status": "success",
+          "data": {
+            "valid": true,
+            "checked_claims": 0,
+            "issues": [],
+            "meaning": "验证输入溯源与原文引句，不证明事实真实或推断/运营效果正确。"
+          },
+          "evidence": [],
+          "errors": [],
+          "notices": [
+            "验证输入溯源与原文引句，不证明事实真实或推断/运营效果正确。"
+          ]
+        }
+      }
+    ],
+    "evidence": [],
+    "report": {
+      "title": "CS2 · 7d 游戏情报",
+      "claims": [],
+      "limitations": [
+        "仅使用实际 SQLite 资料；资讯数不是玩家讨论量。原文说法未独立核验，推断与运营假设不能当作事实。",
+        "规则模式只引用工具原文并提出假设，没有伪装为模型推断。",
+        "当前范围没有可用证据，不能给出确定性结论或有依据的运营建议。",
+        "没有真实社区评论；不能声称已识别真实玩家需求、抱怨或共识。",
+        "search_game_news：数据不足。",
+        "search_game_news：数据不足。",
+        "get_hotspots：数据不足。",
+        "get_player_insights：数据不足。",
+        "部分目标未查询对应工具：analyze_trends"
+      ]
+    },
+    "llm_calls": [
+      {
+        "status": "success",
+        "attempted": true,
+        "started_at": "2026-12-07T08:01:28.765383Z",
+        "finished_at": "2026-12-07T08:01:31.080873Z",
+        "evidence_urls": [],
+        "error_code": null,
+        "response_received": true,
+        "validation_issues": [],
+        "task_type": "intelligence_agent",
+        "model": "deepseek-chat",
+        "duration_ms": 2315,
+        "http_status": null,
+        "error_category": null,
+        "retryable": false,
+        "max_attempts": 2
+      },
+      {
+        "status": "success",
+        "attempted": true,
+        "started_at": "2026-12-07T08:01:31.100979Z",
+        "finished_at": "2026-12-07T08:01:32.617196Z",
+        "evidence_urls": [],
+        "error_code": null,
+        "response_received": true,
+        "validation_issues": [],
+        "task_type": "intelligence_agent",
+        "model": "deepseek-chat",
+        "duration_ms": 1516,
+        "http_status": null,
+        "error_category": null,
+        "retryable": false,
+        "max_attempts": 2
+      },
+      {
+        "status": "success",
+        "attempted": true,
+        "started_at": "2026-12-07T08:01:32.628972Z",
+        "finished_at": "2026-12-07T08:01:45.036723Z",
+        "evidence_urls": [],
+        "error_code": null,
+        "response_received": true,
+        "validation_issues": [],
+        "task_type": "intelligence_agent",
+        "model": "deepseek-chat",
+        "duration_ms": 12408,
+        "http_status": null,
+        "error_category": null,
+        "retryable": false,
+        "max_attempts": 2
+      },
+      {
+        "status": "success",
+        "attempted": true,
+        "started_at": "2026-12-07T08:01:45.053153Z",
+        "finished_at": "2026-12-07T08:01:48.304249Z",
+        "evidence_urls": [],
+        "error_code": null,
+        "response_received": true,
+        "validation_issues": [],
+        "task_type": "intelligence_agent",
+        "model": "deepseek-chat",
+        "duration_ms": 3251,
+        "http_status": null,
+        "error_category": null,
+        "retryable": false,
+        "max_attempts": 2
+      },
+      {
+        "status": "success",
+        "attempted": true,
+        "started_at": "2026-12-07T08:01:48.314288Z",
+        "finished_at": "2026-12-07T08:01:50.156974Z",
+        "evidence_urls": [],
+        "error_code": null,
+        "response_received": true,
+        "validation_issues": [],
+        "task_type": "intelligence_agent",
+        "model": "deepseek-chat",
+        "duration_ms": 1843,
+        "http_status": null,
+        "error_category": null,
+        "retryable": false,
+        "max_attempts": 2
+      },
+      {
+        "status": "success",
+        "attempted": true,
+        "started_at": "2026-12-07T08:01:50.167340Z",
+        "finished_at": "2026-12-07T08:01:55.271067Z",
+        "evidence_urls": [],
+        "error_code": null,
+        "response_received": true,
+        "validation_issues": [],
+        "task_type": "intelligence_agent",
+        "model": "deepseek-chat",
+        "duration_ms": 5104,
+        "http_status": null,
+        "error_category": null,
+        "retryable": false,
+        "max_attempts": 2
+      }
+    ],
+    "errors": [],
+    "notices": [
+      "仅使用实际 SQLite 资料；资讯数不是玩家讨论量。原文说法未独立核验，推断与运营假设不能当作事实。"
+    ],
+    "max_tool_calls": 8
+  },
+  "metrics": {
+    "elapsed_seconds": 26.514,
+    "llm_requests": 6,
+    "tokens": 20206
+  }
+}

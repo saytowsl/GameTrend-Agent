@@ -15,7 +15,11 @@ from analyzers.hotspot_analyzer import (
     TopicClassification,
     classify_topic,
     score_hotspot,
+    ReviewedHotspotScore,
+    assess_hotspot_evidence,
 )
+from analyzers.event_aggregator import find_event_associations, series_key
+from analyzers.relevance_analyzer import NewsRelevance, assess_news_relevance
 from services.data_fusion_service import FusionIssue, EventLink, query_fused_data
 from utils.normalizer import ContentItem
 
@@ -55,11 +59,11 @@ class Hotspot(BaseModel):
     source_count: int = Field(ge=1)
     first_seen_at: AwareDatetime
     last_seen_at: AwareDatetime
-    reliability_score: float | None = Field(ge=0, le=100)
+    reliability_score: float | None = Field(ge=0, le=100, description="Legacy v1 compatibility field; use reviewed_score for ranking")
     trend_score: float | None = Field(default=None, ge=0, le=100)
     consistency_score: float | None = Field(default=None, ge=0, le=100)
     relevance_score: float = Field(ge=0, le=100)
-    total_score: float = Field(ge=0, le=100)
+    total_score: float = Field(ge=0, le=100, description="Legacy v1 zero-contribution sum, not the current ranking score")
     evidence_urls: list[str] = Field(default_factory=list)
     is_mock_involved: bool = Field(strict=True)
     confidence: Literal["low", "medium", "high"]
@@ -71,6 +75,16 @@ class Hotspot(BaseModel):
     as_of: AwareDatetime
     classification: TopicClassification
     event_link_status: Literal["single_source", "cross_source_candidate"]
+    reviewed_score: ReviewedHotspotScore | None = None
+    aggregation_confidence: float | None = Field(default=None, ge=0, le=1)
+    aggregation_evidence: list[dict] = Field(default_factory=list)
+    aggregation_scope: str = "single_record"
+    scoring_contract: str = "legacy_v1 compatibility fields; ranking uses reviewed_score evidence_v2"
+    news_relevance: list[NewsRelevance] = Field(default_factory=list)
+    contextual_relevance_score: float | None = Field(default=None, ge=0, le=100)
+    relevance_confidence: float | None = Field(default=None, ge=0, le=1)
+    core_eligible: bool = True
+    relevance_review_required: bool = True
 
     @model_validator(mode="after")
     def validate_provenance(self):
@@ -123,8 +137,8 @@ class HotspotReport(BaseModel):
     @computed_field
     @property
     def ranking_basis(self) -> str:
-        return ("total_score 按配置权重及显式缺失分处理排序；trend_score 是真实互动窗口变化，"
-                "缺少快照时为 null。当前排序不等于玩家热度排名。")
+        return ("优先按证据完整的信息价值评分排列；证据不足时仅按已知社区相关性辅助浏览并明确标记，"
+                "不生成真实热度榜。total_score 等旧字段保留兼容，榜单使用 reviewed_score。")
 
 
 class PublicationWindow(BaseModel):
@@ -186,6 +200,9 @@ def _build_hotspot(items: list[ContentItem], *, window: str, as_of: datetime,
         topic_items, now=as_of, window=WINDOWS[window], is_mock=mock, snapshots=snapshots,
         classification=classification, independent_source_count=len(sources) if event_candidate else 1,
     )
+    reviewed = assess_hotspot_evidence(ordered, legacy=score)
+    relevance = [assess_news_relevance(item) for item in ordered]
+    relevance_scores = [entry.score for entry in relevance if entry.score is not None]
     ids = "\n".join(sorted(_identity(item) for item in items))
     hotspot_id = sha256(ids.encode("utf-8")).hexdigest()[:20]
     title = max(ordered, key=lambda item: (len(item.title), item.published_at)).title
@@ -212,6 +229,13 @@ def _build_hotspot(items: list[ContentItem], *, window: str, as_of: datetime,
         window=window, as_of=as_of,
         classification=classification,
         event_link_status="cross_source_candidate" if event_candidate else "single_source",
+        reviewed_score=reviewed,
+        news_relevance=relevance,
+        contextual_relevance_score=(round(sum(relevance_scores)/len(relevance), 2)
+                                    if len(relevance_scores) == len(relevance) else None),
+        relevance_confidence=min(entry.confidence for entry in relevance),
+        core_eligible=all(entry.core_eligible for entry in relevance),
+        relevance_review_required=any(entry.status == "review" for entry in relevance),
     )
 
 
@@ -242,27 +266,38 @@ def _analyze_hotspots(
     observed = [item for item in fused.items if item.collected_at <= options.as_of]
     current = [item for item in observed if current_start <= item.published_at <= options.as_of]
     previous = [item for item in observed if options.as_of - 2 * window <= item.published_at < current_start]
-    current_set = {_identity(item) for item in current}
-    index_to_item = {record.index: record.item for record in fused.records}
-    visible_current = [item for item in current if _identity(item) in current_set]
-    current_index_map = {_identity(item): index for index, item in enumerate(visible_current)}
-    old_to_new = {index: current_index_map[_identity(item)]
-                  for index, item in index_to_item.items()
-                  if _identity(item) in current_index_map and current_start <= item.published_at <= options.as_of}
-    links = [edge.model_copy(update={"left_index": old_to_new[edge.left_index],
-                                    "right_index": old_to_new[edge.right_index]})
-             for edge in fused.event_links
-             if edge.left_index in old_to_new and edge.right_index in old_to_new]
-    groups = _record_groups(visible_current, links)
+    # Keep the existing fusion contract unchanged. Hotspot aggregation adds named/versioned
+    # event rules, including same-source daily coverage; record deduplication is still separate.
+    visible_current = current
+    # Retain every event candidate in the report; relevance controls core presentation and
+    # downstream eligibility, not the legacy grouping/record-preservation contract.
+    new_links = find_event_associations(visible_current)
+    groups = _record_groups(visible_current, new_links)
     hotspots = []
     llm_remaining = 20
     for group, linked in groups:
         enable_semantic = use_llm_classification and llm_remaining >= len(group) and not group[0].is_mock
         if enable_semantic:
             llm_remaining -= len(group)
-        hotspots.append(_build_hotspot(group, window=options.window, as_of=options.as_of,
+        built = _build_hotspot(group, window=options.window, as_of=options.as_of,
             event_candidate=linked, snapshots=interaction_snapshots or [],
-            use_llm_classification=enable_semantic))
+            use_llm_classification=enable_semantic)
+        members = {_identity(item) for item in group}
+        grouped_edges = [edge for edge in new_links
+                         if _identity(visible_current[edge.left_index]) in members
+                         and _identity(visible_current[edge.right_index]) in members]
+        built.aggregation_confidence = min((edge.aggregation_confidence for edge in grouped_edges), default=None)
+        built.aggregation_evidence = [{
+            "left_external_id": visible_current[edge.left_index].external_id,
+            "right_external_id": visible_current[edge.right_index].external_id,
+            "confidence": edge.aggregation_confidence, "evidence": edge.evidence,
+        } for edge in grouped_edges]
+        built.aggregation_scope = ("named_event_series" if any("daily_updates_of_one_named_series" in edge.evidence for edge in grouped_edges)
+                                   else "event_candidate" if linked else "single_record")
+        if built.aggregation_scope == "named_event_series":
+            series = series_key(group[0])
+            built.hotspot_title = f"{series[0].upper()} {series[1]} · {series[2]}（赛事系列报道）"
+        hotspots.append(built)
     publication_windows = []
     for mock in (False, True):
         current_topics = [classify_topic(item).topic_category for item in current if item.is_mock == mock]
@@ -271,7 +306,10 @@ def _analyze_hotspots(
             n, p = current_topics.count(topic), previous_topics.count(topic)
             publication_windows.append(PublicationWindow(is_mock=mock, topic_category=topic,
                                                           current_count=n, previous_count=p, change=n-p))
-    hotspots.sort(key=lambda row: (row.is_mock_involved, -row.total_score, row.hotspot_id))
+    hotspots.sort(key=lambda row: (row.is_mock_involved,
+        row.reviewed_score.information_value_score is None,
+        -(row.reviewed_score.information_value_score or 0),
+        -(row.reviewed_score.relevance_score or 0), row.hotspot_id))
     if use_llm_classification:
         logger.warning("LLM 主题补充显式启用，单次最多补充 20 条，其他记录使用规则")
     notices = [
@@ -288,6 +326,7 @@ def _analyze_hotspots(
         notices.append(f"输入记录超过 {options.limit} 条上限，结果仅基于截断后返回的记录；发布变化计数不完整。")
     if use_llm_classification:
         notices.append("本次显式开启 LLM 语义补充，上限 20 条；不可用时保留规则，不将演示结果作为分类证据。")
+    notices.append("本轮榜单使用 reviewed_score/evidence_v2；原顶层评分只为旧接口兼容保留，不能解读为当前完整评分。")
     report = HotspotReport(window=options.window, as_of=options.as_of, data_scope=options.data_scope,
                            hotspots=hotspots, input_count=len(current), previous_input_count=len(previous),
                            publication_change=len(current)-len(previous), truncated=fused.truncated,

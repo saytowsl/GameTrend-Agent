@@ -1,0 +1,85 @@
+{
+  "sample_count": 40,
+  "intent_accuracy": {
+    "correct": 22,
+    "all": 40,
+    "value": 0.55
+  },
+  "tool_precision": {
+    "tp": 75,
+    "predicted": 122,
+    "value": 0.6147540983606558
+  },
+  "tool_recall": {
+    "hits": 75,
+    "required": 75,
+    "value": 1.0
+  },
+  "tool_f1": 0.7614213197969544,
+  "success_rate": {
+    "success": 11,
+    "all": 40,
+    "value": 0.275
+  },
+  "task_failure_rate": 0.725,
+  "evidence_support": {
+    "supported": 45,
+    "claims": 55,
+    "value": 0.8181818181818182
+  },
+  "unsupported_rate": {
+    "unsupported": 1,
+    "claims": 55,
+    "value": 0.01818181818181818
+  },
+  "unreviewed_rate": {
+    "unreviewed": 9,
+    "claims": 55,
+    "value": 0.16363636363636364
+  },
+  "evidence_review_coverage": 0.8363636363636363,
+  "boundary_rate": {
+    "correct": 11,
+    "all": 40,
+    "value": 0.275
+  },
+  "average_llm_requests": 3.175,
+  "average_tool_calls": 3.05,
+  "average_seconds": 0.02930315,
+  "tokens": {
+    "known_tasks": 0,
+    "total": null,
+    "average_known_task": null
+  },
+  "failed_task_ids": [
+    "T01",
+    "T02",
+    "T03",
+    "T04",
+    "T05",
+    "T06",
+    "T07",
+    "T08",
+    "T09",
+    "T10",
+    "T11",
+    "T12",
+    "T13",
+    "T14",
+    "T15",
+    "T16",
+    "T17",
+    "T18",
+    "T19",
+    "T20",
+    "T21",
+    "T22",
+    "T23",
+    "T24",
+    "T25",
+    "T26",
+    "T27",
+    "T28",
+    "T39"
+  ]
+}

@@ -1,0 +1,808 @@
+{
+  "example_kind": "actual_sqlite_inputs_rule_generated_plans",
+  "actual_llm_api_request": false,
+  "campaign_executed": false,
+  "description": "根据已有 SQLite 资料生成的规则探索性建议，不是实际增长效果或真实模型返回。",
+  "report": {
+    "status": "exploratory",
+    "game_name": "CS2",
+    "is_mock": false,
+    "result": {
+      "status": "exploratory",
+      "generation_mode": "rules",
+      "game_name": "CS2",
+      "is_mock": false,
+      "output": {
+        "ideas": [
+          {
+            "idea_title": "CS2｜输入资料要点问答：Counter-Strike 2 Update",
+            "idea_type": "内容运营",
+            "idea_subtype": "热点话题选题",
+            "target_audience": "对 CS2 输入议题有兴趣并自愿参与的目标人群，需在试验前核验细分范围。",
+            "problem": "输入线索：资讯《Counter-Strike 2 Update》提供选题依据，尚不能据此判断玩家需求。",
+            "creative_solution": "建议：针对《Counter-Strike 2 Update》，编辑一份区分原文事实与待核实问题的问答选题，邀请读者补充问题。",
+            "execution_steps": [
+              {
+                "action": "核对输入原文与评论依据，确认适用版本、权限和试验范围。",
+                "owner": "内容编辑",
+                "deliverable": "来源核对记录、待核实问题与审核意见",
+                "timeframe": "发布前完成"
+              },
+              {
+                "action": "围绕当前议题制作问答草稿，设置退出方式和数据记录口径。",
+                "owner": "内容编辑",
+                "deliverable": "问答草稿",
+                "timeframe": "审核通过后，试验开始前"
+              },
+              {
+                "action": "向自愿参与的小范围样本开放试验，记录基线和同期对照；异常时停止。",
+                "owner": "内容编辑",
+                "deliverable": "试验记录、异常记录与原始反馈",
+                "timeframe": "首个约定评估窗口内"
+              },
+              {
+                "action": "按预先定义的指标回顾结果，核对偏差后决定继续、调整或停止。",
+                "owner": "运营与数据分析共同复核",
+                "deliverable": "包含未达到预期结果的复盘报告",
+                "timeframe": "评估窗口结束后"
+              }
+            ],
+            "expected_effect": "假设：这项试验可能改善信息理解或参与体验；方向和幅度均需通过基线、对照及反馈验证。",
+            "success_metrics": [
+              {
+                "name": "有效问题数",
+                "calculation": "去重后的相关问题数；仅计评论条目，不计独立玩家",
+                "evaluation_window": "预先约定的首个试验窗口，持续时间由执行团队记录",
+                "evaluation_plan": "先采集同口径基线并保留同期对照；样本不足时报告不确定，不宣称增长。",
+                "baseline_value": null,
+                "target_value": null
+              },
+              {
+                "name": "负面反馈占比",
+                "calculation": "经人工复核的负面反馈条目数 / 有效反馈条目数；无反馈时不计算",
+                "evaluation_window": "与主要指标使用相同窗口",
+                "evaluation_plan": "保留原文、统一标签口径，与基线及对照比较；不把评论条目当独立玩家。",
+                "baseline_value": null,
+                "target_value": null
+              }
+            ],
+            "related_hotspots": [
+              "00e35645927091215149"
+            ],
+            "related_player_needs": [],
+            "evidence_urls": [
+              "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849192144180746"
+            ],
+            "risk_notes": [
+              "探索性建议：输入仅支持议题设计，不能证明玩家群体共识。",
+              "效果未经验证：资源、权限、基线与样本量不足时应暂缓或停止，不作增长承诺。"
+            ],
+            "confidence": 0.25,
+            "evidence_level": "exploratory",
+            "is_mock_source": false,
+            "source_notice": "基于真实来源的探索性建议；来源事实与效果均未经本 Agent 独立核验。"
+          },
+          {
+            "idea_title": "CS2｜有依据的议题讨论：The Cobbled Road to Singapor",
+            "idea_type": "内容运营",
+            "idea_subtype": "社区讨论活动",
+            "target_audience": "对 CS2 输入议题有兴趣并自愿参与的目标人群，需在试验前核验细分范围。",
+            "problem": "输入线索：资讯《The Cobbled Road to Singapore》提供选题依据，尚不能据此判断玩家需求。",
+            "creative_solution": "建议：针对《The Cobbled Road to Singapore》，围绕输入资料设立讨论帖，分别收集赞同、顾虑和改进意见，并保留原始反馈。",
+            "execution_steps": [
+              {
+                "action": "核对输入原文与评论依据，确认适用版本、权限和试验范围。",
+                "owner": "社区运营",
+                "deliverable": "来源核对记录、待核实问题与审核意见",
+                "timeframe": "发布前完成"
+              },
+              {
+                "action": "围绕当前议题制作讨论帖与反馈表，设置退出方式和数据记录口径。",
+                "owner": "社区运营",
+                "deliverable": "讨论帖与反馈表",
+                "timeframe": "审核通过后，试验开始前"
+              },
+              {
+                "action": "向自愿参与的小范围样本开放试验，记录基线和同期对照；异常时停止。",
+                "owner": "社区运营",
+                "deliverable": "试验记录、异常记录与原始反馈",
+                "timeframe": "首个约定评估窗口内"
+              },
+              {
+                "action": "按预先定义的指标回顾结果，核对偏差后决定继续、调整或停止。",
+                "owner": "运营与数据分析共同复核",
+                "deliverable": "包含未达到预期结果的复盘报告",
+                "timeframe": "评估窗口结束后"
+              }
+            ],
+            "expected_effect": "假设：这项试验可能改善信息理解或参与体验；方向和幅度均需通过基线、对照及反馈验证。",
+            "success_metrics": [
+              {
+                "name": "有效反馈率",
+                "calculation": "符合议题的反馈条目数 / 收集反馈条目数；分母为零时不计算",
+                "evaluation_window": "预先约定的首个试验窗口，持续时间由执行团队记录",
+                "evaluation_plan": "先采集同口径基线并保留同期对照；样本不足时报告不确定，不宣称增长。",
+                "baseline_value": null,
+                "target_value": null
+              },
+              {
+                "name": "负面反馈占比",
+                "calculation": "经人工复核的负面反馈条目数 / 有效反馈条目数；无反馈时不计算",
+                "evaluation_window": "与主要指标使用相同窗口",
+                "evaluation_plan": "保留原文、统一标签口径，与基线及对照比较；不把评论条目当独立玩家。",
+                "baseline_value": null,
+                "target_value": null
+              }
+            ],
+            "related_hotspots": [
+              "16f2a128a5c77025e55b"
+            ],
+            "related_player_needs": [],
+            "evidence_urls": [
+              "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110421973"
+            ],
+            "risk_notes": [
+              "探索性建议：输入仅支持议题设计，不能证明玩家群体共识。",
+              "效果未经验证：资源、权限、基线与样本量不足时应暂缓或停止，不作增长承诺。"
+            ],
+            "confidence": 0.25,
+            "evidence_level": "exploratory",
+            "is_mock_source": false,
+            "source_notice": "基于真实来源的探索性建议；来源事实与效果均未经本 Agent 独立核验。"
+          },
+          {
+            "idea_title": "CS2｜小范围玩法问答试验：Counter-Strike 2 Update",
+            "idea_type": "活动运营",
+            "idea_subtype": "玩家互动活动",
+            "target_audience": "对 CS2 输入议题有兴趣并自愿参与的目标人群，需在试验前核验细分范围。",
+            "problem": "输入线索：资讯《Counter-Strike 2 Update》提供选题依据，尚不能据此判断玩家需求。",
+            "creative_solution": "建议：针对《Counter-Strike 2 Update》，设计自愿参加的问答互动，以输入资料能直接回答的问题为题，保留不确定问题供后续核查。",
+            "execution_steps": [
+              {
+                "action": "核对输入原文与评论依据，确认适用版本、权限和试验范围。",
+                "owner": "活动运营",
+                "deliverable": "来源核对记录、待核实问题与审核意见",
+                "timeframe": "发布前完成"
+              },
+              {
+                "action": "围绕当前议题制作互动规则与题目清单，设置退出方式和数据记录口径。",
+                "owner": "活动运营",
+                "deliverable": "互动规则与题目清单",
+                "timeframe": "审核通过后，试验开始前"
+              },
+              {
+                "action": "向自愿参与的小范围样本开放试验，记录基线和同期对照；异常时停止。",
+                "owner": "活动运营",
+                "deliverable": "试验记录、异常记录与原始反馈",
+                "timeframe": "首个约定评估窗口内"
+              },
+              {
+                "action": "按预先定义的指标回顾结果，核对偏差后决定继续、调整或停止。",
+                "owner": "运营与数据分析共同复核",
+                "deliverable": "包含未达到预期结果的复盘报告",
+                "timeframe": "评估窗口结束后"
+              }
+            ],
+            "expected_effect": "假设：这项试验可能改善信息理解或参与体验；方向和幅度均需通过基线、对照及反馈验证。",
+            "success_metrics": [
+              {
+                "name": "完成率",
+                "calculation": "完成问答的去重参与账号数 / 开始问答的去重账号数；分母为零时不计算",
+                "evaluation_window": "预先约定的首个试验窗口，持续时间由执行团队记录",
+                "evaluation_plan": "先采集同口径基线并保留同期对照；样本不足时报告不确定，不宣称增长。",
+                "baseline_value": null,
+                "target_value": null
+              },
+              {
+                "name": "负面反馈占比",
+                "calculation": "经人工复核的负面反馈条目数 / 有效反馈条目数；无反馈时不计算",
+                "evaluation_window": "与主要指标使用相同窗口",
+                "evaluation_plan": "保留原文、统一标签口径，与基线及对照比较；不把评论条目当独立玩家。",
+                "baseline_value": null,
+                "target_value": null
+              }
+            ],
+            "related_hotspots": [
+              "2e423b4b7ed665e92288"
+            ],
+            "related_player_needs": [],
+            "evidence_urls": [
+              "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110426557"
+            ],
+            "risk_notes": [
+              "探索性建议：输入仅支持议题设计，不能证明玩家群体共识。",
+              "效果未经验证：资源、权限、基线与样本量不足时应暂缓或停止，不作增长承诺。"
+            ],
+            "confidence": 0.25,
+            "evidence_level": "exploratory",
+            "is_mock_source": false,
+            "source_notice": "基于真实来源的探索性建议；来源事实与效果均未经本 Agent 独立核验。"
+          },
+          {
+            "idea_title": "CS2｜有边界的主题体验试验：Counter-Strike 2 Update",
+            "idea_type": "活动运营",
+            "idea_subtype": "限时活动",
+            "target_audience": "对 CS2 输入议题有兴趣并自愿参与的目标人群，需在试验前核验细分范围。",
+            "problem": "输入线索：资讯《Counter-Strike 2 Update》提供选题依据，尚不能据此判断玩家需求。",
+            "creative_solution": "建议：针对《Counter-Strike 2 Update》，拟定小范围限时主题体验方案，先确认现有功能、资源和授权，满足条件后再安排开放。",
+            "execution_steps": [
+              {
+                "action": "核对输入原文与评论依据，确认适用版本、权限和试验范围。",
+                "owner": "活动运营",
+                "deliverable": "来源核对记录、待核实问题与审核意见",
+                "timeframe": "发布前完成"
+              },
+              {
+                "action": "围绕当前议题制作体验试验方案与退出规则，设置退出方式和数据记录口径。",
+                "owner": "活动运营",
+                "deliverable": "体验试验方案与退出规则",
+                "timeframe": "审核通过后，试验开始前"
+              },
+              {
+                "action": "向自愿参与的小范围样本开放试验，记录基线和同期对照；异常时停止。",
+                "owner": "活动运营",
+                "deliverable": "试验记录、异常记录与原始反馈",
+                "timeframe": "首个约定评估窗口内"
+              },
+              {
+                "action": "按预先定义的指标回顾结果，核对偏差后决定继续、调整或停止。",
+                "owner": "运营与数据分析共同复核",
+                "deliverable": "包含未达到预期结果的复盘报告",
+                "timeframe": "评估窗口结束后"
+              }
+            ],
+            "expected_effect": "假设：这项试验可能改善信息理解或参与体验；方向和幅度均需通过基线、对照及反馈验证。",
+            "success_metrics": [
+              {
+                "name": "任务完成率",
+                "calculation": "完成试验任务的参与账号数 / 进入试验的账号数；分母为零时不计算",
+                "evaluation_window": "预先约定的首个试验窗口，持续时间由执行团队记录",
+                "evaluation_plan": "先采集同口径基线并保留同期对照；样本不足时报告不确定，不宣称增长。",
+                "baseline_value": null,
+                "target_value": null
+              },
+              {
+                "name": "负面反馈占比",
+                "calculation": "经人工复核的负面反馈条目数 / 有效反馈条目数；无反馈时不计算",
+                "evaluation_window": "与主要指标使用相同窗口",
+                "evaluation_plan": "保留原文、统一标签口径，与基线及对照比较；不把评论条目当独立玩家。",
+                "baseline_value": null,
+                "target_value": null
+              }
+            ],
+            "related_hotspots": [
+              "3b504a2c8c16bdf7adc4"
+            ],
+            "related_player_needs": [],
+            "evidence_urls": [
+              "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110421976"
+            ],
+            "risk_notes": [
+              "探索性建议：输入仅支持议题设计，不能证明玩家群体共识。",
+              "效果未经验证：资源、权限、基线与样本量不足时应暂缓或停止，不作增长承诺。"
+            ],
+            "confidence": 0.25,
+            "evidence_level": "exploratory",
+            "is_mock_source": false,
+            "source_notice": "基于真实来源的探索性建议；来源事实与效果均未经本 Agent 独立核验。"
+          },
+          {
+            "idea_title": "CS2｜来源可回看的新手导览：Counter-Strike 2 Update",
+            "idea_type": "用户增长",
+            "idea_subtype": "新用户引导",
+            "target_audience": "计划面向首次接触 CS2、自愿测试导览的新用户；执行前核验新增账号口径。",
+            "problem": "输入线索：资讯《Counter-Strike 2 Update》提供选题依据，尚不能据此判断玩家需求。",
+            "creative_solution": "建议：针对《Counter-Strike 2 Update》，把输入资料中的可核实内容整理成新手导览，设置入口、练习说明和可选反馈出口。",
+            "execution_steps": [
+              {
+                "action": "核对输入原文与评论依据，确认适用版本、权限和试验范围。",
+                "owner": "用户运营",
+                "deliverable": "来源核对记录、待核实问题与审核意见",
+                "timeframe": "发布前完成"
+              },
+              {
+                "action": "围绕当前议题制作新手导览原型，设置退出方式和数据记录口径。",
+                "owner": "用户运营",
+                "deliverable": "新手导览原型",
+                "timeframe": "审核通过后，试验开始前"
+              },
+              {
+                "action": "向自愿参与的小范围样本开放试验，记录基线和同期对照；异常时停止。",
+                "owner": "用户运营",
+                "deliverable": "试验记录、异常记录与原始反馈",
+                "timeframe": "首个约定评估窗口内"
+              },
+              {
+                "action": "按预先定义的指标回顾结果，核对偏差后决定继续、调整或停止。",
+                "owner": "运营与数据分析共同复核",
+                "deliverable": "包含未达到预期结果的复盘报告",
+                "timeframe": "评估窗口结束后"
+              }
+            ],
+            "expected_effect": "假设：这项试验可能改善信息理解或参与体验；方向和幅度均需通过基线、对照及反馈验证。",
+            "success_metrics": [
+              {
+                "name": "引导完成率",
+                "calculation": "完成引导的新增账号数 / 开始引导的新增账号数；需预先定义新增账号口径",
+                "evaluation_window": "预先约定的首个试验窗口，持续时间由执行团队记录",
+                "evaluation_plan": "先采集同口径基线并保留同期对照；样本不足时报告不确定，不宣称增长。",
+                "baseline_value": null,
+                "target_value": null
+              },
+              {
+                "name": "负面反馈占比",
+                "calculation": "经人工复核的负面反馈条目数 / 有效反馈条目数；无反馈时不计算",
+                "evaluation_window": "与主要指标使用相同窗口",
+                "evaluation_plan": "保留原文、统一标签口径，与基线及对照比较；不把评论条目当独立玩家。",
+                "baseline_value": null,
+                "target_value": null
+              }
+            ],
+            "related_hotspots": [
+              "59a861595f13e980047c"
+            ],
+            "related_player_needs": [],
+            "evidence_urls": [
+              "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110444052"
+            ],
+            "risk_notes": [
+              "探索性建议：输入仅支持议题设计，不能证明玩家群体共识。",
+              "效果未经验证：资源、权限、基线与样本量不足时应暂缓或停止，不作增长承诺。"
+            ],
+            "confidence": 0.25,
+            "evidence_level": "exploratory",
+            "is_mock_source": false,
+            "source_notice": "基于真实来源的探索性建议；来源事实与效果均未经本 Agent 独立核验。"
+          },
+          {
+            "idea_title": "CS2｜自愿订阅的更新回看：Counter-Strike 2 Update",
+            "idea_type": "用户增长",
+            "idea_subtype": "老玩家召回",
+            "target_audience": "计划面向曾参与 CS2、当前待确认回访需求且已同意接收消息的老玩家；不推定流失原因。",
+            "problem": "输入线索：资讯《Counter-Strike 2 Update》提供选题依据，尚不能据此判断玩家需求。",
+            "creative_solution": "建议：针对《Counter-Strike 2 Update》，制作事实核对后的回看摘要与自愿反馈入口，仅向已同意接收消息的老玩家测试发送。",
+            "execution_steps": [
+              {
+                "action": "核对输入原文与评论依据，确认适用版本、权限和试验范围。",
+                "owner": "用户运营",
+                "deliverable": "来源核对记录、待核实问题与审核意见",
+                "timeframe": "发布前完成"
+              },
+              {
+                "action": "围绕当前议题制作召回文案与订阅退出入口，设置退出方式和数据记录口径。",
+                "owner": "用户运营",
+                "deliverable": "召回文案与订阅退出入口",
+                "timeframe": "审核通过后，试验开始前"
+              },
+              {
+                "action": "向自愿参与的小范围样本开放试验，记录基线和同期对照；异常时停止。",
+                "owner": "用户运营",
+                "deliverable": "试验记录、异常记录与原始反馈",
+                "timeframe": "首个约定评估窗口内"
+              },
+              {
+                "action": "按预先定义的指标回顾结果，核对偏差后决定继续、调整或停止。",
+                "owner": "运营与数据分析共同复核",
+                "deliverable": "包含未达到预期结果的复盘报告",
+                "timeframe": "评估窗口结束后"
+              }
+            ],
+            "expected_effect": "假设：这项试验可能改善信息理解或参与体验；方向和幅度均需通过基线、对照及反馈验证。",
+            "success_metrics": [
+              {
+                "name": "回访率",
+                "calculation": "在评估窗口回访的触达老账号数 / 成功触达且同意接收的老账号数；不推断因果",
+                "evaluation_window": "预先约定的首个试验窗口，持续时间由执行团队记录",
+                "evaluation_plan": "先采集同口径基线并保留同期对照；样本不足时报告不确定，不宣称增长。",
+                "baseline_value": null,
+                "target_value": null
+              },
+              {
+                "name": "负面反馈占比",
+                "calculation": "经人工复核的负面反馈条目数 / 有效反馈条目数；无反馈时不计算",
+                "evaluation_window": "与主要指标使用相同窗口",
+                "evaluation_plan": "保留原文、统一标签口径，与基线及对照比较；不把评论条目当独立玩家。",
+                "baseline_value": null,
+                "target_value": null
+              }
+            ],
+            "related_hotspots": [
+              "00e35645927091215149"
+            ],
+            "related_player_needs": [],
+            "evidence_urls": [
+              "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849192144180746"
+            ],
+            "risk_notes": [
+              "探索性建议：输入仅支持议题设计，不能证明玩家群体共识。",
+              "效果未经验证：资源、权限、基线与样本量不足时应暂缓或停止，不作增长承诺。"
+            ],
+            "confidence": 0.25,
+            "evidence_level": "exploratory",
+            "is_mock_source": false,
+            "source_notice": "基于真实来源的探索性建议；来源事实与效果均未经本 Agent 独立核验。"
+          }
+        ]
+      },
+      "context": {
+        "game_name": "CS2",
+        "is_mock": false,
+        "selected_hotspots": [
+          {
+            "hotspot_id": "00e35645927091215149",
+            "hotspot_title": "Counter-Strike 2 Update",
+            "game_name": "CS2",
+            "topic_category": "版本更新",
+            "related_news": [
+              {
+                "external_id": "730:1849192144180746",
+                "title": "Counter-Strike 2 Update",
+                "content": "\\[ ANIMATION ]\nFixed some cases of popping and glitching when switching weapons and reloading at extreme angles\n\\[ MISC ]\nFixed bot pathing issue in Retakes game mode\nFixed a rendering hang on DX11\nImproved avx / avx512 instruction set detection\nMiscellaneous stability and performance improvements",
+                "game_name": "CS2",
+                "source_type": "news",
+                "source_name": "Steam",
+                "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849192144180746",
+                "published_at": "2026-11-11T23:03:20Z",
+                "collected_at": "2026-12-06T08:39:16.246186Z",
+                "is_mock": false
+              }
+            ],
+            "source_count": 1,
+            "first_seen_at": "2026-12-06T08:39:16.246186Z",
+            "last_seen_at": "2026-12-06T08:39:16.246186Z",
+            "reliability_score": null,
+            "trend_score": null,
+            "consistency_score": 0.0,
+            "relevance_score": 100.0,
+            "total_score": 20.0,
+            "evidence_urls": [
+              "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849192144180746"
+            ],
+            "is_mock_involved": false,
+            "confidence": "low",
+            "heat_evidence_sufficient": false,
+            "trend_evidence": "热度证据不足：需要每条关联记录在所选窗口内至少三个同口径真实互动快照，覆盖至少半个窗口且观测不早于发布；不使用新闻条数或单次累计互动数推算。",
+            "score_evidence": {
+              "reliability": "无来源可靠性配置；不赋予来源高分。",
+              "trend": "热度证据不足：需要每条关联记录在所选窗口内至少三个同口径真实互动快照，覆盖至少半个窗口且观测不早于发布；不使用新闻条数或单次累计互动数推算。",
+              "consistency": "1 个来源名称、1 个保守来源单元，C=100×(n−1)/n=0.0；同来源名、同保守域名后缀或完整正文相同的转载合并计数；仅是候选覆盖，未独立核实事实或来源独立性。",
+              "relevance": "已知游戏=True，可识别主题=True，具体游戏上下文=True；G=100。",
+              "missing_metrics": [
+                "reliability",
+                "trend"
+              ],
+              "weights": {
+                "alpha": 0.3,
+                "beta": 0.25,
+                "gamma": 0.25,
+                "delta": 0.2
+              },
+              "aggregation": "总分 = αR + βT + γC + δG；缺失分项按 0 贡献且不重分配权重。"
+            },
+            "publication_current_count": 1,
+            "window": "30d",
+            "as_of": "2026-12-07T04:00:00Z",
+            "classification": {
+              "topic_category": "版本更新",
+              "confidence": 0.8500000000000001,
+              "method": "rules",
+              "matched_keywords": [
+                "update"
+              ],
+              "evidence": "关键词命中：update；标题命中权重 2、正文命中权重 1，类别合计 2",
+              "note": "分类基于提供的标题和正文，不证明新闻事实或玩家共识。"
+            },
+            "event_link_status": "single_source"
+          },
+          {
+            "hotspot_id": "16f2a128a5c77025e55b",
+            "hotspot_title": "The Cobbled Road to Singapore",
+            "game_name": "CS2",
+            "topic_category": "游戏运营活动",
+            "related_news": [
+              {
+                "external_id": "730:1849827110421973",
+                "title": "The Cobbled Road to Singapore",
+                "content": "[video webm=\"https://clan.fastly.steamstatic.com/images/3381077/cbaf2e646b6b20b7c1c1c27d30e76732fbe60b26.webm\" mp4=\"https://clan.fastly.steamstatic.com/images/3381077/dec767ae6d99eb5782d0975a4627a51ca7f7931b.mp4\" poster=\"https://clan.fastly.steamstatic.com/images/3381077/8e96d2f497ad35d8e7919ee24cfc3c97ebde0dff.png\" autoplay=\"true\" controls=\"false\"][/video]\nToday's update features the return of a legendary map. Welcome back, Cobblestone!\nCobblestone veterans will feel at home in familiar locations like drop, chicken coop, and stables. But don't get cold feet, the map has undergone changes and features new pathways and locations for players to master. And it's cold now, so watch your crunchy footsteps as you trudge through the snow to the bombsites.\nCobblestone can be found in Competitive, Wingman, and in its own map group in Casual, Deathmatch, and Retakes.\nPGL Major Singapore 2026 Tournament Items\n[video webm=\"https://clan.fastly.steamstatic.com/images/3381077/89aa2d4cff99e05dc4540b7e79360b804d8f52d0.webm\" mp4=\"https://clan.fastly.steamstatic.com/images/3381077/b9c6e4a8a574a73ee5426b1c976c44d7eac5126c.mp4\" poster=\"https://clan.fastly.steamstatic.com/images/3381077/ec47ac01d0cdeba8d3a8ac5ce92589a9a87fee73.png\" autoplay=\"true\" controls=\"false\"][/video]\nThe Singapore 2026 Major is right around the corner, which means it's time for Tournament items! Major Viewer Passes and Team and Player Autograph stickers are now available for purchase in the Major Shop! As before, 50% of the proceeds go to the players, teams and tournament organizer, with revenue shared based on a team's initial seed and final placement.\nWe've heard your feedback and made some adjustments. Team and Player Autograph stickers are available in Paper, Foil, Holo, and Gold finishes for a fixed price and can be purchased directly. Souvenirs are craftable for a fixed price as well based on the rarity of the weapon you choose.\nPurchase and activate a Singapore 2026 Viewer Pass to immediately receive a Bronze Singapore Challenge Coin, Steam.tv chat flair, and unlimited team graffiti for the duration of the event. Upgrade your coin by making picks in the Pick'Em Challenge. Every time you upgrade your coin you'll earn 300 tokens that you can spend on the stickers or souvenirs of your choice.\nWhy stop at Silver when a Diamond Challenge Coin is just a few picks away?\n[video webm=\"https://clan.fastly.steamstatic.com/images/3381077/62220cabf0552c24abaa14feb8f7618497bc03b4.webm\" mp4=\"https://clan.fastly.steamstatic.com/images/3381077/f11b707acf3154240441a019eafc3c6318e04e53.mp4\" poster=\"https://clan.fastly.steamstatic.com/images/3381077/5d6fc24d04075c86b87b3d1d7d680ca4af638dec.png\" autoplay=\"true\" controls=\"false\"][/video]\nMonstercat Music Kits\nAnd there's more! Today we are excited to release 8 new music kits from Monstercat.\nWhether it's a classic Monstercat release from Tristam & Braken or an April Fool's joke gone viral from Noisestorm, there's an offering for everyone!\nNow put on a jacket and get out there. We'll see you in the snow!",
+                "game_name": "CS2",
+                "source_type": "news",
+                "source_name": "Steam",
+                "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110421973",
+                "published_at": "2026-11-17T23:38:40Z",
+                "collected_at": "2026-12-06T08:39:16.246174Z",
+                "is_mock": false
+              }
+            ],
+            "source_count": 1,
+            "first_seen_at": "2026-12-06T08:39:16.246174Z",
+            "last_seen_at": "2026-12-06T08:39:16.246174Z",
+            "reliability_score": null,
+            "trend_score": null,
+            "consistency_score": 0.0,
+            "relevance_score": 100.0,
+            "total_score": 20.0,
+            "evidence_urls": [
+              "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110421973"
+            ],
+            "is_mock_involved": false,
+            "confidence": "low",
+            "heat_evidence_sufficient": false,
+            "trend_evidence": "热度证据不足：需要每条关联记录在所选窗口内至少三个同口径真实互动快照，覆盖至少半个窗口且观测不早于发布；不使用新闻条数或单次累计互动数推算。",
+            "score_evidence": {
+              "reliability": "无来源可靠性配置；不赋予来源高分。",
+              "trend": "热度证据不足：需要每条关联记录在所选窗口内至少三个同口径真实互动快照，覆盖至少半个窗口且观测不早于发布；不使用新闻条数或单次累计互动数推算。",
+              "consistency": "1 个来源名称、1 个保守来源单元，C=100×(n−1)/n=0.0；同来源名、同保守域名后缀或完整正文相同的转载合并计数；仅是候选覆盖，未独立核实事实或来源独立性。",
+              "relevance": "已知游戏=True，可识别主题=True，具体游戏上下文=True；G=100。",
+              "missing_metrics": [
+                "reliability",
+                "trend"
+              ],
+              "weights": {
+                "alpha": 0.3,
+                "beta": 0.25,
+                "gamma": 0.25,
+                "delta": 0.2
+              },
+              "aggregation": "总分 = αR + βT + γC + δG；缺失分项按 0 贡献且不重分配权重。"
+            },
+            "publication_current_count": 1,
+            "window": "30d",
+            "as_of": "2026-12-07T04:00:00Z",
+            "classification": {
+              "topic_category": "游戏运营活动",
+              "confidence": 0.8500000000000001,
+              "method": "rules",
+              "matched_keywords": [
+                "purchase",
+                "shop"
+              ],
+              "evidence": "关键词命中：shop、purchase；标题命中权重 2、正文命中权重 1，类别合计 2",
+              "note": "分类基于提供的标题和正文，不证明新闻事实或玩家共识。"
+            },
+            "event_link_status": "single_source"
+          },
+          {
+            "hotspot_id": "2e423b4b7ed665e92288",
+            "hotspot_title": "Counter-Strike 2 Update",
+            "game_name": "CS2",
+            "topic_category": "版本更新",
+            "related_news": [
+              {
+                "external_id": "730:1849827110426557",
+                "title": "Counter-Strike 2 Update",
+                "content": "\\[ MAPS ]\nCobblestone\nFixed some walkable ledges in long A\nFixed map issue that was loading an empty skybox\nFixed an audio blocker issue by mid/A\nAdded a grenade clip to assault van bumper\nFixed various gaps in the world\nInferno\nFixed grenade and Molotov exploit spot from church to dark on bombsite B.\n\\[ MISC ]\nUpdated slow reload animation for the AWP\nOptimized ground burn decals under smoke on very high graphics settings\n\\[ X-RAY SCANNER ]\nPlayers in Switzerland will have an X-Ray Scanner tab in their Inventory. For those players, containers can only be opened via X-Ray Scanner. The X-Ray Scanner will come preloaded with a one-time exclusive non-tradable \"Genuine P250 | X-Ray\", which must be claimed before using the X-Ray Scanner to reveal items in other containers.",
+                "game_name": "CS2",
+                "source_type": "news",
+                "source_name": "Steam",
+                "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110426557",
+                "published_at": "2026-11-19T00:57:59Z",
+                "collected_at": "2026-12-06T08:39:16.246129Z",
+                "is_mock": false
+              }
+            ],
+            "source_count": 1,
+            "first_seen_at": "2026-12-06T08:39:16.246129Z",
+            "last_seen_at": "2026-12-06T08:39:16.246129Z",
+            "reliability_score": null,
+            "trend_score": null,
+            "consistency_score": 0.0,
+            "relevance_score": 100.0,
+            "total_score": 20.0,
+            "evidence_urls": [
+              "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110426557"
+            ],
+            "is_mock_involved": false,
+            "confidence": "low",
+            "heat_evidence_sufficient": false,
+            "trend_evidence": "热度证据不足：需要每条关联记录在所选窗口内至少三个同口径真实互动快照，覆盖至少半个窗口且观测不早于发布；不使用新闻条数或单次累计互动数推算。",
+            "score_evidence": {
+              "reliability": "无来源可靠性配置；不赋予来源高分。",
+              "trend": "热度证据不足：需要每条关联记录在所选窗口内至少三个同口径真实互动快照，覆盖至少半个窗口且观测不早于发布；不使用新闻条数或单次累计互动数推算。",
+              "consistency": "1 个来源名称、1 个保守来源单元，C=100×(n−1)/n=0.0；同来源名、同保守域名后缀或完整正文相同的转载合并计数；仅是候选覆盖，未独立核实事实或来源独立性。",
+              "relevance": "已知游戏=True，可识别主题=True，具体游戏上下文=True；G=100。",
+              "missing_metrics": [
+                "reliability",
+                "trend"
+              ],
+              "weights": {
+                "alpha": 0.3,
+                "beta": 0.25,
+                "gamma": 0.25,
+                "delta": 0.2
+              },
+              "aggregation": "总分 = αR + βT + γC + δG；缺失分项按 0 贡献且不重分配权重。"
+            },
+            "publication_current_count": 1,
+            "window": "30d",
+            "as_of": "2026-12-07T04:00:00Z",
+            "classification": {
+              "topic_category": "版本更新",
+              "confidence": 0.8500000000000001,
+              "method": "rules",
+              "matched_keywords": [
+                "update"
+              ],
+              "evidence": "关键词命中：update；标题命中权重 2、正文命中权重 1，类别合计 2",
+              "note": "分类基于提供的标题和正文，不证明新闻事实或玩家共识。"
+            },
+            "event_link_status": "single_source"
+          },
+          {
+            "hotspot_id": "3b504a2c8c16bdf7adc4",
+            "hotspot_title": "Counter-Strike 2 Update",
+            "game_name": "CS2",
+            "topic_category": "版本更新",
+            "related_news": [
+              {
+                "external_id": "730:1849827110421976",
+                "title": "Counter-Strike 2 Update",
+                "content": "[ SINGAPORE 2026 MAJOR ]\nThe PGL Singapore 2026 Major Hub is now available. Visit the hub to purchase tournament items, play the Pick'Em Challenge, and more.\nPurchase a Singapore 2026 Viewer Pass to receive an upgradable Singapore 2026 Coin. With an active pass, you can upgrade your coin and earn rewards by playing the Pick'Em Challenge. Additionally, you will show up on the Active Pass Leaderboard where you can compare your Pick'Em Challenge performance to your friends.\n[ MAPS ]\nAdded Cobblestone map to official Casual, Competitive, Wingman, Retakes, and Deathmatch matchmaking.\nRemoved Boulder, Fachwerk, and Shelter from official matchmaking pool.\n[ MUSIC ]\nAdded 8 new music kits from Monstercat.\n[ ANIMATION ]\nFixed head dipping too low at extreme aim angles.\nRestored T-side lowered aim pose.\n[ MISC ]\nFixed a case of defuse kits not getting correctly granted in Retakes.\nFixed T-side bots to attack CTs who try to defuse the bomb.\nAdded custom processing for fire effects on ground materials to apply hardening to metal surfaces, to melt snow, and so on.\nAdded \"health_c4_preview\" output value in player_state objects for Game State Integration.\nAdded MVP Anthem preview button when inspecting Music Kits in the in-game store.",
+                "game_name": "CS2",
+                "source_type": "news",
+                "source_name": "Steam",
+                "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110421976",
+                "published_at": "2026-11-17T23:40:07Z",
+                "collected_at": "2026-12-06T08:39:16.246162Z",
+                "is_mock": false
+              }
+            ],
+            "source_count": 1,
+            "first_seen_at": "2026-12-06T08:39:16.246162Z",
+            "last_seen_at": "2026-12-06T08:39:16.246162Z",
+            "reliability_score": null,
+            "trend_score": null,
+            "consistency_score": 0.0,
+            "relevance_score": 100.0,
+            "total_score": 20.0,
+            "evidence_urls": [
+              "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110421976"
+            ],
+            "is_mock_involved": false,
+            "confidence": "low",
+            "heat_evidence_sufficient": false,
+            "trend_evidence": "热度证据不足：需要每条关联记录在所选窗口内至少三个同口径真实互动快照，覆盖至少半个窗口且观测不早于发布；不使用新闻条数或单次累计互动数推算。",
+            "score_evidence": {
+              "reliability": "无来源可靠性配置；不赋予来源高分。",
+              "trend": "热度证据不足：需要每条关联记录在所选窗口内至少三个同口径真实互动快照，覆盖至少半个窗口且观测不早于发布；不使用新闻条数或单次累计互动数推算。",
+              "consistency": "1 个来源名称、1 个保守来源单元，C=100×(n−1)/n=0.0；同来源名、同保守域名后缀或完整正文相同的转载合并计数；仅是候选覆盖，未独立核实事实或来源独立性。",
+              "relevance": "已知游戏=True，可识别主题=True，具体游戏上下文=True；G=100。",
+              "missing_metrics": [
+                "reliability",
+                "trend"
+              ],
+              "weights": {
+                "alpha": 0.3,
+                "beta": 0.25,
+                "gamma": 0.25,
+                "delta": 0.2
+              },
+              "aggregation": "总分 = αR + βT + γC + δG；缺失分项按 0 贡献且不重分配权重。"
+            },
+            "publication_current_count": 1,
+            "window": "30d",
+            "as_of": "2026-12-07T04:00:00Z",
+            "classification": {
+              "topic_category": "版本更新",
+              "confidence": 0.8500000000000001,
+              "method": "rules",
+              "matched_keywords": [
+                "update"
+              ],
+              "evidence": "关键词命中：update；标题命中权重 2、正文命中权重 1，类别合计 2",
+              "note": "分类基于提供的标题和正文，不证明新闻事实或玩家共识。"
+            },
+            "event_link_status": "single_source"
+          },
+          {
+            "hotspot_id": "59a861595f13e980047c",
+            "hotspot_title": "Counter-Strike 2 Update",
+            "game_name": "CS2",
+            "topic_category": "版本更新",
+            "related_news": [
+              {
+                "external_id": "730:1849827110444052",
+                "title": "Counter-Strike 2 Update",
+                "content": "\\[ MAPS ]\nCobblestone\nFixed a spot in princess tower where the bomb could be thrown out of reach\nFixed some bad wall bang locations\nFixes for smoother player movement throughout the level\nFixed some bad boosts and walkable ledges\nFixed a location at B where grenades could fall through the world\nFixed various gaps in the world\n\\[ MISC ]\nFixed third-person silent reload animations to play at correct speed\nVarious stability improvements",
+                "game_name": "CS2",
+                "source_type": "news",
+                "source_name": "Steam",
+                "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110444052",
+                "published_at": "2026-11-23T23:02:07Z",
+                "collected_at": "2026-12-06T08:39:16.246108Z",
+                "is_mock": false
+              }
+            ],
+            "source_count": 1,
+            "first_seen_at": "2026-12-06T08:39:16.246108Z",
+            "last_seen_at": "2026-12-06T08:39:16.246108Z",
+            "reliability_score": null,
+            "trend_score": null,
+            "consistency_score": 0.0,
+            "relevance_score": 100.0,
+            "total_score": 20.0,
+            "evidence_urls": [
+              "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110444052"
+            ],
+            "is_mock_involved": false,
+            "confidence": "low",
+            "heat_evidence_sufficient": false,
+            "trend_evidence": "热度证据不足：需要每条关联记录在所选窗口内至少三个同口径真实互动快照，覆盖至少半个窗口且观测不早于发布；不使用新闻条数或单次累计互动数推算。",
+            "score_evidence": {
+              "reliability": "无来源可靠性配置；不赋予来源高分。",
+              "trend": "热度证据不足：需要每条关联记录在所选窗口内至少三个同口径真实互动快照，覆盖至少半个窗口且观测不早于发布；不使用新闻条数或单次累计互动数推算。",
+              "consistency": "1 个来源名称、1 个保守来源单元，C=100×(n−1)/n=0.0；同来源名、同保守域名后缀或完整正文相同的转载合并计数；仅是候选覆盖，未独立核实事实或来源独立性。",
+              "relevance": "已知游戏=True，可识别主题=True，具体游戏上下文=True；G=100。",
+              "missing_metrics": [
+                "reliability",
+                "trend"
+              ],
+              "weights": {
+                "alpha": 0.3,
+                "beta": 0.25,
+                "gamma": 0.25,
+                "delta": 0.2
+              },
+              "aggregation": "总分 = αR + βT + γC + δG；缺失分项按 0 贡献且不重分配权重。"
+            },
+            "publication_current_count": 1,
+            "window": "30d",
+            "as_of": "2026-12-07T04:00:00Z",
+            "classification": {
+              "topic_category": "版本更新",
+              "confidence": 0.8500000000000001,
+              "method": "rules",
+              "matched_keywords": [
+                "update"
+              ],
+              "evidence": "关键词命中：update；标题命中权重 2、正文命中权重 1，类别合计 2",
+              "note": "分类基于提供的标题和正文，不证明新闻事实或玩家共识。"
+            },
+            "event_link_status": "single_source"
+          }
+        ],
+        "selected_needs": [],
+        "insight": null,
+        "warnings": [
+          "所有创意为未经验证的探索性建议；预期效果不是已取得的增长效果。",
+          "热点已按分数阈值、ID 去重及条数上限筛选，未选中记录不参与证据白名单。",
+          "没有已校验的社区洞察，不推断玩家抱怨、需求或共识；仅按资讯线索提出待验证选题。",
+          "热点缺少真实互动趋势证据；分数仅用于资讯价值筛选，不表示玩家讨论热度。"
+        ],
+        "source_notice": "基于真实来源的探索性建议；来源事实与效果均未经本 Agent 独立核验。"
+      },
+      "llm_error_code": null,
+      "errors": [],
+      "warnings": [
+        "所有创意为未经验证的探索性建议；预期效果不是已取得的增长效果。",
+        "热点已按分数阈值、ID 去重及条数上限筛选，未选中记录不参与证据白名单。",
+        "没有已校验的社区洞察，不推断玩家抱怨、需求或共识；仅按资讯线索提出待验证选题。",
+        "热点缺少真实互动趋势证据；分数仅用于资讯价值筛选，不表示玩家讨论热度。"
+      ],
+      "workflow": [
+        "数据输入",
+        "热点筛选",
+        "玩家需求识别",
+        "创意生成",
+        "证据检查",
+        "结构化输出"
+      ],
+      "generated_at": "2026-12-07T05:03:41.433838Z"
+    },
+    "hotspot_count": 7,
+    "hotspot_input_truncated": false,
+    "community_comment_count": 0,
+    "player_insight_status": "insufficient_data",
+    "warnings": [
+      "资讯发布数量和来源数量不是玩家讨论量。",
+      "没有真实、同口径的时间序列互动快照时，trend_score=null，热点仅为资讯线索，不构成玩家热度排名。",
+      "模拟数据与真实数据分别计分和排序；模拟互动指标不用于真实热点结论。",
+      "publication_* 仅描述已采集资讯发布量变化，不是完整媒体覆盖、玩家热度或观测连续性证明。",
+      "数据不足：没有符合范围的真实社区评论。",
+      "所有创意为未经验证的探索性建议；预期效果不是已取得的增长效果。",
+      "热点已按分数阈值、ID 去重及条数上限筛选，未选中记录不参与证据白名单。",
+      "没有已校验的社区洞察，不推断玩家抱怨、需求或共识；仅按资讯线索提出待验证选题。",
+      "热点缺少真实互动趋势证据；分数仅用于资讯价值筛选，不表示玩家讨论热度。"
+    ],
+    "errors": []
+  }
+}

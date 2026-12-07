@@ -13,14 +13,17 @@ from analyzers import llm_analyzer as llm
 from collectors.mock_collector import generate_mock_discussions
 from config import Settings, get_settings
 from utils.normalizer import ContentItem
+from utils import llm_client
 
 
 @pytest.fixture(autouse=True)
 def sdk(monkeypatch):
     factory = MagicMock(side_effect=AssertionError("Offline test attempted unconfigured SDK access"))
-    monkeypatch.setattr(llm, "OpenAI", factory)
+    llm_client.close_llm_clients()
+    monkeypatch.setattr(llm_client, "OpenAI", factory)
     monkeypatch.setattr(llm, "get_settings", lambda: Settings())
-    return factory
+    yield factory
+    llm_client.close_llm_clients()
 
 
 def news(**changes):
@@ -63,7 +66,7 @@ def live_mode(sdk, monkeypatch):
     sdk.side_effect = None
     client = MagicMock()
     client.chat.completions.create.return_value = reply()
-    sdk.return_value.__enter__.return_value = client
+    sdk.return_value = client
     return client
 
 
@@ -125,7 +128,8 @@ def test_successful_mocked_api_call_validates_all_fields_and_exact_request(sdk, 
     assert request["evidence_urls"] == payload()["evidence_urls"]
     assert request["source_name"] == news()["source_name"] and request["content"] == news()["content"]
     assert "不得新增来源" in sent["messages"][0]["content"]
-    sdk.return_value.__exit__.assert_called_once()
+    # Shared client stays open for reuse, and the fixture closes it at teardown.
+    sdk.return_value.close.assert_not_called()
 
 
 def test_full_project_model_and_serialized_model_are_supported(sdk):

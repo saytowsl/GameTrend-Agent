@@ -1,0 +1,36 @@
+{
+  "checked_at": "2026-12-07T08:01:28.444628+00:00",
+  "as_of": "2026-12-07T08:01:28.444005+00:00",
+  "llm_configuration": {
+    "ready": true,
+    "fields": {
+      "ENABLE_LLM": true,
+      "LLM_PROVIDER": true,
+      "LLM_API_KEY": true,
+      "LLM_BASE_URL": true,
+      "LLM_MODEL": true
+    },
+    "missing_fields": [],
+    "notice": "只检查读取与完整性，不代表认证成功；环境变量优先于 .env，LLM_* 为当前配置，OPENAI_* 为历史字段。"
+  },
+  "provider": "openai-compatible",
+  "model": "deepseek-chat",
+  "endpoint": {
+    "scheme": "https",
+    "host": "api.deepseek.com",
+    "path": "/v1"
+  },
+  "timeout_seconds": 45.0,
+  "max_retries": 1,
+  "max_decision_requests": 8,
+  "max_tool_calls": 8,
+  "wall_timeout_seconds": 240,
+  "database_path": "/Users/wsl/all/code/agent_learn/gameTrendAgent/data/gametrend.db",
+  "database_sha256": "48c0edb62a8a4d80c47b874cc727f40c144aaf5e568f6e1f34b8c6c520576170",
+  "source_fingerprint": "a829571f41ccacd8365bda157967b35aef09ba0aa8886d22d99f32b2993b842c",
+  "total_records": 131,
+  "cs2_7d_real_news_count": 1,
+  "cs2_7d_real_comment_count": 0,
+  "is_mock_records_excluded": 80,
+  "policy": "No key contents inspected/output. Existing configuration unchanged. No Mock. Business DB opened mode=ro."
+}

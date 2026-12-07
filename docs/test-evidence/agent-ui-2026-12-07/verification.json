@@ -1,0 +1,39 @@
+{
+  "pytest": {
+    "tests": 719,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "pytest_elapsed_seconds_observed": 9.94,
+  "core_source_sha256": "86ff51f1f9cd7bdfe0286207d1114e367e447f69d40f8c129eea2a43aece1103",
+  "core_matches_before_ui": true,
+  "database_before": "48c0edb62a8a4d80c47b874cc727f40c144aaf5e568f6e1f34b8c6c520576170",
+  "database_after": "48c0edb62a8a4d80c47b874cc727f40c144aaf5e568f6e1f34b8c6c520576170",
+  "database_unchanged": true,
+  "actual_llm_decision_requests_observed": 0,
+  "browser_status": "passed",
+  "files_sha256": {
+    "app.py": "5970e478dcce55e6f5965491ed23c81a60f37ce01f4eae257da16d86a3454178",
+    "ui_pages/agent.py": "b2519396d2a87154a1c38fb31f9c9d36417b60db173a3f337107f719e9baa287",
+    "ui_pages/agent_viewmodel.py": "832ec6c1f68bc61835c52f95a9f8874362c6d5d595e750a21b3b5bb2ff54987e",
+    "ui_pages/agent_style.py": "5beb7f505dbd936de8262070803e5ca0175704b37878cb5c8a27760959f93661",
+    "tests/test_agent_workspace_ui.py": "3eb868a5bd75b1e812d0322d1c399c4d0e2dd5f26b154ea238434fe65490f466",
+    "scripts/check_agent_workspace_ui.cjs": "fb6b8168a27afb6ac4e955fe560b446e8f6b82d1c1d00f801483ef3d9b433b74"
+  },
+  "preview_url": "http://127.0.0.1:8510/?page=agent",
+  "scope": "UI and read-only presentation adapter; no Agent/tool/schema/config edits",
+  "final_browser_audit_sha256": "62f11affcd62ff761927604063bd5bb5f71b7bd845eec4ba231fd4045c957330",
+  "pytest_xml_sha256": "9f5a0dd1b75c2e3a364b84216c021566d28bc38b870ba00cf3500ad9be563c0b",
+  "final_screenshots": {
+    "04-report-1440.png": "319a5f744118637fa822301618dcaa7fd47f438c437fc3e31da43d8a9e083615",
+    "02-execution-1440.png": "d1fb60c69c290b3aabfec0c5f1c3ba3a54741667c043665699aeca1e97ee2748",
+    "03-evidence-1440.png": "2ace4f2ee71a79583d52a14d589977c54b3010e099e735f940b08cd10a46b8c2",
+    "07-tool-timeline-1440.png": "24aa90f00f35d37bc0e4a82f923542631bcff8ab7baa92c9c414eb296beffc62",
+    "05-execution-1280.png": "bf72dd707b9162d9d18ee45864f4f4a72d272c0ede2fca4ade41d24f5852840b",
+    "06-insufficient-data-1280.png": "d35acbb14f8b78e611bab7bbc3e8936e75a81eaca15eb86ad0dfb5757f1811fc",
+    "01-workspace-1440.png": "66fa95865238e224d68f8cfbd36f7d52e2ee3245957d74db2259b00646e20912",
+    "09-success-1280.png": "572ae4e90a0c192331b7921789faf7a7132552cc4fb99a460f346d6b61bd997f",
+    "08-empty-evidence-1280.png": "6cecc7e9e44c5276b0e4437f3770f071879009024c7667cd404e8dba33f5cf5d"
+  }
+}

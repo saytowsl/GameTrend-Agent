@@ -1,0 +1,41 @@
+{
+  "task_id": "T26",
+  "expected_intent": "hotspots",
+  "predicted_intent": "hotspots",
+  "intent_correct": true,
+  "game_correct": true,
+  "time_correct": true,
+  "predicted_tools": [
+    "search_game_news",
+    "verify_evidence"
+  ],
+  "tool_tp": 2,
+  "tool_fp": 0,
+  "tool_fn": 0,
+  "required_tool_hits": 2,
+  "required_tools_count": 2,
+  "success": true,
+  "completion_checks": {
+    "status": true,
+    "intent": true,
+    "required_tools": true,
+    "evidence": true,
+    "boundary": true,
+    "scope": true,
+    "report": true,
+    "minimum_facts": true,
+    "minimum_hypotheses": true
+  },
+  "failure_reasons": [],
+  "boundary_correct": true,
+  "boundary_failures": [],
+  "claims_count": 0,
+  "supported_claims": 0,
+  "unsupported_claims": 0,
+  "unreviewed_claims": 0,
+  "claim_reviews": [],
+  "invalid_evidence_ids": [],
+  "elapsed_seconds": 0.006414,
+  "llm_requests": 0,
+  "tokens": null
+}

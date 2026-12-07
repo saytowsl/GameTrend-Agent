@@ -1,0 +1,2270 @@
+{
+  "review_date": "2026-12-07",
+  "timezone": "Asia/Shanghai",
+  "data_provenance": "Existing SQLite only; no new collection, no LLM request, no business database writes. as_of is a fixed evaluation parameter, not the run clock.",
+  "before": {
+    "query": {
+      "window": "30d",
+      "as_of": "2026-12-07T12:00:00Z",
+      "data_scope": "real",
+      "limit": 2000
+    },
+    "input_count": 37,
+    "hotspot_count": 37,
+    "scores": {
+      "20.0": 24,
+      "12.0": 13
+    },
+    "groups": [
+      {
+        "id": "00e35645927091215149",
+        "title": "Counter-Strike 2 Update",
+        "game": "CS2",
+        "members": 1
+      },
+      {
+        "id": "057c602b98ad24ef77b7",
+        "title": "Apex Legends: Latest Update 11/25/2026",
+        "game": "Apex Legends",
+        "members": 1
+      },
+      {
+        "id": "16f2a128a5c77025e55b",
+        "title": "The Cobbled Road to Singapore",
+        "game": "CS2",
+        "members": 1
+      },
+      {
+        "id": "1b16b2152931fc87ea54",
+        "title": "PGC 2026: Survival Stage Day 4 is LIVE!",
+        "game": "PUBG",
+        "members": 1
+      },
+      {
+        "id": "1c9a9d9b695798a0f1cc",
+        "title": "Stardew Valley Merchandise Spotlight",
+        "game": "Stardew Valley",
+        "members": 1
+      },
+      {
+        "id": "27f94947a01b5ec24227",
+        "title": "PGC 2026: Survival Stage Day 1 is LIVE!",
+        "game": "PUBG",
+        "members": 1
+      },
+      {
+        "id": "2b1dd1b2612c0657a443",
+        "title": "Map Service Report - Update 44.2",
+        "game": "PUBG",
+        "members": 1
+      },
+      {
+        "id": "2d90e4e9d15b11f43a17",
+        "title": "Competitive Integrity Update: Modified PlayStation 4 Consoles",
+        "game": "Apex Legends",
+        "members": 1
+      },
+      {
+        "id": "2e423b4b7ed665e92288",
+        "title": "Counter-Strike 2 Update",
+        "game": "CS2",
+        "members": 1
+      },
+      {
+        "id": "3b504a2c8c16bdf7adc4",
+        "title": "Counter-Strike 2 Update",
+        "game": "CS2",
+        "members": 1
+      },
+      {
+        "id": "5614ba7a2334afb9cae9",
+        "title": "Stardew Valley players are theorizing next year's 1.7 update will expand the soulless corporate JojaMart route",
+        "game": "Stardew Valley",
+        "members": 1
+      },
+      {
+        "id": "59a861595f13e980047c",
+        "title": "Counter-Strike 2 Update",
+        "game": "CS2",
+        "members": 1
+      },
+      {
+        "id": "5d060b7c9acc753010fa",
+        "title": "Настоящий аирдроп в Стамбуле, бесплатные скины и 1000 G-COIN - анонсирована кампания PUBG UNITED 2026",
+        "game": "PUBG",
+        "members": 1
+      },
+      {
+        "id": "63e9ad9aa304ce30ce42",
+        "title": "An Update from the Anti-Cheat Team - 11/19/2026",
+        "game": "Apex Legends",
+        "members": 1
+      },
+      {
+        "id": "a3b9d0493e2b43de0148",
+        "title": "Apex Legends: Latest Update 11/16/2026",
+        "game": "Apex Legends",
+        "members": 1
+      },
+      {
+        "id": "a4b92dc94055d092bd72",
+        "title": "Dota 2 patch 7.42 hauls Valve's MOBA out of the late-game sludge",
+        "game": "Dota 2",
+        "members": 1
+      },
+      {
+        "id": "a513264298b6e5680c07",
+        "title": "7.42 Gameplay Update",
+        "game": "Dota 2",
+        "members": 1
+      },
+      {
+        "id": "ae3c994b237d4feff66a",
+        "title": "7.42a Gameplay Patch",
+        "game": "Dota 2",
+        "members": 1
+      },
+      {
+        "id": "b39920615c8ed8ee3564",
+        "title": "PGC 2026: Survival Stage Day 2 is LIVE!",
+        "game": "PUBG",
+        "members": 1
+      },
+      {
+        "id": "c0cf5c9064d642735978",
+        "title": "[AMA] Let’s talk about Weapons and Legends Balance",
+        "game": "Apex Legends",
+        "members": 1
+      },
+      {
+        "id": "c27d1517196b170fce90",
+        "title": "Apex Legends Anti-Cheat: Javelin Two-Month Post Mortem",
+        "game": "Apex Legends",
+        "members": 1
+      },
+      {
+        "id": "c3e57b20adcf41d41b2b",
+        "title": "December Store Update 2026",
+        "game": "PUBG",
+        "members": 1
+      },
+      {
+        "id": "f560fc80280d9b924d1d",
+        "title": "Apex Legends: Latest Update 11/17/2026",
+        "game": "Apex Legends",
+        "members": 1
+      },
+      {
+        "id": "f5cf6ea68a1bb34b14f7",
+        "title": "PGC 2026: Survival Stage Day 3 is LIVE!",
+        "game": "PUBG",
+        "members": 1
+      },
+      {
+        "id": "16ef2cdd8abbe8289a61",
+        "title": "Apex Legends™ Winter Express Event Trailer",
+        "game": "Apex Legends",
+        "members": 1
+      },
+      {
+        "id": "2abb2b62ef52ebc8b52c",
+        "title": "Special Drops - December 2026",
+        "game": "PUBG",
+        "members": 1
+      },
+      {
+        "id": "3c9e97f9c4f3b74af4f1",
+        "title": "PUBG: BATTLEGROUNDS Weekly Bans Notice (11/23~11/29)",
+        "game": "PUBG",
+        "members": 1
+      },
+      {
+        "id": "543729a3b318456fe5a1",
+        "title": "Valve опубликовала тизер зимней версии карты Cobblestone для Counter-Strike 2",
+        "game": "CS2",
+        "members": 1
+      },
+      {
+        "id": "7ead187ca18817ef36b4",
+        "title": "Upcoming Matchmaking Test - 12/01/2026",
+        "game": "Apex Legends",
+        "members": 1
+      },
+      {
+        "id": "853c8d052a9867104e57",
+        "title": "Гейб Ньюэлл хотел продать настоящий нож из Counter-Strike, но разработчики Valve убедили его отказаться от этой идеи",
+        "game": "CS2",
+        "members": 1
+      },
+      {
+        "id": "899aef59edea9d10dde6",
+        "title": "The Dark Carnival Returns: Cosmic Chaos is Here",
+        "game": "Dota 2",
+        "members": 1
+      },
+      {
+        "id": "8b2e6ea158cc26a15af2",
+        "title": "В Dota 2 вышел патч 7.42 - глобальные изменения механик, экономики и ландшафта",
+        "game": "Dota 2",
+        "members": 1
+      },
+      {
+        "id": "9732c2a8a8482bd5e1f1",
+        "title": "Community Custom Games return on Saturday!",
+        "game": "PUBG",
+        "members": 1
+      },
+      {
+        "id": "c1434702cfcc431adcd1",
+        "title": "ConcernedApe показал новый скриншот Stardew Valley 1.7 - фанаты подозревают, что обновление расширит сюжетную линию Joja",
+        "game": "Stardew Valley",
+        "members": 1
+      },
+      {
+        "id": "d60038e52ae9e32276ea",
+        "title": "New Dota 2 patch tries to help games end faster, adds an item that summons super creeps in every lane at once",
+        "game": "Dota 2",
+        "members": 1
+      },
+      {
+        "id": "dfbbe06abf6e860956db",
+        "title": "Apex Legends вернёт праздничный Winter Express - событие начнётся 8 декабря",
+        "game": "Apex Legends",
+        "members": 1
+      },
+      {
+        "id": "e67d0b06b2caab4d9173",
+        "title": "Dota 2 получила продолжение \"Тёмного карнавала\" - обновление добавило кооперативный режим на четверых и новый ландшафт",
+        "game": "Dota 2",
+        "members": 1
+      }
+    ],
+    "database_sha256": "9bc56046e0d22887e96a26e75af1a63c0717e381ef655b23a071bdcbfbfddfa0"
+  },
+  "after": {
+    "query": {
+      "window": "30d",
+      "as_of": "2026-12-07T12:00:00Z",
+      "data_scope": "real",
+      "limit": 2000
+    },
+    "input_count": 37,
+    "hotspot_count": 33,
+    "related_news_retained": 37,
+    "evidence_urls_retained": 37,
+    "aggregated_groups": [
+      {
+        "hotspot_id": "6d2159984f4a92e45175",
+        "title": "PGC 2026 · survival stage（赛事系列报道）",
+        "game_name": "PUBG",
+        "news_count": 4,
+        "source_count": 1,
+        "aggregation_confidence": 0.92,
+        "aggregation_scope": "named_event_series",
+        "first_seen_at": "2026-12-06T08:39:20.338896+00:00",
+        "last_seen_at": "2026-12-06T08:39:20.339067+00:00",
+        "titles": [
+          "PGC 2026: Survival Stage Day 1 is LIVE!",
+          "PGC 2026: Survival Stage Day 2 is LIVE!",
+          "PGC 2026: Survival Stage Day 3 is LIVE!",
+          "PGC 2026: Survival Stage Day 4 is LIVE!"
+        ],
+        "evidence_urls": [
+          "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567567499",
+          "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567570472",
+          "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567575024",
+          "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567580985"
+        ],
+        "aggregation_evidence": [
+          {
+            "left_external_id": "578080:1851095567580985",
+            "right_external_id": "578080:1851095567575024",
+            "confidence": 0.92,
+            "evidence": [
+              "same_known_game_and_provenance",
+              "publication_span_hours=35.0",
+              "tournament_edition_stage=('pgc', '2026', 'survival stage')",
+              "daily_updates_of_one_named_series",
+              "shared_title_terms=pgc,survival",
+              "shared_body_terms=above,accumulated,achievements,across,actual,added,additional,affected,after,again,align,allowing",
+              "body_term_containment=1.000"
+            ]
+          },
+          {
+            "left_external_id": "578080:1851095567580985",
+            "right_external_id": "578080:1851095567570472",
+            "confidence": 0.92,
+            "evidence": [
+              "same_known_game_and_provenance",
+              "publication_span_hours=58.0",
+              "tournament_edition_stage=('pgc', '2026', 'survival stage')",
+              "daily_updates_of_one_named_series",
+              "shared_title_terms=pgc,survival",
+              "shared_body_terms=above,accumulated,achievements,across,actual,added,additional,affected,after,again,align,allowing",
+              "body_term_containment=1.000"
+            ]
+          },
+          {
+            "left_external_id": "578080:1851095567580985",
+            "right_external_id": "578080:1851095567567499",
+            "confidence": 0.92,
+            "evidence": [
+              "same_known_game_and_provenance",
+              "publication_span_hours=71.4",
+              "tournament_edition_stage=('pgc', '2026', 'survival stage')",
+              "daily_updates_of_one_named_series",
+              "shared_title_terms=pgc,survival",
+              "shared_body_terms=above,accumulated,achievements,across,actual,added,additional,affected,after,again,align,allowing",
+              "body_term_containment=1.000"
+            ]
+          },
+          {
+            "left_external_id": "578080:1851095567575024",
+            "right_external_id": "578080:1851095567570472",
+            "confidence": 0.92,
+            "evidence": [
+              "same_known_game_and_provenance",
+              "publication_span_hours=23.0",
+              "tournament_edition_stage=('pgc', '2026', 'survival stage')",
+              "daily_updates_of_one_named_series",
+              "shared_title_terms=pgc,survival",
+              "shared_body_terms=above,accumulated,achievements,across,actual,added,additional,affected,after,again,align,allowing",
+              "body_term_containment=1.000"
+            ]
+          },
+          {
+            "left_external_id": "578080:1851095567575024",
+            "right_external_id": "578080:1851095567567499",
+            "confidence": 0.92,
+            "evidence": [
+              "same_known_game_and_provenance",
+              "publication_span_hours=36.4",
+              "tournament_edition_stage=('pgc', '2026', 'survival stage')",
+              "daily_updates_of_one_named_series",
+              "shared_title_terms=pgc,survival",
+              "shared_body_terms=above,accumulated,achievements,across,actual,added,additional,affected,after,again,align,allowing",
+              "body_term_containment=1.000"
+            ]
+          },
+          {
+            "left_external_id": "578080:1851095567570472",
+            "right_external_id": "578080:1851095567567499",
+            "confidence": 0.92,
+            "evidence": [
+              "same_known_game_and_provenance",
+              "publication_span_hours=13.4",
+              "tournament_edition_stage=('pgc', '2026', 'survival stage')",
+              "daily_updates_of_one_named_series",
+              "shared_title_terms=pgc,survival",
+              "shared_body_terms=above,accumulated,achievements,across,actual,added,additional,affected,after,again,align,allowing",
+              "body_term_containment=1.000"
+            ]
+          }
+        ],
+        "reviewed_score": {
+          "version": "evidence_v2",
+          "reliability_score": null,
+          "trend_score": null,
+          "consistency_score": null,
+          "relevance_score": 86.42,
+          "composite_score": null,
+          "information_value_score": null,
+          "player_heat_score": null,
+          "information_evidence_coverage": 0.2667,
+          "missing_metrics": [
+            "R",
+            "T",
+            "C"
+          ],
+          "evidence": {
+            "R": "证据不足：至少一个来源没有明确评级，不自动给 Steam 或聚合转载高分。",
+            "T": "热度证据不足：需要每条关联记录在所选窗口内至少三个同口径真实互动快照，覆盖至少半个窗口且观测不早于发布；不使用新闻条数或单次累计互动数推算。",
+            "C": "证据不足：不足两个独立候选来源单元；单一来源或完全转载不等于观点不一致。",
+            "G": "逐条计算后等权平均：已知游戏25 + 原文明确提及游戏15 + 非其他主题的规则置信值×35 + 玩家相关操作主题词种类min(k,3)/3×25；不因新闻数或AppID加满分。本组各项均值=[25.0, 15.0, 29.75, 16.67]。该规则未校准，不是玩家需求测量；聚合条数不增加分值。",
+            "S": "S=αR+βT+γC+δG；正权重维度有缺失则为空，不填零、不重分配权重。",
+            "information": "信息价值=(αR+γC+δG)/(α+γ+δ)，仅全部正权重信息维度可用时计算。"
+          },
+          "weights": {
+            "alpha": 0.3,
+            "beta": 0.25,
+            "gamma": 0.25,
+            "delta": 0.2
+          },
+          "heat_notice": "暂无真实热度数据",
+          "score_notice": "信息价值评分证据不足；只展示已知维度，不生成伪完整分数。"
+        }
+      },
+      {
+        "hotspot_id": "734d9987581711bce817",
+        "title": "Dota 2 patch 7.42 hauls Valve's MOBA out of the late-game sludge",
+        "game_name": "Dota 2",
+        "news_count": 2,
+        "source_count": 1,
+        "aggregation_confidence": 0.88,
+        "aggregation_scope": "event_candidate",
+        "first_seen_at": "2026-12-06T08:39:18.349797+00:00",
+        "last_seen_at": "2026-12-06T08:39:18.349897+00:00",
+        "titles": [
+          "7.42 Gameplay Update",
+          "Dota 2 patch 7.42 hauls Valve's MOBA out of the late-game sludge"
+        ],
+        "evidence_urls": [
+          "https://steamstore-a.akamaihd.net/news/externalpost/PCGamesN/1849827110428213",
+          "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110425804"
+        ],
+        "aggregation_evidence": [
+          {
+            "left_external_id": "570:1849827110428213",
+            "right_external_id": "570:1849827110425804",
+            "confidence": 0.88,
+            "evidence": [
+              "same_known_game_and_provenance",
+              "publication_span_hours=16.1",
+              "exact_version=7.42",
+              "shared_substantive_body_terms",
+              "shared_title_terms=",
+              "shared_body_terms=abilities,full,here,hero,out,speed",
+              "body_term_containment=0.316"
+            ]
+          }
+        ],
+        "reviewed_score": {
+          "version": "evidence_v2",
+          "reliability_score": null,
+          "trend_score": null,
+          "consistency_score": null,
+          "relevance_score": 75.42,
+          "composite_score": null,
+          "information_value_score": null,
+          "player_heat_score": null,
+          "information_evidence_coverage": 0.2667,
+          "missing_metrics": [
+            "R",
+            "T",
+            "C"
+          ],
+          "evidence": {
+            "R": "证据不足：至少一个来源没有明确评级，不自动给 Steam 或聚合转载高分。",
+            "T": "热度证据不足：需要每条关联记录在所选窗口内至少三个同口径真实互动快照，覆盖至少半个窗口且观测不早于发布；不使用新闻条数或单次累计互动数推算。",
+            "C": "证据不足：不足两个独立候选来源单元；单一来源或完全转载不等于观点不一致。",
+            "G": "逐条计算后等权平均：已知游戏25 + 原文明确提及游戏15 + 非其他主题的规则置信值×35 + 玩家相关操作主题词种类min(k,3)/3×25；不因新闻数或AppID加满分。本组各项均值=[25.0, 7.5, 26.25, 16.67]。该规则未校准，不是玩家需求测量；聚合条数不增加分值。",
+            "S": "S=αR+βT+γC+δG；正权重维度有缺失则为空，不填零、不重分配权重。",
+            "information": "信息价值=(αR+γC+δG)/(α+γ+δ)，仅全部正权重信息维度可用时计算。"
+          },
+          "weights": {
+            "alpha": 0.3,
+            "beta": 0.25,
+            "gamma": 0.25,
+            "delta": 0.2
+          },
+          "heat_notice": "暂无真实热度数据",
+          "score_notice": "信息价值评分证据不足；只展示已知维度，不生成伪完整分数。"
+        }
+      }
+    ],
+    "known_information_scores": 0,
+    "known_composite_scores": 0,
+    "known_player_heat_scores": 0,
+    "G_distribution": {
+      "86.42": 2,
+      "79.75": 1,
+      "75.42": 1,
+      "71.42": 2,
+      "69.75": 5,
+      "64.5": 2,
+      "60.92": 1,
+      "54.75": 6,
+      "48.33": 3,
+      "40.0": 5,
+      "33.33": 2,
+      "25.0": 3
+    },
+    "groups": [
+      {
+        "hotspot_id": "057c602b98ad24ef77b7",
+        "title": "Apex Legends: Latest Update 11/25/2026",
+        "game_name": "Apex Legends",
+        "news_count": 1,
+        "source_count": 1,
+        "aggregation_confidence": null,
+        "aggregation_scope": "single_record",
+        "first_seen_at": "2026-12-06T08:39:22.489421+00:00",
+        "last_seen_at": "2026-12-06T08:39:22.489421+00:00",
+        "titles": [
+          "Apex Legends: Latest Update 11/25/2026"
+        ],
+        "evidence_urls": [
+          "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852982409"
+        ],
+        "aggregation_evidence": [],
+        "reviewed_score": {
+          "version": "evidence_v2",
+          "reliability_score": null,
+          "trend_score": null,
+          "consistency_score": null,
+          "relevance_score": 86.42,
+          "composite_score": null,
+          "information_value_score": null,
+          "player_heat_score": null,
+          "information_evidence_coverage": 0.2667,
+          "missing_metrics": [
+            "R",
+            "T",
+            "C"
+          ],
+          "evidence": {
+            "R": "证据不足：至少一个来源没有明确评级，不自动给 Steam 或聚合转载高分。",
+            "T": "热度证据不足：需要每条关联记录在所选窗口内至少三个同口径真实互动快照，覆盖至少半个窗口且观测不早于发布；不使用新闻条数或单次累计互动数推算。",
+            "C": "证据不足：不足两个独立候选来源单元；单一来源或完全转载不等于观点不一致。",
+            "G": "逐条计算后等权平均：已知游戏25 + 原文明确提及游戏15 + 非其他主题的规则置信值×35 + 玩家相关操作主题词种类min(k,3)/3×25；不因新闻数或AppID加满分。本组各项均值=[25.0, 15.0, 29.75, 16.67]。该规则未校准，不是玩家需求测量；聚合条数不增加分值。",
+            "S": "S=αR+βT+γC+δG；正权重维度有缺失则为空，不填零、不重分配权重。",
+            "information": "信息价值=(αR+γC+δG)/(α+γ+δ)，仅全部正权重信息维度可用时计算。"
+          },
+          "weights": {
+            "alpha": 0.3,
+            "beta": 0.25,
+            "gamma": 0.25,
+            "delta": 0.2
+          },
+          "heat_notice": "暂无真实热度数据",
+          "score_notice": "信息价值评分证据不足；只展示已知维度，不生成伪完整分数。"
+        }
+      },
+      {
+        "hotspot_id": "6d2159984f4a92e45175",
+        "title": "PGC 2026 · survival stage（赛事系列报道）",
+        "game_name": "PUBG",
+        "news_count": 4,
+        "source_count": 1,
+        "aggregation_confidence": 0.92,
+        "aggregation_scope": "named_event_series",
+        "first_seen_at": "2026-12-06T08:39:20.338896+00:00",
+        "last_seen_at": "2026-12-06T08:39:20.339067+00:00",
+        "titles": [
+          "PGC 2026: Survival Stage Day 1 is LIVE!",
+          "PGC 2026: Survival Stage Day 2 is LIVE!",
+          "PGC 2026: Survival Stage Day 3 is LIVE!",
+          "PGC 2026: Survival Stage Day 4 is LIVE!"
+        ],
+        "evidence_urls": [
+          "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567567499",
+          "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567570472",
+          "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567575024",
+          "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567580985"
+        ],
+        "aggregation_evidence": [
+          {
+            "left_external_id": "578080:1851095567580985",
+            "right_external_id": "578080:1851095567575024",
+            "confidence": 0.92,
+            "evidence": [
+              "same_known_game_and_provenance",
+              "publication_span_hours=35.0",
+              "tournament_edition_stage=('pgc', '2026', 'survival stage')",
+              "daily_updates_of_one_named_series",
+              "shared_title_terms=pgc,survival",
+              "shared_body_terms=above,accumulated,achievements,across,actual,added,additional,affected,after,again,align,allowing",
+              "body_term_containment=1.000"
+            ]
+          },
+          {
+            "left_external_id": "578080:1851095567580985",
+            "right_external_id": "578080:1851095567570472",
+            "confidence": 0.92,
+            "evidence": [
+              "same_known_game_and_provenance",
+              "publication_span_hours=58.0",
+              "tournament_edition_stage=('pgc', '2026', 'survival stage')",
+              "daily_updates_of_one_named_series",
+              "shared_title_terms=pgc,survival",
+              "shared_body_terms=above,accumulated,achievements,across,actual,added,additional,affected,after,again,align,allowing",
+              "body_term_containment=1.000"
+            ]
+          },
+          {
+            "left_external_id": "578080:1851095567580985",
+            "right_external_id": "578080:1851095567567499",
+            "confidence": 0.92,
+            "evidence": [
+              "same_known_game_and_provenance",
+              "publication_span_hours=71.4",
+              "tournament_edition_stage=('pgc', '2026', 'survival stage')",
+              "daily_updates_of_one_named_series",
+              "shared_title_terms=pgc,survival",
+              "shared_body_terms=above,accumulated,achievements,across,actual,added,additional,affected,after,again,align,allowing",
+              "body_term_containment=1.000"
+            ]
+          },
+          {
+            "left_external_id": "578080:1851095567575024",
+            "right_external_id": "578080:1851095567570472",
+            "confidence": 0.92,
+            "evidence": [
+              "same_known_game_and_provenance",
+              "publication_span_hours=23.0",
+              "tournament_edition_stage=('pgc', '2026', 'survival stage')",
+              "daily_updates_of_one_named_series",
+              "shared_title_terms=pgc,survival",
+              "shared_body_terms=above,accumulated,achievements,across,actual,added,additional,affected,after,again,align,allowing",
+              "body_term_containment=1.000"
+            ]
+          },
+          {
+            "left_external_id": "578080:1851095567575024",
+            "right_external_id": "578080:1851095567567499",
+            "confidence": 0.92,
+            "evidence": [
+              "same_known_game_and_provenance",
+              "publication_span_hours=36.4",
+              "tournament_edition_stage=('pgc', '2026', 'survival stage')",
+              "daily_updates_of_one_named_series",
+              "shared_title_terms=pgc,survival",
+              "shared_body_terms=above,accumulated,achievements,across,actual,added,additional,affected,after,again,align,allowing",
+              "body_term_containment=1.000"
+            ]
+          },
+          {
+            "left_external_id": "578080:1851095567570472",
+            "right_external_id": "578080:1851095567567499",
+            "confidence": 0.92,
+            "evidence": [
+              "same_known_game_and_provenance",
+              "publication_span_hours=13.4",
+              "tournament_edition_stage=('pgc', '2026', 'survival stage')",
+              "daily_updates_of_one_named_series",
+              "shared_title_terms=pgc,survival",
+              "shared_body_terms=above,accumulated,achievements,across,actual,added,additional,affected,after,again,align,allowing",
+              "body_term_containment=1.000"
+            ]
+          }
+        ],
+        "reviewed_score": {
+          "version": "evidence_v2",
+          "reliability_score": null,
+          "trend_score": null,
+          "consistency_score": null,
+          "relevance_score": 86.42,
+          "composite_score": null,
+          "information_value_score": null,
+          "player_heat_score": null,
+          "information_evidence_coverage": 0.2667,
+          "missing_metrics": [
+            "R",
+            "T",
+            "C"
+          ],
+          "evidence": {
+            "R": "证据不足：至少一个来源没有明确评级，不自动给 Steam 或聚合转载高分。",
+            "T": "热度证据不足：需要每条关联记录在所选窗口内至少三个同口径真实互动快照，覆盖至少半个窗口且观测不早于发布；不使用新闻条数或单次累计互动数推算。",
+            "C": "证据不足：不足两个独立候选来源单元；单一来源或完全转载不等于观点不一致。",
+            "G": "逐条计算后等权平均：已知游戏25 + 原文明确提及游戏15 + 非其他主题的规则置信值×35 + 玩家相关操作主题词种类min(k,3)/3×25；不因新闻数或AppID加满分。本组各项均值=[25.0, 15.0, 29.75, 16.67]。该规则未校准，不是玩家需求测量；聚合条数不增加分值。",
+            "S": "S=αR+βT+γC+δG；正权重维度有缺失则为空，不填零、不重分配权重。",
+            "information": "信息价值=(αR+γC+δG)/(α+γ+δ)，仅全部正权重信息维度可用时计算。"
+          },
+          "weights": {
+            "alpha": 0.3,
+            "beta": 0.25,
+            "gamma": 0.25,
+            "delta": 0.2
+          },
+          "heat_notice": "暂无真实热度数据",
+          "score_notice": "信息价值评分证据不足；只展示已知维度，不生成伪完整分数。"
+        }
+      },
+      {
+        "hotspot_id": "16f2a128a5c77025e55b",
+        "title": "The Cobbled Road to Singapore",
+        "game_name": "CS2",
+        "news_count": 1,
+        "source_count": 1,
+        "aggregation_confidence": null,
+        "aggregation_scope": "single_record",
+        "first_seen_at": "2026-12-06T08:39:16.246174+00:00",
+        "last_seen_at": "2026-12-06T08:39:16.246174+00:00",
+        "titles": [
+          "The Cobbled Road to Singapore"
+        ],
+        "evidence_urls": [
+          "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110421973"
+        ],
+        "aggregation_evidence": [],
+        "reviewed_score": {
+          "version": "evidence_v2",
+          "reliability_score": null,
+          "trend_score": null,
+          "consistency_score": null,
+          "relevance_score": 79.75,
+          "composite_score": null,
+          "information_value_score": null,
+          "player_heat_score": null,
+          "information_evidence_coverage": 0.2667,
+          "missing_metrics": [
+            "R",
+            "T",
+            "C"
+          ],
+          "evidence": {
+            "R": "证据不足：至少一个来源没有明确评级，不自动给 Steam 或聚合转载高分。",
+            "T": "热度证据不足：需要每条关联记录在所选窗口内至少三个同口径真实互动快照，覆盖至少半个窗口且观测不早于发布；不使用新闻条数或单次累计互动数推算。",
+            "C": "证据不足：不足两个独立候选来源单元；单一来源或完全转载不等于观点不一致。",
+            "G": "逐条计算后等权平均：已知游戏25 + 原文明确提及游戏15 + 非其他主题的规则置信值×35 + 玩家相关操作主题词种类min(k,3)/3×25；不因新闻数或AppID加满分。本组各项均值=[25.0, 0.0, 29.75, 25.0]。该规则未校准，不是玩家需求测量；聚合条数不增加分值。",
+            "S": "S=αR+βT+γC+δG；正权重维度有缺失则为空，不填零、不重分配权重。",
+            "information": "信息价值=(αR+γC+δG)/(α+γ+δ)，仅全部正权重信息维度可用时计算。"
+          },
+          "weights": {
+            "alpha": 0.3,
+            "beta": 0.25,
+            "gamma": 0.25,
+            "delta": 0.2
+          },
+          "heat_notice": "暂无真实热度数据",
+          "score_notice": "信息价值评分证据不足；只展示已知维度，不生成伪完整分数。"
+        }
+      },
+      {
+        "hotspot_id": "734d9987581711bce817",
+        "title": "Dota 2 patch 7.42 hauls Valve's MOBA out of the late-game sludge",
+        "game_name": "Dota 2",
+        "news_count": 2,
+        "source_count": 1,
+        "aggregation_confidence": 0.88,
+        "aggregation_scope": "event_candidate",
+        "first_seen_at": "2026-12-06T08:39:18.349797+00:00",
+        "last_seen_at": "2026-12-06T08:39:18.349897+00:00",
+        "titles": [
+          "7.42 Gameplay Update",
+          "Dota 2 patch 7.42 hauls Valve's MOBA out of the late-game sludge"
+        ],
+        "evidence_urls": [
+          "https://steamstore-a.akamaihd.net/news/externalpost/PCGamesN/1849827110428213",
+          "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110425804"
+        ],
+        "aggregation_evidence": [
+          {
+            "left_external_id": "570:1849827110428213",
+            "right_external_id": "570:1849827110425804",
+            "confidence": 0.88,
+            "evidence": [
+              "same_known_game_and_provenance",
+              "publication_span_hours=16.1",
+              "exact_version=7.42",
+              "shared_substantive_body_terms",
+              "shared_title_terms=",
+              "shared_body_terms=abilities,full,here,hero,out,speed",
+              "body_term_containment=0.316"
+            ]
+          }
+        ],
+        "reviewed_score": {
+          "version": "evidence_v2",
+          "reliability_score": null,
+          "trend_score": null,
+          "consistency_score": null,
+          "relevance_score": 75.42,
+          "composite_score": null,
+          "information_value_score": null,
+          "player_heat_score": null,
+          "information_evidence_coverage": 0.2667,
+          "missing_metrics": [
+            "R",
+            "T",
+            "C"
+          ],
+          "evidence": {
+            "R": "证据不足：至少一个来源没有明确评级，不自动给 Steam 或聚合转载高分。",
+            "T": "热度证据不足：需要每条关联记录在所选窗口内至少三个同口径真实互动快照，覆盖至少半个窗口且观测不早于发布；不使用新闻条数或单次累计互动数推算。",
+            "C": "证据不足：不足两个独立候选来源单元；单一来源或完全转载不等于观点不一致。",
+            "G": "逐条计算后等权平均：已知游戏25 + 原文明确提及游戏15 + 非其他主题的规则置信值×35 + 玩家相关操作主题词种类min(k,3)/3×25；不因新闻数或AppID加满分。本组各项均值=[25.0, 7.5, 26.25, 16.67]。该规则未校准，不是玩家需求测量；聚合条数不增加分值。",
+            "S": "S=αR+βT+γC+δG；正权重维度有缺失则为空，不填零、不重分配权重。",
+            "information": "信息价值=(αR+γC+δG)/(α+γ+δ)，仅全部正权重信息维度可用时计算。"
+          },
+          "weights": {
+            "alpha": 0.3,
+            "beta": 0.25,
+            "gamma": 0.25,
+            "delta": 0.2
+          },
+          "heat_notice": "暂无真实热度数据",
+          "score_notice": "信息价值评分证据不足；只展示已知维度，不生成伪完整分数。"
+        }
+      },
+      {
+        "hotspot_id": "3b504a2c8c16bdf7adc4",
+        "title": "Counter-Strike 2 Update",
+        "game_name": "CS2",
+        "news_count": 1,
+        "source_count": 1,
+        "aggregation_confidence": null,
+        "aggregation_scope": "single_record",
+        "first_seen_at": "2026-12-06T08:39:16.246162+00:00",
+        "last_seen_at": "2026-12-06T08:39:16.246162+00:00",
+        "titles": [
+          "Counter-Strike 2 Update"
+        ],
+        "evidence_urls": [
+          "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110421976"
+        ],
+        "aggregation_evidence": [],
+        "reviewed_score": {
+          "version": "evidence_v2",
+          "reliability_score": null,
+          "trend_score": null,
+          "consistency_score": null,
+          "relevance_score": 71.42,
+          "composite_score": null,
+          "information_value_score": null,
+          "player_heat_score": null,
+          "information_evidence_coverage": 0.2667,
+          "missing_metrics": [
+            "R",
+            "T",
+            "C"
+          ],
+          "evidence": {
+            "R": "证据不足：至少一个来源没有明确评级，不自动给 Steam 或聚合转载高分。",
+            "T": "热度证据不足：需要每条关联记录在所选窗口内至少三个同口径真实互动快照，覆盖至少半个窗口且观测不早于发布；不使用新闻条数或单次累计互动数推算。",
+            "C": "证据不足：不足两个独立候选来源单元；单一来源或完全转载不等于观点不一致。",
+            "G": "逐条计算后等权平均：已知游戏25 + 原文明确提及游戏15 + 非其他主题的规则置信值×35 + 玩家相关操作主题词种类min(k,3)/3×25；不因新闻数或AppID加满分。本组各项均值=[25.0, 0.0, 29.75, 16.67]。该规则未校准，不是玩家需求测量；聚合条数不增加分值。",
+            "S": "S=αR+βT+γC+δG；正权重维度有缺失则为空，不填零、不重分配权重。",
+            "information": "信息价值=(αR+γC+δG)/(α+γ+δ)，仅全部正权重信息维度可用时计算。"
+          },
+          "weights": {
+            "alpha": 0.3,
+            "beta": 0.25,
+            "gamma": 0.25,
+            "delta": 0.2
+          },
+          "heat_notice": "暂无真实热度数据",
+          "score_notice": "信息价值评分证据不足；只展示已知维度，不生成伪完整分数。"
+        }
+      },
+      {
+        "hotspot_id": "c0cf5c9064d642735978",
+        "title": "[AMA] Let’s talk about Weapons and Legends Balance",
+        "game_name": "Apex Legends",
+        "news_count": 1,
+        "source_count": 1,
+        "aggregation_confidence": null,
+        "aggregation_scope": "single_record",
+        "first_seen_at": "2026-12-06T08:39:22.489514+00:00",
+        "last_seen_at": "2026-12-06T08:39:22.489514+00:00",
+        "titles": [
+          "[AMA] Let’s talk about Weapons and Legends Balance"
+        ],
+        "evidence_urls": [
+          "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110447151"
+        ],
+        "aggregation_evidence": [],
+        "reviewed_score": {
+          "version": "evidence_v2",
+          "reliability_score": null,
+          "trend_score": null,
+          "consistency_score": null,
+          "relevance_score": 71.42,
+          "composite_score": null,
+          "information_value_score": null,
+          "player_heat_score": null,
+          "information_evidence_coverage": 0.2667,
+          "missing_metrics": [
+            "R",
+            "T",
+            "C"
+          ],
+          "evidence": {
+            "R": "证据不足：至少一个来源没有明确评级，不自动给 Steam 或聚合转载高分。",
+            "T": "热度证据不足：需要每条关联记录在所选窗口内至少三个同口径真实互动快照，覆盖至少半个窗口且观测不早于发布；不使用新闻条数或单次累计互动数推算。",
+            "C": "证据不足：不足两个独立候选来源单元；单一来源或完全转载不等于观点不一致。",
+            "G": "逐条计算后等权平均：已知游戏25 + 原文明确提及游戏15 + 非其他主题的规则置信值×35 + 玩家相关操作主题词种类min(k,3)/3×25；不因新闻数或AppID加满分。本组各项均值=[25.0, 0.0, 29.75, 16.67]。该规则未校准，不是玩家需求测量；聚合条数不增加分值。",
+            "S": "S=αR+βT+γC+δG；正权重维度有缺失则为空，不填零、不重分配权重。",
+            "information": "信息价值=(αR+γC+δG)/(α+γ+δ)，仅全部正权重信息维度可用时计算。"
+          },
+          "weights": {
+            "alpha": 0.3,
+            "beta": 0.25,
+            "gamma": 0.25,
+            "delta": 0.2
+          },
+          "heat_notice": "暂无真实热度数据",
+          "score_notice": "信息价值评分证据不足；只展示已知维度，不生成伪完整分数。"
+        }
+      },
+      {
+        "hotspot_id": "2d90e4e9d15b11f43a17",
+        "title": "Competitive Integrity Update: Modified PlayStation 4 Consoles",
+        "game_name": "Apex Legends",
+        "news_count": 1,
+        "source_count": 1,
+        "aggregation_confidence": null,
+        "aggregation_scope": "single_record",
+        "first_seen_at": "2026-12-06T08:39:22.489384+00:00",
+        "last_seen_at": "2026-12-06T08:39:22.489384+00:00",
+        "titles": [
+          "Competitive Integrity Update: Modified PlayStation 4 Consoles"
+        ],
+        "evidence_urls": [
+          "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852987287"
+        ],
+        "aggregation_evidence": [],
+        "reviewed_score": {
+          "version": "evidence_v2",
+          "reliability_score": null,
+          "trend_score": null,
+          "consistency_score": null,
+          "relevance_score": 69.75,
+          "composite_score": null,
+          "information_value_score": null,
+          "player_heat_score": null,
+          "information_evidence_coverage": 0.2667,
+          "missing_metrics": [
+            "R",
+            "T",
+            "C"
+          ],
+          "evidence": {
+            "R": "证据不足：至少一个来源没有明确评级，不自动给 Steam 或聚合转载高分。",
+            "T": "热度证据不足：需要每条关联记录在所选窗口内至少三个同口径真实互动快照，覆盖至少半个窗口且观测不早于发布；不使用新闻条数或单次累计互动数推算。",
+            "C": "证据不足：不足两个独立候选来源单元；单一来源或完全转载不等于观点不一致。",
+            "G": "逐条计算后等权平均：已知游戏25 + 原文明确提及游戏15 + 非其他主题的规则置信值×35 + 玩家相关操作主题词种类min(k,3)/3×25；不因新闻数或AppID加满分。本组各项均值=[25.0, 15.0, 29.75, 0.0]。该规则未校准，不是玩家需求测量；聚合条数不增加分值。",
+            "S": "S=αR+βT+γC+δG；正权重维度有缺失则为空，不填零、不重分配权重。",
+            "information": "信息价值=(αR+γC+δG)/(α+γ+δ)，仅全部正权重信息维度可用时计算。"
+          },
+          "weights": {
+            "alpha": 0.3,
+            "beta": 0.25,
+            "gamma": 0.25,
+            "delta": 0.2
+          },
+          "heat_notice": "暂无真实热度数据",
+          "score_notice": "信息价值评分证据不足；只展示已知维度，不生成伪完整分数。"
+        }
+      },
+      {
+        "hotspot_id": "5614ba7a2334afb9cae9",
+        "title": "Stardew Valley players are theorizing next year's 1.7 update will expand the soulless corporate JojaMart route",
+        "game_name": "Stardew Valley",
+        "news_count": 1,
+        "source_count": 1,
+        "aggregation_confidence": null,
+        "aggregation_scope": "single_record",
+        "first_seen_at": "2026-12-06T08:39:24.532498+00:00",
+        "last_seen_at": "2026-12-06T08:39:24.532498+00:00",
+        "titles": [
+          "Stardew Valley players are theorizing next year's 1.7 update will expand the soulless corporate JojaMart route"
+        ],
+        "evidence_urls": [
+          "https://steamstore-a.akamaihd.net/news/externalpost/PC%20Gamer/1851095567583335"
+        ],
+        "aggregation_evidence": [],
+        "reviewed_score": {
+          "version": "evidence_v2",
+          "reliability_score": null,
+          "trend_score": null,
+          "consistency_score": null,
+          "relevance_score": 69.75,
+          "composite_score": null,
+          "information_value_score": null,
+          "player_heat_score": null,
+          "information_evidence_coverage": 0.2667,
+          "missing_metrics": [
+            "R",
+            "T",
+            "C"
+          ],
+          "evidence": {
+            "R": "证据不足：至少一个来源没有明确评级，不自动给 Steam 或聚合转载高分。",
+            "T": "热度证据不足：需要每条关联记录在所选窗口内至少三个同口径真实互动快照，覆盖至少半个窗口且观测不早于发布；不使用新闻条数或单次累计互动数推算。",
+            "C": "证据不足：不足两个独立候选来源单元；单一来源或完全转载不等于观点不一致。",
+            "G": "逐条计算后等权平均：已知游戏25 + 原文明确提及游戏15 + 非其他主题的规则置信值×35 + 玩家相关操作主题词种类min(k,3)/3×25；不因新闻数或AppID加满分。本组各项均值=[25.0, 15.0, 29.75, 0.0]。该规则未校准，不是玩家需求测量；聚合条数不增加分值。",
+            "S": "S=αR+βT+γC+δG；正权重维度有缺失则为空，不填零、不重分配权重。",
+            "information": "信息价值=(αR+γC+δG)/(α+γ+δ)，仅全部正权重信息维度可用时计算。"
+          },
+          "weights": {
+            "alpha": 0.3,
+            "beta": 0.25,
+            "gamma": 0.25,
+            "delta": 0.2
+          },
+          "heat_notice": "暂无真实热度数据",
+          "score_notice": "信息价值评分证据不足；只展示已知维度，不生成伪完整分数。"
+        }
+      },
+      {
+        "hotspot_id": "5d060b7c9acc753010fa",
+        "title": "Настоящий аирдроп в Стамбуле, бесплатные скины и 1000 G-COIN - анонсирована кампания PUBG UNITED 2026",
+        "game_name": "PUBG",
+        "news_count": 1,
+        "source_count": 1,
+        "aggregation_confidence": null,
+        "aggregation_scope": "single_record",
+        "first_seen_at": "2026-12-06T08:39:20.339030+00:00",
+        "last_seen_at": "2026-12-06T08:39:20.339030+00:00",
+        "titles": [
+          "Настоящий аирдроп в Стамбуле, бесплатные скины и 1000 G-COIN - анонсирована кампания PUBG UNITED 2026"
+        ],
+        "evidence_urls": [
+          "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru%20-%20%D0%BE%D1%84%D0%B8%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F%20%D0%B3%D1%80%D1%83%D0%BF%D0%BF%D0%B0/1851095567567730"
+        ],
+        "aggregation_evidence": [],
+        "reviewed_score": {
+          "version": "evidence_v2",
+          "reliability_score": null,
+          "trend_score": null,
+          "consistency_score": null,
+          "relevance_score": 69.75,
+          "composite_score": null,
+          "information_value_score": null,
+          "player_heat_score": null,
+          "information_evidence_coverage": 0.2667,
+          "missing_metrics": [
+            "R",
+            "T",
+            "C"
+          ],
+          "evidence": {
+            "R": "证据不足：至少一个来源没有明确评级，不自动给 Steam 或聚合转载高分。",
+            "T": "热度证据不足：需要每条关联记录在所选窗口内至少三个同口径真实互动快照，覆盖至少半个窗口且观测不早于发布；不使用新闻条数或单次累计互动数推算。",
+            "C": "证据不足：不足两个独立候选来源单元；单一来源或完全转载不等于观点不一致。",
+            "G": "逐条计算后等权平均：已知游戏25 + 原文明确提及游戏15 + 非其他主题的规则置信值×35 + 玩家相关操作主题词种类min(k,3)/3×25；不因新闻数或AppID加满分。本组各项均值=[25.0, 15.0, 29.75, 0.0]。该规则未校准，不是玩家需求测量；聚合条数不增加分值。",
+            "S": "S=αR+βT+γC+δG；正权重维度有缺失则为空，不填零、不重分配权重。",
+            "information": "信息价值=(αR+γC+δG)/(α+γ+δ)，仅全部正权重信息维度可用时计算。"
+          },
+          "weights": {
+            "alpha": 0.3,
+            "beta": 0.25,
+            "gamma": 0.25,
+            "delta": 0.2
+          },
+          "heat_notice": "暂无真实热度数据",
+          "score_notice": "信息价值评分证据不足；只展示已知维度，不生成伪完整分数。"
+        }
+      },
+      {
+        "hotspot_id": "a3b9d0493e2b43de0148",
+        "title": "Apex Legends: Latest Update 11/16/2026",
+        "game_name": "Apex Legends",
+        "news_count": 1,
+        "source_count": 1,
+        "aggregation_confidence": null,
+        "aggregation_scope": "single_record",
+        "first_seen_at": "2026-12-06T08:39:22.489564+00:00",
+        "last_seen_at": "2026-12-06T08:39:22.489564+00:00",
+        "titles": [
+          "Apex Legends: Latest Update 11/16/2026"
+        ],
+        "evidence_urls": [
+          "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110426441"
+        ],
+        "aggregation_evidence": [],
+        "reviewed_score": {
+          "version": "evidence_v2",
+          "reliability_score": null,
+          "trend_score": null,
+          "consistency_score": null,
+          "relevance_score": 69.75,
+          "composite_score": null,
+          "information_value_score": null,
+          "player_heat_score": null,
+          "information_evidence_coverage": 0.2667,
+          "missing_metrics": [
+            "R",
+            "T",
+            "C"
+          ],
+          "evidence": {
+            "R": "证据不足：至少一个来源没有明确评级，不自动给 Steam 或聚合转载高分。",
+            "T": "热度证据不足：需要每条关联记录在所选窗口内至少三个同口径真实互动快照，覆盖至少半个窗口且观测不早于发布；不使用新闻条数或单次累计互动数推算。",
+            "C": "证据不足：不足两个独立候选来源单元；单一来源或完全转载不等于观点不一致。",
+            "G": "逐条计算后等权平均：已知游戏25 + 原文明确提及游戏15 + 非其他主题的规则置信值×35 + 玩家相关操作主题词种类min(k,3)/3×25；不因新闻数或AppID加满分。本组各项均值=[25.0, 15.0, 29.75, 0.0]。该规则未校准，不是玩家需求测量；聚合条数不增加分值。",
+            "S": "S=αR+βT+γC+δG；正权重维度有缺失则为空，不填零、不重分配权重。",
+            "information": "信息价值=(αR+γC+δG)/(α+γ+δ)，仅全部正权重信息维度可用时计算。"
+          },
+          "weights": {
+            "alpha": 0.3,
+            "beta": 0.25,
+            "gamma": 0.25,
+            "delta": 0.2
+          },
+          "heat_notice": "暂无真实热度数据",
+          "score_notice": "信息价值评分证据不足；只展示已知维度，不生成伪完整分数。"
+        }
+      },
+      {
+        "hotspot_id": "f560fc80280d9b924d1d",
+        "title": "Apex Legends: Latest Update 11/17/2026",
+        "game_name": "Apex Legends",
+        "news_count": 1,
+        "source_count": 1,
+        "aggregation_confidence": null,
+        "aggregation_scope": "single_record",
+        "first_seen_at": "2026-12-06T08:39:22.489592+00:00",
+        "last_seen_at": "2026-12-06T08:39:22.489592+00:00",
+        "titles": [
+          "Apex Legends: Latest Update 11/17/2026"
+        ],
+        "evidence_urls": [
+          "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849458702695438"
+        ],
+        "aggregation_evidence": [],
+        "reviewed_score": {
+          "version": "evidence_v2",
+          "reliability_score": null,
+          "trend_score": null,
+          "consistency_score": null,
+          "relevance_score": 69.75,
+          "composite_score": null,
+          "information_value_score": null,
+          "player_heat_score": null,
+          "information_evidence_coverage": 0.2667,
+          "missing_metrics": [
+            "R",
+            "T",
+            "C"
+          ],
+          "evidence": {
+            "R": "证据不足：至少一个来源没有明确评级，不自动给 Steam 或聚合转载高分。",
+            "T": "热度证据不足：需要每条关联记录在所选窗口内至少三个同口径真实互动快照，覆盖至少半个窗口且观测不早于发布；不使用新闻条数或单次累计互动数推算。",
+            "C": "证据不足：不足两个独立候选来源单元；单一来源或完全转载不等于观点不一致。",
+            "G": "逐条计算后等权平均：已知游戏25 + 原文明确提及游戏15 + 非其他主题的规则置信值×35 + 玩家相关操作主题词种类min(k,3)/3×25；不因新闻数或AppID加满分。本组各项均值=[25.0, 15.0, 29.75, 0.0]。该规则未校准，不是玩家需求测量；聚合条数不增加分值。",
+            "S": "S=αR+βT+γC+δG；正权重维度有缺失则为空，不填零、不重分配权重。",
+            "information": "信息价值=(αR+γC+δG)/(α+γ+δ)，仅全部正权重信息维度可用时计算。"
+          },
+          "weights": {
+            "alpha": 0.3,
+            "beta": 0.25,
+            "gamma": 0.25,
+            "delta": 0.2
+          },
+          "heat_notice": "暂无真实热度数据",
+          "score_notice": "信息价值评分证据不足；只展示已知维度，不生成伪完整分数。"
+        }
+      },
+      {
+        "hotspot_id": "1c9a9d9b695798a0f1cc",
+        "title": "Stardew Valley Merchandise Spotlight",
+        "game_name": "Stardew Valley",
+        "news_count": 1,
+        "source_count": 1,
+        "aggregation_confidence": null,
+        "aggregation_scope": "single_record",
+        "first_seen_at": "2026-12-06T08:39:24.532635+00:00",
+        "last_seen_at": "2026-12-06T08:39:24.532635+00:00",
+        "titles": [
+          "Stardew Valley Merchandise Spotlight"
+        ],
+        "evidence_urls": [
+          "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110433709"
+        ],
+        "aggregation_evidence": [],
+        "reviewed_score": {
+          "version": "evidence_v2",
+          "reliability_score": null,
+          "trend_score": null,
+          "consistency_score": null,
+          "relevance_score": 64.5,
+          "composite_score": null,
+          "information_value_score": null,
+          "player_heat_score": null,
+          "information_evidence_coverage": 0.2667,
+          "missing_metrics": [
+            "R",
+            "T",
+            "C"
+          ],
+          "evidence": {
+            "R": "证据不足：至少一个来源没有明确评级，不自动给 Steam 或聚合转载高分。",
+            "T": "热度证据不足：需要每条关联记录在所选窗口内至少三个同口径真实互动快照，覆盖至少半个窗口且观测不早于发布；不使用新闻条数或单次累计互动数推算。",
+            "C": "证据不足：不足两个独立候选来源单元；单一来源或完全转载不等于观点不一致。",
+            "G": "逐条计算后等权平均：已知游戏25 + 原文明确提及游戏15 + 非其他主题的规则置信值×35 + 玩家相关操作主题词种类min(k,3)/3×25；不因新闻数或AppID加满分。本组各项均值=[25.0, 15.0, 24.5, 0.0]。该规则未校准，不是玩家需求测量；聚合条数不增加分值。",
+            "S": "S=αR+βT+γC+δG；正权重维度有缺失则为空，不填零、不重分配权重。",
+            "information": "信息价值=(αR+γC+δG)/(α+γ+δ)，仅全部正权重信息维度可用时计算。"
+          },
+          "weights": {
+            "alpha": 0.3,
+            "beta": 0.25,
+            "gamma": 0.25,
+            "delta": 0.2
+          },
+          "heat_notice": "暂无真实热度数据",
+          "score_notice": "信息价值评分证据不足；只展示已知维度，不生成伪完整分数。"
+        }
+      },
+      {
+        "hotspot_id": "c27d1517196b170fce90",
+        "title": "Apex Legends Anti-Cheat: Javelin Two-Month Post Mortem",
+        "game_name": "Apex Legends",
+        "news_count": 1,
+        "source_count": 1,
+        "aggregation_confidence": null,
+        "aggregation_scope": "single_record",
+        "first_seen_at": "2026-12-06T08:39:22.489464+00:00",
+        "last_seen_at": "2026-12-06T08:39:22.489464+00:00",
+        "titles": [
+          "Apex Legends Anti-Cheat: Javelin Two-Month Post Mortem"
+        ],
+        "evidence_urls": [
+          "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110447315"
+        ],
+        "aggregation_evidence": [],
+        "reviewed_score": {
+          "version": "evidence_v2",
+          "reliability_score": null,
+          "trend_score": null,
+          "consistency_score": null,
+          "relevance_score": 64.5,
+          "composite_score": null,
+          "information_value_score": null,
+          "player_heat_score": null,
+          "information_evidence_coverage": 0.2667,
+          "missing_metrics": [
+            "R",
+            "T",
+            "C"
+          ],
+          "evidence": {
+            "R": "证据不足：至少一个来源没有明确评级，不自动给 Steam 或聚合转载高分。",
+            "T": "热度证据不足：需要每条关联记录在所选窗口内至少三个同口径真实互动快照，覆盖至少半个窗口且观测不早于发布；不使用新闻条数或单次累计互动数推算。",
+            "C": "证据不足：不足两个独立候选来源单元；单一来源或完全转载不等于观点不一致。",
+            "G": "逐条计算后等权平均：已知游戏25 + 原文明确提及游戏15 + 非其他主题的规则置信值×35 + 玩家相关操作主题词种类min(k,3)/3×25；不因新闻数或AppID加满分。本组各项均值=[25.0, 15.0, 24.5, 0.0]。该规则未校准，不是玩家需求测量；聚合条数不增加分值。",
+            "S": "S=αR+βT+γC+δG；正权重维度有缺失则为空，不填零、不重分配权重。",
+            "information": "信息价值=(αR+γC+δG)/(α+γ+δ)，仅全部正权重信息维度可用时计算。"
+          },
+          "weights": {
+            "alpha": 0.3,
+            "beta": 0.25,
+            "gamma": 0.25,
+            "delta": 0.2
+          },
+          "heat_notice": "暂无真实热度数据",
+          "score_notice": "信息价值评分证据不足；只展示已知维度，不生成伪完整分数。"
+        }
+      },
+      {
+        "hotspot_id": "ae3c994b237d4feff66a",
+        "title": "7.42a Gameplay Patch",
+        "game_name": "Dota 2",
+        "news_count": 1,
+        "source_count": 1,
+        "aggregation_confidence": null,
+        "aggregation_scope": "single_record",
+        "first_seen_at": "2026-12-06T08:39:18.349738+00:00",
+        "last_seen_at": "2026-12-06T08:39:18.349738+00:00",
+        "titles": [
+          "7.42a Gameplay Patch"
+        ],
+        "evidence_urls": [
+          "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852979142"
+        ],
+        "aggregation_evidence": [],
+        "reviewed_score": {
+          "version": "evidence_v2",
+          "reliability_score": null,
+          "trend_score": null,
+          "consistency_score": null,
+          "relevance_score": 60.92,
+          "composite_score": null,
+          "information_value_score": null,
+          "player_heat_score": null,
+          "information_evidence_coverage": 0.2667,
+          "missing_metrics": [
+            "R",
+            "T",
+            "C"
+          ],
+          "evidence": {
+            "R": "证据不足：至少一个来源没有明确评级，不自动给 Steam 或聚合转载高分。",
+            "T": "热度证据不足：需要每条关联记录在所选窗口内至少三个同口径真实互动快照，覆盖至少半个窗口且观测不早于发布；不使用新闻条数或单次累计互动数推算。",
+            "C": "证据不足：不足两个独立候选来源单元；单一来源或完全转载不等于观点不一致。",
+            "G": "逐条计算后等权平均：已知游戏25 + 原文明确提及游戏15 + 非其他主题的规则置信值×35 + 玩家相关操作主题词种类min(k,3)/3×25；不因新闻数或AppID加满分。本组各项均值=[25.0, 0.0, 19.25, 16.67]。该规则未校准，不是玩家需求测量；聚合条数不增加分值。",
+            "S": "S=αR+βT+γC+δG；正权重维度有缺失则为空，不填零、不重分配权重。",
+            "information": "信息价值=(αR+γC+δG)/(α+γ+δ)，仅全部正权重信息维度可用时计算。"
+          },
+          "weights": {
+            "alpha": 0.3,
+            "beta": 0.25,
+            "gamma": 0.25,
+            "delta": 0.2
+          },
+          "heat_notice": "暂无真实热度数据",
+          "score_notice": "信息价值评分证据不足；只展示已知维度，不生成伪完整分数。"
+        }
+      },
+      {
+        "hotspot_id": "00e35645927091215149",
+        "title": "Counter-Strike 2 Update",
+        "game_name": "CS2",
+        "news_count": 1,
+        "source_count": 1,
+        "aggregation_confidence": null,
+        "aggregation_scope": "single_record",
+        "first_seen_at": "2026-12-06T08:39:16.246186+00:00",
+        "last_seen_at": "2026-12-06T08:39:16.246186+00:00",
+        "titles": [
+          "Counter-Strike 2 Update"
+        ],
+        "evidence_urls": [
+          "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849192144180746"
+        ],
+        "aggregation_evidence": [],
+        "reviewed_score": {
+          "version": "evidence_v2",
+          "reliability_score": null,
+          "trend_score": null,
+          "consistency_score": null,
+          "relevance_score": 54.75,
+          "composite_score": null,
+          "information_value_score": null,
+          "player_heat_score": null,
+          "information_evidence_coverage": 0.2667,
+          "missing_metrics": [
+            "R",
+            "T",
+            "C"
+          ],
+          "evidence": {
+            "R": "证据不足：至少一个来源没有明确评级，不自动给 Steam 或聚合转载高分。",
+            "T": "热度证据不足：需要每条关联记录在所选窗口内至少三个同口径真实互动快照，覆盖至少半个窗口且观测不早于发布；不使用新闻条数或单次累计互动数推算。",
+            "C": "证据不足：不足两个独立候选来源单元；单一来源或完全转载不等于观点不一致。",
+            "G": "逐条计算后等权平均：已知游戏25 + 原文明确提及游戏15 + 非其他主题的规则置信值×35 + 玩家相关操作主题词种类min(k,3)/3×25；不因新闻数或AppID加满分。本组各项均值=[25.0, 0.0, 29.75, 0.0]。该规则未校准，不是玩家需求测量；聚合条数不增加分值。",
+            "S": "S=αR+βT+γC+δG；正权重维度有缺失则为空，不填零、不重分配权重。",
+            "information": "信息价值=(αR+γC+δG)/(α+γ+δ)，仅全部正权重信息维度可用时计算。"
+          },
+          "weights": {
+            "alpha": 0.3,
+            "beta": 0.25,
+            "gamma": 0.25,
+            "delta": 0.2
+          },
+          "heat_notice": "暂无真实热度数据",
+          "score_notice": "信息价值评分证据不足；只展示已知维度，不生成伪完整分数。"
+        }
+      },
+      {
+        "hotspot_id": "2b1dd1b2612c0657a443",
+        "title": "Map Service Report - Update 44.2",
+        "game_name": "PUBG",
+        "news_count": 1,
+        "source_count": 1,
+        "aggregation_confidence": null,
+        "aggregation_scope": "single_record",
+        "first_seen_at": "2026-12-06T08:39:20.339122+00:00",
+        "last_seen_at": "2026-12-06T08:39:20.339122+00:00",
+        "titles": [
+          "Map Service Report - Update 44.2"
+        ],
+        "evidence_urls": [
+          "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460853002006"
+        ],
+        "aggregation_evidence": [],
+        "reviewed_score": {
+          "version": "evidence_v2",
+          "reliability_score": null,
+          "trend_score": null,
+          "consistency_score": null,
+          "relevance_score": 54.75,
+          "composite_score": null,
+          "information_value_score": null,
+          "player_heat_score": null,
+          "information_evidence_coverage": 0.2667,
+          "missing_metrics": [
+            "R",
+            "T",
+            "C"
+          ],
+          "evidence": {
+            "R": "证据不足：至少一个来源没有明确评级，不自动给 Steam 或聚合转载高分。",
+            "T": "热度证据不足：需要每条关联记录在所选窗口内至少三个同口径真实互动快照，覆盖至少半个窗口且观测不早于发布；不使用新闻条数或单次累计互动数推算。",
+            "C": "证据不足：不足两个独立候选来源单元；单一来源或完全转载不等于观点不一致。",
+            "G": "逐条计算后等权平均：已知游戏25 + 原文明确提及游戏15 + 非其他主题的规则置信值×35 + 玩家相关操作主题词种类min(k,3)/3×25；不因新闻数或AppID加满分。本组各项均值=[25.0, 0.0, 29.75, 0.0]。该规则未校准，不是玩家需求测量；聚合条数不增加分值。",
+            "S": "S=αR+βT+γC+δG；正权重维度有缺失则为空，不填零、不重分配权重。",
+            "information": "信息价值=(αR+γC+δG)/(α+γ+δ)，仅全部正权重信息维度可用时计算。"
+          },
+          "weights": {
+            "alpha": 0.3,
+            "beta": 0.25,
+            "gamma": 0.25,
+            "delta": 0.2
+          },
+          "heat_notice": "暂无真实热度数据",
+          "score_notice": "信息价值评分证据不足；只展示已知维度，不生成伪完整分数。"
+        }
+      },
+      {
+        "hotspot_id": "2e423b4b7ed665e92288",
+        "title": "Counter-Strike 2 Update",
+        "game_name": "CS2",
+        "news_count": 1,
+        "source_count": 1,
+        "aggregation_confidence": null,
+        "aggregation_scope": "single_record",
+        "first_seen_at": "2026-12-06T08:39:16.246129+00:00",
+        "last_seen_at": "2026-12-06T08:39:16.246129+00:00",
+        "titles": [
+          "Counter-Strike 2 Update"
+        ],
+        "evidence_urls": [
+          "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110426557"
+        ],
+        "aggregation_evidence": [],
+        "reviewed_score": {
+          "version": "evidence_v2",
+          "reliability_score": null,
+          "trend_score": null,
+          "consistency_score": null,
+          "relevance_score": 54.75,
+          "composite_score": null,
+          "information_value_score": null,
+          "player_heat_score": null,
+          "information_evidence_coverage": 0.2667,
+          "missing_metrics": [
+            "R",
+            "T",
+            "C"
+          ],
+          "evidence": {
+            "R": "证据不足：至少一个来源没有明确评级，不自动给 Steam 或聚合转载高分。",
+            "T": "热度证据不足：需要每条关联记录在所选窗口内至少三个同口径真实互动快照，覆盖至少半个窗口且观测不早于发布；不使用新闻条数或单次累计互动数推算。",
+            "C": "证据不足：不足两个独立候选来源单元；单一来源或完全转载不等于观点不一致。",
+            "G": "逐条计算后等权平均：已知游戏25 + 原文明确提及游戏15 + 非其他主题的规则置信值×35 + 玩家相关操作主题词种类min(k,3)/3×25；不因新闻数或AppID加满分。本组各项均值=[25.0, 0.0, 29.75, 0.0]。该规则未校准，不是玩家需求测量；聚合条数不增加分值。",
+            "S": "S=αR+βT+γC+δG；正权重维度有缺失则为空，不填零、不重分配权重。",
+            "information": "信息价值=(αR+γC+δG)/(α+γ+δ)，仅全部正权重信息维度可用时计算。"
+          },
+          "weights": {
+            "alpha": 0.3,
+            "beta": 0.25,
+            "gamma": 0.25,
+            "delta": 0.2
+          },
+          "heat_notice": "暂无真实热度数据",
+          "score_notice": "信息价值评分证据不足；只展示已知维度，不生成伪完整分数。"
+        }
+      },
+      {
+        "hotspot_id": "59a861595f13e980047c",
+        "title": "Counter-Strike 2 Update",
+        "game_name": "CS2",
+        "news_count": 1,
+        "source_count": 1,
+        "aggregation_confidence": null,
+        "aggregation_scope": "single_record",
+        "first_seen_at": "2026-12-06T08:39:16.246108+00:00",
+        "last_seen_at": "2026-12-06T08:39:16.246108+00:00",
+        "titles": [
+          "Counter-Strike 2 Update"
+        ],
+        "evidence_urls": [
+          "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110444052"
+        ],
+        "aggregation_evidence": [],
+        "reviewed_score": {
+          "version": "evidence_v2",
+          "reliability_score": null,
+          "trend_score": null,
+          "consistency_score": null,
+          "relevance_score": 54.75,
+          "composite_score": null,
+          "information_value_score": null,
+          "player_heat_score": null,
+          "information_evidence_coverage": 0.2667,
+          "missing_metrics": [
+            "R",
+            "T",
+            "C"
+          ],
+          "evidence": {
+            "R": "证据不足：至少一个来源没有明确评级，不自动给 Steam 或聚合转载高分。",
+            "T": "热度证据不足：需要每条关联记录在所选窗口内至少三个同口径真实互动快照，覆盖至少半个窗口且观测不早于发布；不使用新闻条数或单次累计互动数推算。",
+            "C": "证据不足：不足两个独立候选来源单元；单一来源或完全转载不等于观点不一致。",
+            "G": "逐条计算后等权平均：已知游戏25 + 原文明确提及游戏15 + 非其他主题的规则置信值×35 + 玩家相关操作主题词种类min(k,3)/3×25；不因新闻数或AppID加满分。本组各项均值=[25.0, 0.0, 29.75, 0.0]。该规则未校准，不是玩家需求测量；聚合条数不增加分值。",
+            "S": "S=αR+βT+γC+δG；正权重维度有缺失则为空，不填零、不重分配权重。",
+            "information": "信息价值=(αR+γC+δG)/(α+γ+δ)，仅全部正权重信息维度可用时计算。"
+          },
+          "weights": {
+            "alpha": 0.3,
+            "beta": 0.25,
+            "gamma": 0.25,
+            "delta": 0.2
+          },
+          "heat_notice": "暂无真实热度数据",
+          "score_notice": "信息价值评分证据不足；只展示已知维度，不生成伪完整分数。"
+        }
+      },
+      {
+        "hotspot_id": "63e9ad9aa304ce30ce42",
+        "title": "An Update from the Anti-Cheat Team - 11/19/2026",
+        "game_name": "Apex Legends",
+        "news_count": 1,
+        "source_count": 1,
+        "aggregation_confidence": null,
+        "aggregation_scope": "single_record",
+        "first_seen_at": "2026-12-06T08:39:22.489540+00:00",
+        "last_seen_at": "2026-12-06T08:39:22.489540+00:00",
+        "titles": [
+          "An Update from the Anti-Cheat Team - 11/19/2026"
+        ],
+        "evidence_urls": [
+          "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110430249"
+        ],
+        "aggregation_evidence": [],
+        "reviewed_score": {
+          "version": "evidence_v2",
+          "reliability_score": null,
+          "trend_score": null,
+          "consistency_score": null,
+          "relevance_score": 54.75,
+          "composite_score": null,
+          "information_value_score": null,
+          "player_heat_score": null,
+          "information_evidence_coverage": 0.2667,
+          "missing_metrics": [
+            "R",
+            "T",
+            "C"
+          ],
+          "evidence": {
+            "R": "证据不足：至少一个来源没有明确评级，不自动给 Steam 或聚合转载高分。",
+            "T": "热度证据不足：需要每条关联记录在所选窗口内至少三个同口径真实互动快照，覆盖至少半个窗口且观测不早于发布；不使用新闻条数或单次累计互动数推算。",
+            "C": "证据不足：不足两个独立候选来源单元；单一来源或完全转载不等于观点不一致。",
+            "G": "逐条计算后等权平均：已知游戏25 + 原文明确提及游戏15 + 非其他主题的规则置信值×35 + 玩家相关操作主题词种类min(k,3)/3×25；不因新闻数或AppID加满分。本组各项均值=[25.0, 0.0, 29.75, 0.0]。该规则未校准，不是玩家需求测量；聚合条数不增加分值。",
+            "S": "S=αR+βT+γC+δG；正权重维度有缺失则为空，不填零、不重分配权重。",
+            "information": "信息价值=(αR+γC+δG)/(α+γ+δ)，仅全部正权重信息维度可用时计算。"
+          },
+          "weights": {
+            "alpha": 0.3,
+            "beta": 0.25,
+            "gamma": 0.25,
+            "delta": 0.2
+          },
+          "heat_notice": "暂无真实热度数据",
+          "score_notice": "信息价值评分证据不足；只展示已知维度，不生成伪完整分数。"
+        }
+      },
+      {
+        "hotspot_id": "c3e57b20adcf41d41b2b",
+        "title": "December Store Update 2026",
+        "game_name": "PUBG",
+        "news_count": 1,
+        "source_count": 1,
+        "aggregation_confidence": null,
+        "aggregation_scope": "single_record",
+        "first_seen_at": "2026-12-06T08:39:20.339134+00:00",
+        "last_seen_at": "2026-12-06T08:39:20.339134+00:00",
+        "titles": [
+          "December Store Update 2026"
+        ],
+        "evidence_urls": [
+          "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460853002005"
+        ],
+        "aggregation_evidence": [],
+        "reviewed_score": {
+          "version": "evidence_v2",
+          "reliability_score": null,
+          "trend_score": null,
+          "consistency_score": null,
+          "relevance_score": 54.75,
+          "composite_score": null,
+          "information_value_score": null,
+          "player_heat_score": null,
+          "information_evidence_coverage": 0.2667,
+          "missing_metrics": [
+            "R",
+            "T",
+            "C"
+          ],
+          "evidence": {
+            "R": "证据不足：至少一个来源没有明确评级，不自动给 Steam 或聚合转载高分。",
+            "T": "热度证据不足：需要每条关联记录在所选窗口内至少三个同口径真实互动快照，覆盖至少半个窗口且观测不早于发布；不使用新闻条数或单次累计互动数推算。",
+            "C": "证据不足：不足两个独立候选来源单元；单一来源或完全转载不等于观点不一致。",
+            "G": "逐条计算后等权平均：已知游戏25 + 原文明确提及游戏15 + 非其他主题的规则置信值×35 + 玩家相关操作主题词种类min(k,3)/3×25；不因新闻数或AppID加满分。本组各项均值=[25.0, 0.0, 29.75, 0.0]。该规则未校准，不是玩家需求测量；聚合条数不增加分值。",
+            "S": "S=αR+βT+γC+δG；正权重维度有缺失则为空，不填零、不重分配权重。",
+            "information": "信息价值=(αR+γC+δG)/(α+γ+δ)，仅全部正权重信息维度可用时计算。"
+          },
+          "weights": {
+            "alpha": 0.3,
+            "beta": 0.25,
+            "gamma": 0.25,
+            "delta": 0.2
+          },
+          "heat_notice": "暂无真实热度数据",
+          "score_notice": "信息价值评分证据不足；只展示已知维度，不生成伪完整分数。"
+        }
+      },
+      {
+        "hotspot_id": "16ef2cdd8abbe8289a61",
+        "title": "Apex Legends™ Winter Express Event Trailer",
+        "game_name": "Apex Legends",
+        "news_count": 1,
+        "source_count": 1,
+        "aggregation_confidence": null,
+        "aggregation_scope": "single_record",
+        "first_seen_at": "2026-12-06T08:39:22.489308+00:00",
+        "last_seen_at": "2026-12-06T08:39:22.489308+00:00",
+        "titles": [
+          "Apex Legends™ Winter Express Event Trailer"
+        ],
+        "evidence_urls": [
+          "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567573739"
+        ],
+        "aggregation_evidence": [],
+        "reviewed_score": {
+          "version": "evidence_v2",
+          "reliability_score": null,
+          "trend_score": null,
+          "consistency_score": null,
+          "relevance_score": 48.33,
+          "composite_score": null,
+          "information_value_score": null,
+          "player_heat_score": null,
+          "information_evidence_coverage": 0.2667,
+          "missing_metrics": [
+            "R",
+            "T",
+            "C"
+          ],
+          "evidence": {
+            "R": "证据不足：至少一个来源没有明确评级，不自动给 Steam 或聚合转载高分。",
+            "T": "热度证据不足：需要每条关联记录在所选窗口内至少三个同口径真实互动快照，覆盖至少半个窗口且观测不早于发布；不使用新闻条数或单次累计互动数推算。",
+            "C": "证据不足：不足两个独立候选来源单元；单一来源或完全转载不等于观点不一致。",
+            "G": "逐条计算后等权平均：已知游戏25 + 原文明确提及游戏15 + 非其他主题的规则置信值×35 + 玩家相关操作主题词种类min(k,3)/3×25；不因新闻数或AppID加满分。本组各项均值=[25.0, 15.0, 0.0, 8.33]。该规则未校准，不是玩家需求测量；聚合条数不增加分值。",
+            "S": "S=αR+βT+γC+δG；正权重维度有缺失则为空，不填零、不重分配权重。",
+            "information": "信息价值=(αR+γC+δG)/(α+γ+δ)，仅全部正权重信息维度可用时计算。"
+          },
+          "weights": {
+            "alpha": 0.3,
+            "beta": 0.25,
+            "gamma": 0.25,
+            "delta": 0.2
+          },
+          "heat_notice": "暂无真实热度数据",
+          "score_notice": "信息价值评分证据不足；只展示已知维度，不生成伪完整分数。"
+        }
+      },
+      {
+        "hotspot_id": "9732c2a8a8482bd5e1f1",
+        "title": "Community Custom Games return on Saturday!",
+        "game_name": "PUBG",
+        "news_count": 1,
+        "source_count": 1,
+        "aggregation_confidence": null,
+        "aggregation_scope": "single_record",
+        "first_seen_at": "2026-12-06T08:39:20.339109+00:00",
+        "last_seen_at": "2026-12-06T08:39:20.339109+00:00",
+        "titles": [
+          "Community Custom Games return on Saturday!"
+        ],
+        "evidence_urls": [
+          "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460853004513"
+        ],
+        "aggregation_evidence": [],
+        "reviewed_score": {
+          "version": "evidence_v2",
+          "reliability_score": null,
+          "trend_score": null,
+          "consistency_score": null,
+          "relevance_score": 48.33,
+          "composite_score": null,
+          "information_value_score": null,
+          "player_heat_score": null,
+          "information_evidence_coverage": 0.2667,
+          "missing_metrics": [
+            "R",
+            "T",
+            "C"
+          ],
+          "evidence": {
+            "R": "证据不足：至少一个来源没有明确评级，不自动给 Steam 或聚合转载高分。",
+            "T": "热度证据不足：需要每条关联记录在所选窗口内至少三个同口径真实互动快照，覆盖至少半个窗口且观测不早于发布；不使用新闻条数或单次累计互动数推算。",
+            "C": "证据不足：不足两个独立候选来源单元；单一来源或完全转载不等于观点不一致。",
+            "G": "逐条计算后等权平均：已知游戏25 + 原文明确提及游戏15 + 非其他主题的规则置信值×35 + 玩家相关操作主题词种类min(k,3)/3×25；不因新闻数或AppID加满分。本组各项均值=[25.0, 15.0, 0.0, 8.33]。该规则未校准，不是玩家需求测量；聚合条数不增加分值。",
+            "S": "S=αR+βT+γC+δG；正权重维度有缺失则为空，不填零、不重分配权重。",
+            "information": "信息价值=(αR+γC+δG)/(α+γ+δ)，仅全部正权重信息维度可用时计算。"
+          },
+          "weights": {
+            "alpha": 0.3,
+            "beta": 0.25,
+            "gamma": 0.25,
+            "delta": 0.2
+          },
+          "heat_notice": "暂无真实热度数据",
+          "score_notice": "信息价值评分证据不足；只展示已知维度，不生成伪完整分数。"
+        }
+      },
+      {
+        "hotspot_id": "d60038e52ae9e32276ea",
+        "title": "New Dota 2 patch tries to help games end faster, adds an item that summons super creeps in every lane at once",
+        "game_name": "Dota 2",
+        "news_count": 1,
+        "source_count": 1,
+        "aggregation_confidence": null,
+        "aggregation_scope": "single_record",
+        "first_seen_at": "2026-12-06T08:39:18.349771+00:00",
+        "last_seen_at": "2026-12-06T08:39:18.349771+00:00",
+        "titles": [
+          "New Dota 2 patch tries to help games end faster, adds an item that summons super creeps in every lane at once"
+        ],
+        "evidence_urls": [
+          "https://steamstore-a.akamaihd.net/news/externalpost/PC%20Gamer/1849827110439479"
+        ],
+        "aggregation_evidence": [],
+        "reviewed_score": {
+          "version": "evidence_v2",
+          "reliability_score": null,
+          "trend_score": null,
+          "consistency_score": null,
+          "relevance_score": 48.33,
+          "composite_score": null,
+          "information_value_score": null,
+          "player_heat_score": null,
+          "information_evidence_coverage": 0.2667,
+          "missing_metrics": [
+            "R",
+            "T",
+            "C"
+          ],
+          "evidence": {
+            "R": "证据不足：至少一个来源没有明确评级，不自动给 Steam 或聚合转载高分。",
+            "T": "热度证据不足：需要每条关联记录在所选窗口内至少三个同口径真实互动快照，覆盖至少半个窗口且观测不早于发布；不使用新闻条数或单次累计互动数推算。",
+            "C": "证据不足：不足两个独立候选来源单元；单一来源或完全转载不等于观点不一致。",
+            "G": "逐条计算后等权平均：已知游戏25 + 原文明确提及游戏15 + 非其他主题的规则置信值×35 + 玩家相关操作主题词种类min(k,3)/3×25；不因新闻数或AppID加满分。本组各项均值=[25.0, 15.0, 0.0, 8.33]。该规则未校准，不是玩家需求测量；聚合条数不增加分值。",
+            "S": "S=αR+βT+γC+δG；正权重维度有缺失则为空，不填零、不重分配权重。",
+            "information": "信息价值=(αR+γC+δG)/(α+γ+δ)，仅全部正权重信息维度可用时计算。"
+          },
+          "weights": {
+            "alpha": 0.3,
+            "beta": 0.25,
+            "gamma": 0.25,
+            "delta": 0.2
+          },
+          "heat_notice": "暂无真实热度数据",
+          "score_notice": "信息价值评分证据不足；只展示已知维度，不生成伪完整分数。"
+        }
+      },
+      {
+        "hotspot_id": "3c9e97f9c4f3b74af4f1",
+        "title": "PUBG: BATTLEGROUNDS Weekly Bans Notice (11/23~11/29)",
+        "game_name": "PUBG",
+        "news_count": 1,
+        "source_count": 1,
+        "aggregation_confidence": null,
+        "aggregation_scope": "single_record",
+        "first_seen_at": "2026-12-06T08:39:20.339081+00:00",
+        "last_seen_at": "2026-12-06T08:39:20.339081+00:00",
+        "titles": [
+          "PUBG: BATTLEGROUNDS Weekly Bans Notice (11/23~11/29)"
+        ],
+        "evidence_urls": [
+          "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567567218"
+        ],
+        "aggregation_evidence": [],
+        "reviewed_score": {
+          "version": "evidence_v2",
+          "reliability_score": null,
+          "trend_score": null,
+          "consistency_score": null,
+          "relevance_score": 40.0,
+          "composite_score": null,
+          "information_value_score": null,
+          "player_heat_score": null,
+          "information_evidence_coverage": 0.2667,
+          "missing_metrics": [
+            "R",
+            "T",
+            "C"
+          ],
+          "evidence": {
+            "R": "证据不足：至少一个来源没有明确评级，不自动给 Steam 或聚合转载高分。",
+            "T": "热度证据不足：需要每条关联记录在所选窗口内至少三个同口径真实互动快照，覆盖至少半个窗口且观测不早于发布；不使用新闻条数或单次累计互动数推算。",
+            "C": "证据不足：不足两个独立候选来源单元；单一来源或完全转载不等于观点不一致。",
+            "G": "逐条计算后等权平均：已知游戏25 + 原文明确提及游戏15 + 非其他主题的规则置信值×35 + 玩家相关操作主题词种类min(k,3)/3×25；不因新闻数或AppID加满分。本组各项均值=[25.0, 15.0, 0.0, 0.0]。该规则未校准，不是玩家需求测量；聚合条数不增加分值。",
+            "S": "S=αR+βT+γC+δG；正权重维度有缺失则为空，不填零、不重分配权重。",
+            "information": "信息价值=(αR+γC+δG)/(α+γ+δ)，仅全部正权重信息维度可用时计算。"
+          },
+          "weights": {
+            "alpha": 0.3,
+            "beta": 0.25,
+            "gamma": 0.25,
+            "delta": 0.2
+          },
+          "heat_notice": "暂无真实热度数据",
+          "score_notice": "信息价值评分证据不足；只展示已知维度，不生成伪完整分数。"
+        }
+      },
+      {
+        "hotspot_id": "8b2e6ea158cc26a15af2",
+        "title": "В Dota 2 вышел патч 7.42 - глобальные изменения механик, экономики и ландшафта",
+        "game_name": "Dota 2",
+        "news_count": 1,
+        "source_count": 1,
+        "aggregation_confidence": null,
+        "aggregation_scope": "single_record",
+        "first_seen_at": "2026-12-06T08:39:18.349867+00:00",
+        "last_seen_at": "2026-12-06T08:39:18.349867+00:00",
+        "titles": [
+          "В Dota 2 вышел патч 7.42 - глобальные изменения механик, экономики и ландшафта"
+        ],
+        "evidence_urls": [
+          "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru%20-%20%D0%BE%D1%84%D0%B8%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F%20%D0%B3%D1%80%D1%83%D0%BF%D0%BF%D0%B0/1849827110426096"
+        ],
+        "aggregation_evidence": [],
+        "reviewed_score": {
+          "version": "evidence_v2",
+          "reliability_score": null,
+          "trend_score": null,
+          "consistency_score": null,
+          "relevance_score": 40.0,
+          "composite_score": null,
+          "information_value_score": null,
+          "player_heat_score": null,
+          "information_evidence_coverage": 0.2667,
+          "missing_metrics": [
+            "R",
+            "T",
+            "C"
+          ],
+          "evidence": {
+            "R": "证据不足：至少一个来源没有明确评级，不自动给 Steam 或聚合转载高分。",
+            "T": "热度证据不足：需要每条关联记录在所选窗口内至少三个同口径真实互动快照，覆盖至少半个窗口且观测不早于发布；不使用新闻条数或单次累计互动数推算。",
+            "C": "证据不足：不足两个独立候选来源单元；单一来源或完全转载不等于观点不一致。",
+            "G": "逐条计算后等权平均：已知游戏25 + 原文明确提及游戏15 + 非其他主题的规则置信值×35 + 玩家相关操作主题词种类min(k,3)/3×25；不因新闻数或AppID加满分。本组各项均值=[25.0, 15.0, 0.0, 0.0]。该规则未校准，不是玩家需求测量；聚合条数不增加分值。",
+            "S": "S=αR+βT+γC+δG；正权重维度有缺失则为空，不填零、不重分配权重。",
+            "information": "信息价值=(αR+γC+δG)/(α+γ+δ)，仅全部正权重信息维度可用时计算。"
+          },
+          "weights": {
+            "alpha": 0.3,
+            "beta": 0.25,
+            "gamma": 0.25,
+            "delta": 0.2
+          },
+          "heat_notice": "暂无真实热度数据",
+          "score_notice": "信息价值评分证据不足；只展示已知维度，不生成伪完整分数。"
+        }
+      },
+      {
+        "hotspot_id": "c1434702cfcc431adcd1",
+        "title": "ConcernedApe показал новый скриншот Stardew Valley 1.7 - фанаты подозревают, что обновление расширит сюжетную линию Joja",
+        "game_name": "Stardew Valley",
+        "news_count": 1,
+        "source_count": 1,
+        "aggregation_confidence": null,
+        "aggregation_scope": "single_record",
+        "first_seen_at": "2026-12-06T08:39:24.532591+00:00",
+        "last_seen_at": "2026-12-06T08:39:24.532591+00:00",
+        "titles": [
+          "ConcernedApe показал новый скриншот Stardew Valley 1.7 - фанаты подозревают, что обновление расширит сюжетную линию Joja"
+        ],
+        "evidence_urls": [
+          "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru%20-%20%D0%BE%D1%84%D0%B8%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F%20%D0%B3%D1%80%D1%83%D0%BF%D0%BF%D0%B0/1850460853002446"
+        ],
+        "aggregation_evidence": [],
+        "reviewed_score": {
+          "version": "evidence_v2",
+          "reliability_score": null,
+          "trend_score": null,
+          "consistency_score": null,
+          "relevance_score": 40.0,
+          "composite_score": null,
+          "information_value_score": null,
+          "player_heat_score": null,
+          "information_evidence_coverage": 0.2667,
+          "missing_metrics": [
+            "R",
+            "T",
+            "C"
+          ],
+          "evidence": {
+            "R": "证据不足：至少一个来源没有明确评级，不自动给 Steam 或聚合转载高分。",
+            "T": "热度证据不足：需要每条关联记录在所选窗口内至少三个同口径真实互动快照，覆盖至少半个窗口且观测不早于发布；不使用新闻条数或单次累计互动数推算。",
+            "C": "证据不足：不足两个独立候选来源单元；单一来源或完全转载不等于观点不一致。",
+            "G": "逐条计算后等权平均：已知游戏25 + 原文明确提及游戏15 + 非其他主题的规则置信值×35 + 玩家相关操作主题词种类min(k,3)/3×25；不因新闻数或AppID加满分。本组各项均值=[25.0, 15.0, 0.0, 0.0]。该规则未校准，不是玩家需求测量；聚合条数不增加分值。",
+            "S": "S=αR+βT+γC+δG；正权重维度有缺失则为空，不填零、不重分配权重。",
+            "information": "信息价值=(αR+γC+δG)/(α+γ+δ)，仅全部正权重信息维度可用时计算。"
+          },
+          "weights": {
+            "alpha": 0.3,
+            "beta": 0.25,
+            "gamma": 0.25,
+            "delta": 0.2
+          },
+          "heat_notice": "暂无真实热度数据",
+          "score_notice": "信息价值评分证据不足；只展示已知维度，不生成伪完整分数。"
+        }
+      },
+      {
+        "hotspot_id": "dfbbe06abf6e860956db",
+        "title": "Apex Legends вернёт праздничный Winter Express - событие начнётся 8 декабря",
+        "game_name": "Apex Legends",
+        "news_count": 1,
+        "source_count": 1,
+        "aggregation_confidence": null,
+        "aggregation_scope": "single_record",
+        "first_seen_at": "2026-12-06T08:39:22.489251+00:00",
+        "last_seen_at": "2026-12-06T08:39:22.489251+00:00",
+        "titles": [
+          "Apex Legends вернёт праздничный Winter Express - событие начнётся 8 декабря"
+        ],
+        "evidence_urls": [
+          "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru%20-%20%D0%BE%D1%84%D0%B8%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F%20%D0%B3%D1%80%D1%83%D0%BF%D0%BF%D0%B0/1851095567573991"
+        ],
+        "aggregation_evidence": [],
+        "reviewed_score": {
+          "version": "evidence_v2",
+          "reliability_score": null,
+          "trend_score": null,
+          "consistency_score": null,
+          "relevance_score": 40.0,
+          "composite_score": null,
+          "information_value_score": null,
+          "player_heat_score": null,
+          "information_evidence_coverage": 0.2667,
+          "missing_metrics": [
+            "R",
+            "T",
+            "C"
+          ],
+          "evidence": {
+            "R": "证据不足：至少一个来源没有明确评级，不自动给 Steam 或聚合转载高分。",
+            "T": "热度证据不足：需要每条关联记录在所选窗口内至少三个同口径真实互动快照，覆盖至少半个窗口且观测不早于发布；不使用新闻条数或单次累计互动数推算。",
+            "C": "证据不足：不足两个独立候选来源单元；单一来源或完全转载不等于观点不一致。",
+            "G": "逐条计算后等权平均：已知游戏25 + 原文明确提及游戏15 + 非其他主题的规则置信值×35 + 玩家相关操作主题词种类min(k,3)/3×25；不因新闻数或AppID加满分。本组各项均值=[25.0, 15.0, 0.0, 0.0]。该规则未校准，不是玩家需求测量；聚合条数不增加分值。",
+            "S": "S=αR+βT+γC+δG；正权重维度有缺失则为空，不填零、不重分配权重。",
+            "information": "信息价值=(αR+γC+δG)/(α+γ+δ)，仅全部正权重信息维度可用时计算。"
+          },
+          "weights": {
+            "alpha": 0.3,
+            "beta": 0.25,
+            "gamma": 0.25,
+            "delta": 0.2
+          },
+          "heat_notice": "暂无真实热度数据",
+          "score_notice": "信息价值评分证据不足；只展示已知维度，不生成伪完整分数。"
+        }
+      },
+      {
+        "hotspot_id": "e67d0b06b2caab4d9173",
+        "title": "Dota 2 получила продолжение \"Тёмного карнавала\" - обновление добавило кооперативный режим на четверых и новый ландшафт",
+        "game_name": "Dota 2",
+        "news_count": 1,
+        "source_count": 1,
+        "aggregation_confidence": null,
+        "aggregation_scope": "single_record",
+        "first_seen_at": "2026-12-06T08:39:18.349646+00:00",
+        "last_seen_at": "2026-12-06T08:39:18.349646+00:00",
+        "titles": [
+          "Dota 2 получила продолжение \"Тёмного карнавала\" - обновление добавило кооперативный режим на четверых и новый ландшафт"
+        ],
+        "evidence_urls": [
+          "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru%20-%20%D0%BE%D1%84%D0%B8%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F%20%D0%B3%D1%80%D1%83%D0%BF%D0%BF%D0%B0/1851095567571964"
+        ],
+        "aggregation_evidence": [],
+        "reviewed_score": {
+          "version": "evidence_v2",
+          "reliability_score": null,
+          "trend_score": null,
+          "consistency_score": null,
+          "relevance_score": 40.0,
+          "composite_score": null,
+          "information_value_score": null,
+          "player_heat_score": null,
+          "information_evidence_coverage": 0.2667,
+          "missing_metrics": [
+            "R",
+            "T",
+            "C"
+          ],
+          "evidence": {
+            "R": "证据不足：至少一个来源没有明确评级，不自动给 Steam 或聚合转载高分。",
+            "T": "热度证据不足：需要每条关联记录在所选窗口内至少三个同口径真实互动快照，覆盖至少半个窗口且观测不早于发布；不使用新闻条数或单次累计互动数推算。",
+            "C": "证据不足：不足两个独立候选来源单元；单一来源或完全转载不等于观点不一致。",
+            "G": "逐条计算后等权平均：已知游戏25 + 原文明确提及游戏15 + 非其他主题的规则置信值×35 + 玩家相关操作主题词种类min(k,3)/3×25；不因新闻数或AppID加满分。本组各项均值=[25.0, 15.0, 0.0, 0.0]。该规则未校准，不是玩家需求测量；聚合条数不增加分值。",
+            "S": "S=αR+βT+γC+δG；正权重维度有缺失则为空，不填零、不重分配权重。",
+            "information": "信息价值=(αR+γC+δG)/(α+γ+δ)，仅全部正权重信息维度可用时计算。"
+          },
+          "weights": {
+            "alpha": 0.3,
+            "beta": 0.25,
+            "gamma": 0.25,
+            "delta": 0.2
+          },
+          "heat_notice": "暂无真实热度数据",
+          "score_notice": "信息价值评分证据不足；只展示已知维度，不生成伪完整分数。"
+        }
+      },
+      {
+        "hotspot_id": "7ead187ca18817ef36b4",
+        "title": "Upcoming Matchmaking Test - 12/01/2026",
+        "game_name": "Apex Legends",
+        "news_count": 1,
+        "source_count": 1,
+        "aggregation_confidence": null,
+        "aggregation_scope": "single_record",
+        "first_seen_at": "2026-12-06T08:39:22.489352+00:00",
+        "last_seen_at": "2026-12-06T08:39:22.489352+00:00",
+        "titles": [
+          "Upcoming Matchmaking Test - 12/01/2026"
+        ],
+        "evidence_urls": [
+          "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460853004646"
+        ],
+        "aggregation_evidence": [],
+        "reviewed_score": {
+          "version": "evidence_v2",
+          "reliability_score": null,
+          "trend_score": null,
+          "consistency_score": null,
+          "relevance_score": 33.33,
+          "composite_score": null,
+          "information_value_score": null,
+          "player_heat_score": null,
+          "information_evidence_coverage": 0.2667,
+          "missing_metrics": [
+            "R",
+            "T",
+            "C"
+          ],
+          "evidence": {
+            "R": "证据不足：至少一个来源没有明确评级，不自动给 Steam 或聚合转载高分。",
+            "T": "热度证据不足：需要每条关联记录在所选窗口内至少三个同口径真实互动快照，覆盖至少半个窗口且观测不早于发布；不使用新闻条数或单次累计互动数推算。",
+            "C": "证据不足：不足两个独立候选来源单元；单一来源或完全转载不等于观点不一致。",
+            "G": "逐条计算后等权平均：已知游戏25 + 原文明确提及游戏15 + 非其他主题的规则置信值×35 + 玩家相关操作主题词种类min(k,3)/3×25；不因新闻数或AppID加满分。本组各项均值=[25.0, 0.0, 0.0, 8.33]。该规则未校准，不是玩家需求测量；聚合条数不增加分值。",
+            "S": "S=αR+βT+γC+δG；正权重维度有缺失则为空，不填零、不重分配权重。",
+            "information": "信息价值=(αR+γC+δG)/(α+γ+δ)，仅全部正权重信息维度可用时计算。"
+          },
+          "weights": {
+            "alpha": 0.3,
+            "beta": 0.25,
+            "gamma": 0.25,
+            "delta": 0.2
+          },
+          "heat_notice": "暂无真实热度数据",
+          "score_notice": "信息价值评分证据不足；只展示已知维度，不生成伪完整分数。"
+        }
+      },
+      {
+        "hotspot_id": "899aef59edea9d10dde6",
+        "title": "The Dark Carnival Returns: Cosmic Chaos is Here",
+        "game_name": "Dota 2",
+        "news_count": 1,
+        "source_count": 1,
+        "aggregation_confidence": null,
+        "aggregation_scope": "single_record",
+        "first_seen_at": "2026-12-06T08:39:18.349704+00:00",
+        "last_seen_at": "2026-12-06T08:39:18.349704+00:00",
+        "titles": [
+          "The Dark Carnival Returns: Cosmic Chaos is Here"
+        ],
+        "evidence_urls": [
+          "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567570780"
+        ],
+        "aggregation_evidence": [],
+        "reviewed_score": {
+          "version": "evidence_v2",
+          "reliability_score": null,
+          "trend_score": null,
+          "consistency_score": null,
+          "relevance_score": 33.33,
+          "composite_score": null,
+          "information_value_score": null,
+          "player_heat_score": null,
+          "information_evidence_coverage": 0.2667,
+          "missing_metrics": [
+            "R",
+            "T",
+            "C"
+          ],
+          "evidence": {
+            "R": "证据不足：至少一个来源没有明确评级，不自动给 Steam 或聚合转载高分。",
+            "T": "热度证据不足：需要每条关联记录在所选窗口内至少三个同口径真实互动快照，覆盖至少半个窗口且观测不早于发布；不使用新闻条数或单次累计互动数推算。",
+            "C": "证据不足：不足两个独立候选来源单元；单一来源或完全转载不等于观点不一致。",
+            "G": "逐条计算后等权平均：已知游戏25 + 原文明确提及游戏15 + 非其他主题的规则置信值×35 + 玩家相关操作主题词种类min(k,3)/3×25；不因新闻数或AppID加满分。本组各项均值=[25.0, 0.0, 0.0, 8.33]。该规则未校准，不是玩家需求测量；聚合条数不增加分值。",
+            "S": "S=αR+βT+γC+δG；正权重维度有缺失则为空，不填零、不重分配权重。",
+            "information": "信息价值=(αR+γC+δG)/(α+γ+δ)，仅全部正权重信息维度可用时计算。"
+          },
+          "weights": {
+            "alpha": 0.3,
+            "beta": 0.25,
+            "gamma": 0.25,
+            "delta": 0.2
+          },
+          "heat_notice": "暂无真实热度数据",
+          "score_notice": "信息价值评分证据不足；只展示已知维度，不生成伪完整分数。"
+        }
+      },
+      {
+        "hotspot_id": "2abb2b62ef52ebc8b52c",
+        "title": "Special Drops - December 2026",
+        "game_name": "PUBG",
+        "news_count": 1,
+        "source_count": 1,
+        "aggregation_confidence": null,
+        "aggregation_scope": "single_record",
+        "first_seen_at": "2026-12-06T08:39:20.339094+00:00",
+        "last_seen_at": "2026-12-06T08:39:20.339094+00:00",
+        "titles": [
+          "Special Drops - December 2026"
+        ],
+        "evidence_urls": [
+          "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567566955"
+        ],
+        "aggregation_evidence": [],
+        "reviewed_score": {
+          "version": "evidence_v2",
+          "reliability_score": null,
+          "trend_score": null,
+          "consistency_score": null,
+          "relevance_score": 25.0,
+          "composite_score": null,
+          "information_value_score": null,
+          "player_heat_score": null,
+          "information_evidence_coverage": 0.2667,
+          "missing_metrics": [
+            "R",
+            "T",
+            "C"
+          ],
+          "evidence": {
+            "R": "证据不足：至少一个来源没有明确评级，不自动给 Steam 或聚合转载高分。",
+            "T": "热度证据不足：需要每条关联记录在所选窗口内至少三个同口径真实互动快照，覆盖至少半个窗口且观测不早于发布；不使用新闻条数或单次累计互动数推算。",
+            "C": "证据不足：不足两个独立候选来源单元；单一来源或完全转载不等于观点不一致。",
+            "G": "逐条计算后等权平均：已知游戏25 + 原文明确提及游戏15 + 非其他主题的规则置信值×35 + 玩家相关操作主题词种类min(k,3)/3×25；不因新闻数或AppID加满分。本组各项均值=[25.0, 0.0, 0.0, 0.0]。该规则未校准，不是玩家需求测量；聚合条数不增加分值。",
+            "S": "S=αR+βT+γC+δG；正权重维度有缺失则为空，不填零、不重分配权重。",
+            "information": "信息价值=(αR+γC+δG)/(α+γ+δ)，仅全部正权重信息维度可用时计算。"
+          },
+          "weights": {
+            "alpha": 0.3,
+            "beta": 0.25,
+            "gamma": 0.25,
+            "delta": 0.2
+          },
+          "heat_notice": "暂无真实热度数据",
+          "score_notice": "信息价值评分证据不足；只展示已知维度，不生成伪完整分数。"
+        }
+      },
+      {
+        "hotspot_id": "543729a3b318456fe5a1",
+        "title": "Valve опубликовала тизер зимней версии карты Cobblestone для Counter-Strike 2",
+        "game_name": "CS2",
+        "news_count": 1,
+        "source_count": 1,
+        "aggregation_confidence": null,
+        "aggregation_scope": "single_record",
+        "first_seen_at": "2026-12-06T08:39:16.246150+00:00",
+        "last_seen_at": "2026-12-06T08:39:16.246150+00:00",
+        "titles": [
+          "Valve опубликовала тизер зимней версии карты Cobblestone для Counter-Strike 2"
+        ],
+        "evidence_urls": [
+          "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru%20-%20%D0%BE%D1%84%D0%B8%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F%20%D0%B3%D1%80%D1%83%D0%BF%D0%BF%D0%B0/1849827110423066"
+        ],
+        "aggregation_evidence": [],
+        "reviewed_score": {
+          "version": "evidence_v2",
+          "reliability_score": null,
+          "trend_score": null,
+          "consistency_score": null,
+          "relevance_score": 25.0,
+          "composite_score": null,
+          "information_value_score": null,
+          "player_heat_score": null,
+          "information_evidence_coverage": 0.2667,
+          "missing_metrics": [
+            "R",
+            "T",
+            "C"
+          ],
+          "evidence": {
+            "R": "证据不足：至少一个来源没有明确评级，不自动给 Steam 或聚合转载高分。",
+            "T": "热度证据不足：需要每条关联记录在所选窗口内至少三个同口径真实互动快照，覆盖至少半个窗口且观测不早于发布；不使用新闻条数或单次累计互动数推算。",
+            "C": "证据不足：不足两个独立候选来源单元；单一来源或完全转载不等于观点不一致。",
+            "G": "逐条计算后等权平均：已知游戏25 + 原文明确提及游戏15 + 非其他主题的规则置信值×35 + 玩家相关操作主题词种类min(k,3)/3×25；不因新闻数或AppID加满分。本组各项均值=[25.0, 0.0, 0.0, 0.0]。该规则未校准，不是玩家需求测量；聚合条数不增加分值。",
+            "S": "S=αR+βT+γC+δG；正权重维度有缺失则为空，不填零、不重分配权重。",
+            "information": "信息价值=(αR+γC+δG)/(α+γ+δ)，仅全部正权重信息维度可用时计算。"
+          },
+          "weights": {
+            "alpha": 0.3,
+            "beta": 0.25,
+            "gamma": 0.25,
+            "delta": 0.2
+          },
+          "heat_notice": "暂无真实热度数据",
+          "score_notice": "信息价值评分证据不足；只展示已知维度，不生成伪完整分数。"
+        }
+      },
+      {
+        "hotspot_id": "853c8d052a9867104e57",
+        "title": "Гейб Ньюэлл хотел продать настоящий нож из Counter-Strike, но разработчики Valve убедили его отказаться от этой идеи",
+        "game_name": "CS2",
+        "news_count": 1,
+        "source_count": 1,
+        "aggregation_confidence": null,
+        "aggregation_scope": "single_record",
+        "first_seen_at": "2026-12-06T08:39:16.246063+00:00",
+        "last_seen_at": "2026-12-06T08:39:16.246063+00:00",
+        "titles": [
+          "Гейб Ньюэлл хотел продать настоящий нож из Counter-Strike, но разработчики Valve убедили его отказаться от этой идеи"
+        ],
+        "evidence_urls": [
+          "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru%20-%20%D0%BE%D1%84%D0%B8%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F%20%D0%B3%D1%80%D1%83%D0%BF%D0%BF%D0%B0/1851095567571742"
+        ],
+        "aggregation_evidence": [],
+        "reviewed_score": {
+          "version": "evidence_v2",
+          "reliability_score": null,
+          "trend_score": null,
+          "consistency_score": null,
+          "relevance_score": 25.0,
+          "composite_score": null,
+          "information_value_score": null,
+          "player_heat_score": null,
+          "information_evidence_coverage": 0.2667,
+          "missing_metrics": [
+            "R",
+            "T",
+            "C"
+          ],
+          "evidence": {
+            "R": "证据不足：至少一个来源没有明确评级，不自动给 Steam 或聚合转载高分。",
+            "T": "热度证据不足：需要每条关联记录在所选窗口内至少三个同口径真实互动快照，覆盖至少半个窗口且观测不早于发布；不使用新闻条数或单次累计互动数推算。",
+            "C": "证据不足：不足两个独立候选来源单元；单一来源或完全转载不等于观点不一致。",
+            "G": "逐条计算后等权平均：已知游戏25 + 原文明确提及游戏15 + 非其他主题的规则置信值×35 + 玩家相关操作主题词种类min(k,3)/3×25；不因新闻数或AppID加满分。本组各项均值=[25.0, 0.0, 0.0, 0.0]。该规则未校准，不是玩家需求测量；聚合条数不增加分值。",
+            "S": "S=αR+βT+γC+δG；正权重维度有缺失则为空，不填零、不重分配权重。",
+            "information": "信息价值=(αR+γC+δG)/(α+γ+δ)，仅全部正权重信息维度可用时计算。"
+          },
+          "weights": {
+            "alpha": 0.3,
+            "beta": 0.25,
+            "gamma": 0.25,
+            "delta": 0.2
+          },
+          "heat_notice": "暂无真实热度数据",
+          "score_notice": "信息价值评分证据不足；只展示已知维度，不生成伪完整分数。"
+        }
+      }
+    ],
+    "database_sha256": "9bc56046e0d22887e96a26e75af1a63c0717e381ef655b23a071bdcbfbfddfa0"
+  },
+  "pytest": {
+    "command": ".venv/bin/python -B -m pytest -q -p no:cacheprovider --tb=short",
+    "passed": 507,
+    "failed": 0,
+    "skipped": 0,
+    "seconds": 7.78,
+    "existing_scenarios": 484,
+    "new_scenarios": 23
+  },
+  "browser": {
+    "startedAt": "2026-12-07T05:52:36.455Z",
+    "javascriptErrors": [],
+    "aggregationEvidenceVisible": true,
+    "reviewedScoreVersionVisible": true,
+    "sourceLinks": 4,
+    "noFakeHeatLeaderboard": true,
+    "unhandledExceptionCount": 0,
+    "finishedAt": "2026-12-07T05:52:37.705Z"
+  },
+  "database_unchanged": true,
+  "limitations": [
+    "No true player interaction time series: no player heat ranking.",
+    "No configured source ratings and only one source name in this sample: full S and information value unknown.",
+    "Heuristic event confidence and lexical content consistency are not calibrated probabilities or fact verification.",
+    "Legacy top-level score fields remain compatibility v1; current ranking uses reviewed_score/evidence_v2."
+  ]
+}

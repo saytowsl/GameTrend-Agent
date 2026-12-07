@@ -1,0 +1,342 @@
+{
+  "task_id": "T03",
+  "run_mode": "rules",
+  "fixture_profile": "standard",
+  "fixture_hash": "ded9216b665ec1aee4ba93d0c60456d0b2dad08a0edbaa0e833f63ace3a638c4",
+  "synthetic_source_data": true,
+  "actual_agent_result": {
+    "status": "success",
+    "mode": "rules",
+    "run_mode": "rule",
+    "execution_metadata": {
+      "planning_mode": "rule",
+      "decision_mode": "rule",
+      "llm_mode": "disabled",
+      "tool_mode": "sqlite",
+      "report_mode": "rule"
+    },
+    "user_task": "列出 PUBG 最近24小时公告及来源。",
+    "plan": {
+      "user_task": "列出 PUBG 最近24小时公告及来源。",
+      "game_name": "PUBG",
+      "window": "24h",
+      "as_of": "2026-12-07T12:00:00Z",
+      "goals": [
+        "游戏资讯查询"
+      ],
+      "intent": "news_query",
+      "topic_category": null,
+      "suggestion_count": 3,
+      "idea_type": "全部",
+      "planned_tools": [
+        "search_game_news",
+        "verify_evidence"
+      ],
+      "forbidden_tools": [
+        "analyze_trends",
+        "get_hotspots",
+        "get_player_insights"
+      ],
+      "optional_tools": [],
+      "assumptions": []
+    },
+    "calls": [
+      {
+        "index": 1,
+        "tool_name": "search_game_news",
+        "arguments": {
+          "game_name": "PUBG",
+          "window": "24h",
+          "limit": 12,
+          "keyword": null,
+          "topic_category": null
+        },
+        "reason": "根据任务目标与已有执行结果查询实际资料。",
+        "started_at": "2026-12-07T08:59:00.613516Z",
+        "finished_at": "2026-12-07T08:59:00.617270Z",
+        "result": {
+          "tool_name": "search_game_news",
+          "status": "success",
+          "data": {
+            "items": [
+              {
+                "title": "PUBG limited-time event rewards",
+                "evidence_id": "ev_2522da4a5642cd7a365a",
+                "category": "游戏活动",
+                "relevance": {
+                  "category": "游戏活动",
+                  "score": 90.0,
+                  "confidence": 0.85,
+                  "status": "relevant",
+                  "reasons": [
+                    "游戏身份与原文行动/对象上下文相互支持，而非单个关键词命中。",
+                    "原文明确提及目标游戏。"
+                  ],
+                  "evidence_spans": [
+                    "PUBG limited-time event rewards",
+                    "pubg event rewards support a new gameplay mode",
+                    "teams can play event matches and review the schedule."
+                  ],
+                  "notice": "规则置信度未经人工标注集校准；相关性不证明事实或玩家需求。"
+                }
+              },
+              {
+                "title": "PUBG Patch 7.42 Update",
+                "evidence_id": "ev_10a7315f59072a08de8b",
+                "category": "版本更新",
+                "relevance": {
+                  "category": "游戏版本更新",
+                  "score": 90.0,
+                  "confidence": 0.85,
+                  "status": "relevant",
+                  "reasons": [
+                    "游戏身份与原文行动/对象上下文相互支持，而非单个关键词命中。",
+                    "原文明确提及目标游戏。"
+                  ],
+                  "evidence_spans": [
+                    "PUBG Patch 7.42 Update",
+                    "ranked matches receive gameplay balance changes to maps and weapons."
+                  ],
+                  "notice": "规则置信度未经人工标注集校准；相关性不证明事实或玩家需求。"
+                }
+              },
+              {
+                "title": "PUBG Patch 7.42 Update",
+                "evidence_id": "ev_f4f0038bda8d96c5c524",
+                "category": "版本更新",
+                "relevance": {
+                  "category": "游戏版本更新",
+                  "score": 90.0,
+                  "confidence": 0.85,
+                  "status": "relevant",
+                  "reasons": [
+                    "游戏身份与原文行动/对象上下文相互支持，而非单个关键词命中。",
+                    "原文明确提及目标游戏。"
+                  ],
+                  "evidence_spans": [
+                    "PUBG Patch 7.42 Update",
+                    "ranked matches receive gameplay balance changes to maps and weapons."
+                  ],
+                  "notice": "规则置信度未经人工标注集校准；相关性不证明事实或玩家需求。"
+                }
+              }
+            ],
+            "matched_count": 3,
+            "truncated": false
+          },
+          "evidence": [
+            {
+              "evidence_id": "ev_2522da4a5642cd7a365a",
+              "evidence_url": "https://fixture-1.invalid/pubg/event",
+              "game_name": "PUBG",
+              "source_name": "Synthetic publisher 1",
+              "source_type": "news",
+              "title": "PUBG limited-time event rewards",
+              "excerpt": "PUBG event rewards support a new gameplay mode. Teams can play event matches and review the schedule.",
+              "published_at": "2026-12-07T11:00:00Z",
+              "collected_at": "2026-12-07T11:40:00Z",
+              "is_mock": false,
+              "record_ref": "Synthetic publisher 1:pubg-event"
+            },
+            {
+              "evidence_id": "ev_10a7315f59072a08de8b",
+              "evidence_url": "https://fixture-2.invalid/pubg/patch742",
+              "game_name": "PUBG",
+              "source_name": "Synthetic publisher 2",
+              "source_type": "news",
+              "title": "PUBG Patch 7.42 Update",
+              "excerpt": "PUBG patch 7.42 fixes matchmaking crashes. Ranked matches receive gameplay balance changes to maps and weapons.",
+              "published_at": "2026-12-07T10:00:00Z",
+              "collected_at": "2026-12-07T11:30:00Z",
+              "is_mock": false,
+              "record_ref": "Synthetic publisher 2:pubg-patch-1"
+            },
+            {
+              "evidence_id": "ev_f4f0038bda8d96c5c524",
+              "evidence_url": "https://fixture-1.invalid/pubg/patch742",
+              "game_name": "PUBG",
+              "source_name": "Synthetic publisher 1",
+              "source_type": "news",
+              "title": "PUBG Patch 7.42 Update",
+              "excerpt": "PUBG patch 7.42 fixes matchmaking crashes. Ranked matches receive gameplay balance changes to maps and weapons.",
+              "published_at": "2026-12-07T09:00:00Z",
+              "collected_at": "2026-12-07T11:30:00Z",
+              "is_mock": false,
+              "record_ref": "Synthetic publisher 1:pubg-patch-0"
+            }
+          ],
+          "errors": [],
+          "notices": [
+            "真实 SQLite 资讯样本；明确低相关记录仅从本结果排除，未删除原文。",
+            "未返回全部记录或查询截断时，不能据此判断完整网络覆盖。"
+          ],
+          "provenance": {}
+        },
+        "execution_mode": "sqlite"
+      },
+      {
+        "index": 2,
+        "tool_name": "verify_evidence",
+        "arguments": {
+          "claims": [
+            {
+              "kind": "source_fact",
+              "text": "PUBG event rewards support a new gameplay mode. Teams can play event matches and review the schedule.",
+              "citations": [
+                {
+                  "evidence_id": "ev_2522da4a5642cd7a365a",
+                  "evidence_url": "https://fixture-1.invalid/pubg/event"
+                }
+              ]
+            },
+            {
+              "kind": "source_fact",
+              "text": "PUBG patch 7.42 fixes matchmaking crashes. Ranked matches receive gameplay balance changes to maps and weapons.",
+              "citations": [
+                {
+                  "evidence_id": "ev_10a7315f59072a08de8b",
+                  "evidence_url": "https://fixture-2.invalid/pubg/patch742"
+                }
+              ]
+            },
+            {
+              "kind": "source_fact",
+              "text": "PUBG patch 7.42 fixes matchmaking crashes. Ranked matches receive gameplay balance changes to maps and weapons.",
+              "citations": [
+                {
+                  "evidence_id": "ev_f4f0038bda8d96c5c524",
+                  "evidence_url": "https://fixture-1.invalid/pubg/patch742"
+                }
+              ]
+            }
+          ],
+          "statistics": []
+        },
+        "reason": "报告发布前强制回查原始证据。",
+        "started_at": "2026-12-07T08:59:00.617349Z",
+        "finished_at": "2026-12-07T08:59:00.618135Z",
+        "result": {
+          "tool_name": "verify_evidence",
+          "status": "success",
+          "data": {
+            "valid": true,
+            "checked_claims": 3,
+            "checked_statistics": 0,
+            "issues": [],
+            "meaning": "验证输入溯源与原文引句，不证明事实真实或推断/运营效果正确。"
+          },
+          "evidence": [],
+          "errors": [],
+          "notices": [
+            "验证输入溯源与原文引句，不证明事实真实或推断/运营效果正确。"
+          ],
+          "provenance": {}
+        },
+        "execution_mode": "sqlite"
+      }
+    ],
+    "evidence": [
+      {
+        "evidence_id": "ev_2522da4a5642cd7a365a",
+        "evidence_url": "https://fixture-1.invalid/pubg/event",
+        "game_name": "PUBG",
+        "source_name": "Synthetic publisher 1",
+        "source_type": "news",
+        "title": "PUBG limited-time event rewards",
+        "excerpt": "PUBG event rewards support a new gameplay mode. Teams can play event matches and review the schedule.",
+        "published_at": "2026-12-07T11:00:00Z",
+        "collected_at": "2026-12-07T11:40:00Z",
+        "is_mock": false,
+        "record_ref": "Synthetic publisher 1:pubg-event"
+      },
+      {
+        "evidence_id": "ev_10a7315f59072a08de8b",
+        "evidence_url": "https://fixture-2.invalid/pubg/patch742",
+        "game_name": "PUBG",
+        "source_name": "Synthetic publisher 2",
+        "source_type": "news",
+        "title": "PUBG Patch 7.42 Update",
+        "excerpt": "PUBG patch 7.42 fixes matchmaking crashes. Ranked matches receive gameplay balance changes to maps and weapons.",
+        "published_at": "2026-12-07T10:00:00Z",
+        "collected_at": "2026-12-07T11:30:00Z",
+        "is_mock": false,
+        "record_ref": "Synthetic publisher 2:pubg-patch-1"
+      },
+      {
+        "evidence_id": "ev_f4f0038bda8d96c5c524",
+        "evidence_url": "https://fixture-1.invalid/pubg/patch742",
+        "game_name": "PUBG",
+        "source_name": "Synthetic publisher 1",
+        "source_type": "news",
+        "title": "PUBG Patch 7.42 Update",
+        "excerpt": "PUBG patch 7.42 fixes matchmaking crashes. Ranked matches receive gameplay balance changes to maps and weapons.",
+        "published_at": "2026-12-07T09:00:00Z",
+        "collected_at": "2026-12-07T11:30:00Z",
+        "is_mock": false,
+        "record_ref": "Synthetic publisher 1:pubg-patch-0"
+      }
+    ],
+    "report": {
+      "title": "PUBG · 24h 游戏情报",
+      "claims": [
+        {
+          "kind": "source_fact",
+          "text": "PUBG event rewards support a new gameplay mode. Teams can play event matches and review the schedule.",
+          "citations": [
+            {
+              "evidence_id": "ev_2522da4a5642cd7a365a",
+              "evidence_url": "https://fixture-1.invalid/pubg/event"
+            }
+          ]
+        },
+        {
+          "kind": "source_fact",
+          "text": "PUBG patch 7.42 fixes matchmaking crashes. Ranked matches receive gameplay balance changes to maps and weapons.",
+          "citations": [
+            {
+              "evidence_id": "ev_10a7315f59072a08de8b",
+              "evidence_url": "https://fixture-2.invalid/pubg/patch742"
+            }
+          ]
+        },
+        {
+          "kind": "source_fact",
+          "text": "PUBG patch 7.42 fixes matchmaking crashes. Ranked matches receive gameplay balance changes to maps and weapons.",
+          "citations": [
+            {
+              "evidence_id": "ev_f4f0038bda8d96c5c524",
+              "evidence_url": "https://fixture-1.invalid/pubg/patch742"
+            }
+          ]
+        }
+      ],
+      "limitations": [
+        "仅使用实际 SQLite 资料；资讯数不是玩家讨论量。原文说法未独立核验，推断与运营假设不能当作事实。",
+        "规则模式只引用工具原文并提出假设，没有伪装为模型推断。",
+        "没有真实社区评论；不能声称已识别真实玩家需求、抱怨或共识。"
+      ],
+      "statistics": [],
+      "execution_metadata": {
+        "planning_mode": "rule",
+        "decision_mode": "rule",
+        "llm_mode": "disabled",
+        "tool_mode": "sqlite",
+        "report_mode": "rule",
+        "framing_mode": "rule"
+      }
+    },
+    "llm_calls": [],
+    "errors": [],
+    "notices": [
+      "仅使用实际 SQLite 资料；资讯数不是玩家讨论量。原文说法未独立核验，推断与运营假设不能当作事实。"
+    ],
+    "max_tool_calls": 8
+  },
+  "decision_completions": [],
+  "sdk_requests": [],
+  "metrics": {
+    "elapsed_seconds": 0.02231,
+    "llm_requests": 0,
+    "tokens": null
+  }
+}

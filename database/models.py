@@ -28,6 +28,17 @@ class Base(DeclarativeBase):
     """Base for all application database tables."""
 
 
+class LLMCallRecord(Base):
+    """Append-only metadata for explicit model attempts, including failures and blocks."""
+    __tablename__ = "llm_call_audits"
+    id: Mapped[int] = mapped_column(primary_key=True)
+    task: Mapped[str] = mapped_column(String(50))
+    game_name: Mapped[str] = mapped_column(String(255))
+    is_mock: Mapped[bool] = mapped_column(Boolean, nullable=False)
+    state_json: Mapped[str] = mapped_column(Text)
+    generated_at: Mapped[datetime] = mapped_column(UTCDateTime(), default=lambda: datetime.now(UTC))
+
+
 class ContentRecord(Base):
     """Persisted content; source and external ID identify a unique item."""
 

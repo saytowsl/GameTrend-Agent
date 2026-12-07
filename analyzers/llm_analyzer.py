@@ -7,10 +7,11 @@ import logging
 import re
 from typing import Annotated, Any, Literal, Self
 
-from openai import APIConnectionError, APIError, APIStatusError, APITimeoutError, OpenAI
 from pydantic import BaseModel, ConfigDict, Field, HttpUrl, PrivateAttr, StringConstraints, ValidationError, ValidationInfo, computed_field, model_validator
 
 from config import get_settings
+from utils.llm_client import LLMCallState, get_llm_client
+from services.llm_service import execute_json_task
 from utils.normalizer import ContentItem
 
 logger = logging.getLogger(__name__)
@@ -106,6 +107,8 @@ class AnalysisResult(BaseModel):
     model: str | None = None
     demo_reason: str | None = None
     error_code: str | None = None
+    error_category: str | None = None
+    llm_call: LLMCallState | None = None
     errors: list[str] = Field(default_factory=list)
     warnings: list[str] = Field(default_factory=list)
     analyzed_at: datetime = Field(default_factory=lambda: datetime.now(UTC))
@@ -178,10 +181,12 @@ def _metadata(news: NewsAnalysisInput) -> dict:
 
 
 def _failure(code: str, message: str, news: NewsAnalysisInput | None = None,
-             *, mode: Literal["llm", "none"] = "none", provider=None, model=None) -> AnalysisResult:
+             *, mode: Literal["llm", "none"] = "none", provider=None, model=None,
+             error_category=None, llm_call=None) -> AnalysisResult:
     logger.warning("单条新闻分析失败 code=%s", code)
     return AnalysisResult(status="error", mode=mode, error_code=code, errors=[message],
-                          provider=provider, model=model, **(_metadata(news) if news else {}))
+                          provider=provider, model=model, error_category=error_category,
+                          llm_call=llm_call, **(_metadata(news) if news else {}))
 
 
 def _demo(news: NewsAnalysisInput, reason: str) -> AnalysisResult:
@@ -247,45 +252,35 @@ def analyze_game_news(news_item: ContentItem | NewsAnalysisInput | dict, *, allo
         return _failure("configuration_error", "LLM 环境配置无效，请检查变量格式；错误中不回显密钥。", news)
     if not settings.enable_llm:
         return _demo(news, "llm_disabled")
-    if settings.llm_api_key is None or not settings.llm_api_key.get_secret_value().strip():
+    if not settings.llm_api_key or not len(settings.llm_api_key):
         return _demo(news, "missing_api_key")
     if not settings.llm_model:
         return _failure("configuration_error", "ENABLE_LLM 已启用且已提供 Key，但 LLM_MODEL 未配置。", news)
 
     metadata = {"provider": settings.llm_provider, "model": settings.llm_model}
-    try:
-        with OpenAI(api_key=settings.llm_api_key.get_secret_value(), base_url=str(settings.llm_base_url),
-                    timeout=settings.llm_timeout_seconds, max_retries=settings.llm_max_retries) as client:
-            response = client.chat.completions.create(model=settings.llm_model, messages=_messages(news),
-                response_format={"type": "json_object"}, max_tokens=1800)
-    except APITimeoutError:
-        return _failure("timeout", "LLM API 请求超时，未生成分析结论。", news, mode="llm", **metadata)
-    except APIConnectionError:
-        return _failure("connection_error", "LLM API 连接失败，未生成分析结论。", news, mode="llm", **metadata)
-    except APIStatusError as error:
-        return _failure("api_error", f"LLM API 返回 HTTP {error.status_code}，请检查配置或服务状态。", news, mode="llm", **metadata)
-    except APIError:
-        return _failure("api_error", "LLM API 调用失败，未生成分析结论。", news, mode="llm", **metadata)
-    except Exception as error:
-        logger.warning("LLM SDK 异常 type=%s", type(error).__name__)
-        return _failure("api_error", "LLM SDK 调用失败，请检查服务兼容性。", news, mode="llm", **metadata)
-
-    try:
-        if not response.choices:
-            raise ValueError("empty choices")
-        choice = response.choices[0]
-        if getattr(choice.message, "refusal", None):
-            return _failure("refusal", "模型拒绝了本次分析，未生成结论。", news, mode="llm", **metadata)
-        if choice.finish_reason != "stop":
-            return _failure("incomplete_output", "模型输出未正常完成，未接受部分结论。", news, mode="llm", **metadata)
-        if not isinstance(choice.message.content, str) or not choice.message.content.strip():
-            raise ValueError("empty content")
-        analysis = validate_analysis_output(choice.message.content, news)
-    except (ValidationError, ValueError, TypeError, AttributeError, IndexError):
-        return _failure("invalid_output", "模型输出未通过 JSON、字段、证据链接或推测表述校验，已拒绝。", news, mode="llm", **metadata)
+    execution = execute_json_task(messages=_messages(news), validator=lambda text: validate_analysis_output(text, news),
+        task_type="news_analysis_legacy", evidence_urls=_input_urls(news), settings=settings,
+        max_tokens=1800, client_factory=get_llm_client)
+    if execution.status != "success":
+        # Preserve legacy codes for existing callers; category and call metadata carry
+        # the precise authentication/rate-limit/model/provider distinction.
+        code = execution.error_code
+        if code == "empty_response":
+            code = "invalid_output"
+        elif code not in {"timeout", "connection_error", "refusal", "incomplete_output", "invalid_output"}:
+            code = "api_error"
+        return _failure(code, execution.errors[0], news, mode="llm", **metadata,
+                        error_category=execution.error_category, llm_call=execution.llm_call)
+    analysis = execution.analysis
     warnings = ["正文已截断，仅提供前 16000 字符；分析证据不完整。"] if len(news.content) > MAX_CONTENT_CHARS else []
     return AnalysisResult(status="success", mode="llm", analysis=analysis, warnings=warnings,
-                          **metadata, **_metadata(news))
+                          llm_call=execution.llm_call, **metadata, **_metadata(news))
+
+
+def analyze_game_news_structured(news_item, *, persist_audit: bool = True, engine=None):
+    """Phase-three strict nine-field service; errors never turn into demo results."""
+    from services.llm_service import analyze_news
+    return analyze_news(news_item, persist_audit=persist_audit, engine=engine)
 
 
 class BatchAnalysisReport(BaseModel):

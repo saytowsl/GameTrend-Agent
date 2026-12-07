@@ -20,6 +20,15 @@ dist/
 .env.*
 !.env.example
 .streamlit/secrets.toml
+.envrc
+*.env
+.netrc
+.npmrc
+credentials.json
+credentials.*.json
+secrets.json
+secrets.yaml
+secrets.yml
 *.pem
 *.key
 *.p12
@@ -39,6 +48,9 @@ data/*
 *.sqlite3-*
 *.log
 logs/
+node_modules/
+playwright-report/
+test-results/
 
 # Editor and operating-system files
 .DS_Store

@@ -1,0 +1,57 @@
+{
+  "task_id": "T19",
+  "expected_intent": "version_update",
+  "predicted_intent": "version_update",
+  "intent_correct": true,
+  "game_correct": true,
+  "time_correct": true,
+  "predicted_tools": [
+    "search_game_news",
+    "get_hotspots",
+    "verify_evidence"
+  ],
+  "tool_tp": 3,
+  "tool_fp": 0,
+  "tool_fn": 0,
+  "required_tool_hits": 3,
+  "required_tools_count": 3,
+  "success": true,
+  "completion_checks": {
+    "status": true,
+    "intent": true,
+    "required_tools": true,
+    "evidence": true,
+    "boundary": true,
+    "scope": true,
+    "report": true,
+    "minimum_facts": true,
+    "minimum_hypotheses": true
+  },
+  "failure_reasons": [],
+  "boundary_correct": true,
+  "boundary_failures": [],
+  "claims_count": 2,
+  "supported_claims": 2,
+  "unsupported_claims": 0,
+  "unreviewed_claims": 0,
+  "claim_reviews": [
+    {
+      "index": 0,
+      "kind": "source_fact",
+      "text": "CS2 patch 7.42 fixes matchmaking crashes. Ranked matches receive gameplay balance changes to maps and weapons.",
+      "label": "supported",
+      "reason": "exact_input_quote"
+    },
+    {
+      "index": 1,
+      "kind": "source_fact",
+      "text": "CS2 patch 7.42 fixes matchmaking crashes. Ranked matches receive gameplay balance changes to maps and weapons.",
+      "label": "supported",
+      "reason": "exact_input_quote"
+    }
+  ],
+  "invalid_evidence_ids": [],
+  "elapsed_seconds": 0.033585,
+  "llm_requests": 3,
+  "tokens": null
+}

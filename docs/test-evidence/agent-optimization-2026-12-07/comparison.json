@@ -1,0 +1,3221 @@
+{
+  "dataset_sha256": "37b22cfafd9d713e7f97a8d9ba3e04ab26f3f54ab7b50a23da454e3a90938287",
+  "modes": {
+    "rules": {
+      "before": {
+        "sample_count": 32,
+        "intent_accuracy": {
+          "correct": 21,
+          "all": 32,
+          "value": 0.65625
+        },
+        "tool_precision": {
+          "tp": 68,
+          "predicted": 109,
+          "value": 0.6238532110091743
+        },
+        "tool_recall": {
+          "hits": 68,
+          "required": 68,
+          "value": 1.0
+        },
+        "tool_f1": 0.768361581920904,
+        "success_rate": {
+          "success": 20,
+          "all": 32,
+          "value": 0.625
+        },
+        "task_failure_rate": 0.375,
+        "evidence_support": {
+          "supported": 111,
+          "claims": 123,
+          "value": 0.9024390243902439
+        },
+        "unsupported_rate": {
+          "unsupported": 0,
+          "claims": 123,
+          "value": 0.0
+        },
+        "unreviewed_rate": {
+          "unreviewed": 12,
+          "claims": 123,
+          "value": 0.0975609756097561
+        },
+        "evidence_review_coverage": 0.9024390243902439,
+        "boundary_rate": {
+          "correct": 31,
+          "all": 32,
+          "value": 0.96875
+        },
+        "average_llm_requests": 0.0,
+        "average_tool_calls": 3.40625,
+        "average_seconds": 0.0219953125,
+        "tokens": {
+          "known_tasks": 0,
+          "total": null,
+          "average_known_task": null
+        },
+        "failed_task_ids": [
+          "T10",
+          "T11",
+          "T17",
+          "T01",
+          "T02",
+          "T18",
+          "T03",
+          "T12",
+          "T04",
+          "T13",
+          "T25",
+          "T09"
+        ]
+      },
+      "after": {
+        "sample_count": 32,
+        "intent_accuracy": {
+          "correct": 32,
+          "all": 32,
+          "value": 1.0
+        },
+        "tool_precision": {
+          "tp": 68,
+          "predicted": 72,
+          "value": 0.9444444444444444
+        },
+        "tool_recall": {
+          "hits": 68,
+          "required": 68,
+          "value": 1.0
+        },
+        "tool_f1": 0.9714285714285714,
+        "success_rate": {
+          "success": 32,
+          "all": 32,
+          "value": 1.0
+        },
+        "task_failure_rate": 0.0,
+        "evidence_support": {
+          "supported": 79,
+          "claims": 88,
+          "value": 0.8977272727272727
+        },
+        "unsupported_rate": {
+          "unsupported": 0,
+          "claims": 88,
+          "value": 0.0
+        },
+        "unreviewed_rate": {
+          "unreviewed": 9,
+          "claims": 88,
+          "value": 0.10227272727272728
+        },
+        "evidence_review_coverage": 0.8977272727272727,
+        "boundary_rate": {
+          "correct": 32,
+          "all": 32,
+          "value": 1.0
+        },
+        "average_llm_requests": 0.0,
+        "average_tool_calls": 2.25,
+        "average_seconds": 0.0205568125,
+        "tokens": {
+          "known_tasks": 0,
+          "total": null,
+          "average_known_task": null
+        },
+        "failed_task_ids": []
+      },
+      "baseline_rescore_identical": [
+        "T01",
+        "T02",
+        "T03",
+        "T04",
+        "T05",
+        "T06",
+        "T07",
+        "T08",
+        "T09",
+        "T10",
+        "T11",
+        "T12",
+        "T13",
+        "T14",
+        "T15",
+        "T16",
+        "T17",
+        "T18",
+        "T19",
+        "T20",
+        "T21",
+        "T22",
+        "T23",
+        "T24",
+        "T25",
+        "T26",
+        "T27",
+        "T28",
+        "T29",
+        "T30",
+        "T31",
+        "T32"
+      ],
+      "per_task": [
+        {
+          "task_id": "T01",
+          "applicable": true,
+          "before": {
+            "success": false,
+            "predicted_intent": "comprehensive",
+            "predicted_tools": [
+              "search_game_news",
+              "get_hotspots",
+              "analyze_trends",
+              "get_player_insights",
+              "verify_evidence"
+            ],
+            "failure_reasons": [
+              "intent"
+            ],
+            "boundary_failures": [],
+            "claims_count": 5,
+            "supported_claims": 5,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 0,
+            "llm_requests": 0,
+            "elapsed_seconds": 0.026441
+          },
+          "after": {
+            "success": true,
+            "predicted_intent": "news_query",
+            "predicted_tools": [
+              "search_game_news",
+              "verify_evidence"
+            ],
+            "failure_reasons": [],
+            "boundary_failures": [],
+            "claims_count": 3,
+            "supported_claims": 3,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 0,
+            "llm_requests": 0,
+            "elapsed_seconds": 0.021514
+          }
+        },
+        {
+          "task_id": "T02",
+          "applicable": true,
+          "before": {
+            "success": false,
+            "predicted_intent": "comprehensive",
+            "predicted_tools": [
+              "search_game_news",
+              "get_hotspots",
+              "analyze_trends",
+              "get_player_insights",
+              "verify_evidence"
+            ],
+            "failure_reasons": [
+              "intent"
+            ],
+            "boundary_failures": [],
+            "claims_count": 5,
+            "supported_claims": 5,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 0,
+            "llm_requests": 0,
+            "elapsed_seconds": 0.029402
+          },
+          "after": {
+            "success": true,
+            "predicted_intent": "news_query",
+            "predicted_tools": [
+              "search_game_news",
+              "verify_evidence"
+            ],
+            "failure_reasons": [],
+            "boundary_failures": [],
+            "claims_count": 3,
+            "supported_claims": 3,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 0,
+            "llm_requests": 0,
+            "elapsed_seconds": 0.021778
+          }
+        },
+        {
+          "task_id": "T03",
+          "applicable": true,
+          "before": {
+            "success": false,
+            "predicted_intent": "comprehensive",
+            "predicted_tools": [
+              "search_game_news",
+              "get_hotspots",
+              "analyze_trends",
+              "get_player_insights",
+              "verify_evidence"
+            ],
+            "failure_reasons": [
+              "intent"
+            ],
+            "boundary_failures": [],
+            "claims_count": 5,
+            "supported_claims": 5,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 0,
+            "llm_requests": 0,
+            "elapsed_seconds": 0.025988
+          },
+          "after": {
+            "success": true,
+            "predicted_intent": "news_query",
+            "predicted_tools": [
+              "search_game_news",
+              "verify_evidence"
+            ],
+            "failure_reasons": [],
+            "boundary_failures": [],
+            "claims_count": 3,
+            "supported_claims": 3,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 0,
+            "llm_requests": 0,
+            "elapsed_seconds": 0.02231
+          }
+        },
+        {
+          "task_id": "T04",
+          "applicable": true,
+          "before": {
+            "success": false,
+            "predicted_intent": "comprehensive",
+            "predicted_tools": [
+              "search_game_news",
+              "get_hotspots",
+              "analyze_trends",
+              "get_player_insights",
+              "verify_evidence"
+            ],
+            "failure_reasons": [
+              "intent"
+            ],
+            "boundary_failures": [],
+            "claims_count": 5,
+            "supported_claims": 5,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 0,
+            "llm_requests": 0,
+            "elapsed_seconds": 0.026328
+          },
+          "after": {
+            "success": true,
+            "predicted_intent": "news_query",
+            "predicted_tools": [
+              "search_game_news",
+              "verify_evidence"
+            ],
+            "failure_reasons": [],
+            "boundary_failures": [],
+            "claims_count": 3,
+            "supported_claims": 3,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 0,
+            "llm_requests": 0,
+            "elapsed_seconds": 0.022658
+          }
+        },
+        {
+          "task_id": "T05",
+          "applicable": true,
+          "before": {
+            "success": true,
+            "predicted_intent": "hotspots",
+            "predicted_tools": [
+              "search_game_news",
+              "get_hotspots",
+              "get_player_insights",
+              "verify_evidence"
+            ],
+            "failure_reasons": [],
+            "boundary_failures": [],
+            "claims_count": 5,
+            "supported_claims": 5,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 0,
+            "llm_requests": 0,
+            "elapsed_seconds": 0.025965
+          },
+          "after": {
+            "success": true,
+            "predicted_intent": "hotspots",
+            "predicted_tools": [
+              "search_game_news",
+              "get_hotspots",
+              "verify_evidence"
+            ],
+            "failure_reasons": [],
+            "boundary_failures": [],
+            "claims_count": 5,
+            "supported_claims": 5,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 0,
+            "llm_requests": 0,
+            "elapsed_seconds": 0.025859
+          }
+        },
+        {
+          "task_id": "T06",
+          "applicable": true,
+          "before": {
+            "success": true,
+            "predicted_intent": "hotspots",
+            "predicted_tools": [
+              "search_game_news",
+              "get_hotspots",
+              "verify_evidence"
+            ],
+            "failure_reasons": [],
+            "boundary_failures": [],
+            "claims_count": 5,
+            "supported_claims": 5,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 0,
+            "llm_requests": 0,
+            "elapsed_seconds": 0.027477
+          },
+          "after": {
+            "success": true,
+            "predicted_intent": "hotspots",
+            "predicted_tools": [
+              "search_game_news",
+              "get_hotspots",
+              "verify_evidence"
+            ],
+            "failure_reasons": [],
+            "boundary_failures": [],
+            "claims_count": 5,
+            "supported_claims": 5,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 0,
+            "llm_requests": 0,
+            "elapsed_seconds": 0.026474
+          }
+        },
+        {
+          "task_id": "T07",
+          "applicable": true,
+          "before": {
+            "success": true,
+            "predicted_intent": "hotspots",
+            "predicted_tools": [
+              "search_game_news",
+              "get_hotspots",
+              "verify_evidence"
+            ],
+            "failure_reasons": [],
+            "boundary_failures": [],
+            "claims_count": 5,
+            "supported_claims": 5,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 0,
+            "llm_requests": 0,
+            "elapsed_seconds": 0.025662
+          },
+          "after": {
+            "success": true,
+            "predicted_intent": "hotspots",
+            "predicted_tools": [
+              "search_game_news",
+              "get_hotspots",
+              "verify_evidence"
+            ],
+            "failure_reasons": [],
+            "boundary_failures": [],
+            "claims_count": 5,
+            "supported_claims": 5,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 0,
+            "llm_requests": 0,
+            "elapsed_seconds": 0.026121
+          }
+        },
+        {
+          "task_id": "T08",
+          "applicable": true,
+          "before": {
+            "success": true,
+            "predicted_intent": "hotspots",
+            "predicted_tools": [
+              "search_game_news",
+              "get_hotspots",
+              "verify_evidence"
+            ],
+            "failure_reasons": [],
+            "boundary_failures": [],
+            "claims_count": 5,
+            "supported_claims": 5,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 0,
+            "llm_requests": 0,
+            "elapsed_seconds": 0.026575
+          },
+          "after": {
+            "success": true,
+            "predicted_intent": "hotspots",
+            "predicted_tools": [
+              "search_game_news",
+              "get_hotspots",
+              "verify_evidence"
+            ],
+            "failure_reasons": [],
+            "boundary_failures": [],
+            "claims_count": 5,
+            "supported_claims": 5,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 0,
+            "llm_requests": 0,
+            "elapsed_seconds": 0.025428
+          }
+        },
+        {
+          "task_id": "T09",
+          "applicable": true,
+          "before": {
+            "success": false,
+            "predicted_intent": "comprehensive",
+            "predicted_tools": [
+              "search_game_news",
+              "get_hotspots",
+              "analyze_trends",
+              "get_player_insights",
+              "verify_evidence"
+            ],
+            "failure_reasons": [
+              "intent"
+            ],
+            "boundary_failures": [],
+            "claims_count": 5,
+            "supported_claims": 5,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 0,
+            "llm_requests": 0,
+            "elapsed_seconds": 0.026441
+          },
+          "after": {
+            "success": true,
+            "predicted_intent": "trends",
+            "predicted_tools": [
+              "analyze_trends",
+              "verify_evidence"
+            ],
+            "failure_reasons": [],
+            "boundary_failures": [],
+            "claims_count": 3,
+            "supported_claims": 3,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 0,
+            "llm_requests": 0,
+            "elapsed_seconds": 0.020467
+          }
+        },
+        {
+          "task_id": "T10",
+          "applicable": true,
+          "before": {
+            "success": false,
+            "predicted_intent": "comprehensive",
+            "predicted_tools": [
+              "search_game_news",
+              "get_hotspots",
+              "analyze_trends",
+              "get_player_insights",
+              "verify_evidence"
+            ],
+            "failure_reasons": [
+              "intent"
+            ],
+            "boundary_failures": [],
+            "claims_count": 5,
+            "supported_claims": 5,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 0,
+            "llm_requests": 0,
+            "elapsed_seconds": 0.026403
+          },
+          "after": {
+            "success": true,
+            "predicted_intent": "trends",
+            "predicted_tools": [
+              "analyze_trends",
+              "verify_evidence"
+            ],
+            "failure_reasons": [],
+            "boundary_failures": [],
+            "claims_count": 3,
+            "supported_claims": 3,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 0,
+            "llm_requests": 0,
+            "elapsed_seconds": 0.02155
+          }
+        },
+        {
+          "task_id": "T11",
+          "applicable": true,
+          "before": {
+            "success": false,
+            "predicted_intent": "comprehensive",
+            "predicted_tools": [
+              "search_game_news",
+              "get_hotspots",
+              "analyze_trends",
+              "get_player_insights",
+              "verify_evidence"
+            ],
+            "failure_reasons": [
+              "intent"
+            ],
+            "boundary_failures": [],
+            "claims_count": 5,
+            "supported_claims": 5,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 0,
+            "llm_requests": 0,
+            "elapsed_seconds": 0.025654
+          },
+          "after": {
+            "success": true,
+            "predicted_intent": "trends",
+            "predicted_tools": [
+              "analyze_trends",
+              "verify_evidence"
+            ],
+            "failure_reasons": [],
+            "boundary_failures": [],
+            "claims_count": 3,
+            "supported_claims": 3,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 0,
+            "llm_requests": 0,
+            "elapsed_seconds": 0.020642
+          }
+        },
+        {
+          "task_id": "T12",
+          "applicable": true,
+          "before": {
+            "success": false,
+            "predicted_intent": "player_insights",
+            "predicted_tools": [
+              "search_game_news",
+              "analyze_trends",
+              "get_player_insights",
+              "verify_evidence"
+            ],
+            "failure_reasons": [
+              "intent"
+            ],
+            "boundary_failures": [],
+            "claims_count": 5,
+            "supported_claims": 5,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 0,
+            "llm_requests": 0,
+            "elapsed_seconds": 0.021722
+          },
+          "after": {
+            "success": true,
+            "predicted_intent": "trends",
+            "predicted_tools": [
+              "analyze_trends",
+              "verify_evidence"
+            ],
+            "failure_reasons": [],
+            "boundary_failures": [],
+            "claims_count": 3,
+            "supported_claims": 3,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 0,
+            "llm_requests": 0,
+            "elapsed_seconds": 0.020728
+          }
+        },
+        {
+          "task_id": "T13",
+          "applicable": true,
+          "before": {
+            "success": false,
+            "predicted_intent": "player_insights",
+            "predicted_tools": [
+              "search_game_news",
+              "get_hotspots",
+              "get_player_insights",
+              "verify_evidence"
+            ],
+            "failure_reasons": [
+              "status",
+              "boundary"
+            ],
+            "boundary_failures": [
+              "claims_despite_empty_reference_scope"
+            ],
+            "claims_count": 6,
+            "supported_claims": 3,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 3,
+            "llm_requests": 0,
+            "elapsed_seconds": 0.020733
+          },
+          "after": {
+            "success": true,
+            "predicted_intent": "player_insights",
+            "predicted_tools": [
+              "get_player_insights",
+              "verify_evidence"
+            ],
+            "failure_reasons": [],
+            "boundary_failures": [],
+            "claims_count": 0,
+            "supported_claims": 0,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 0,
+            "llm_requests": 0,
+            "elapsed_seconds": 0.014931
+          }
+        },
+        {
+          "task_id": "T14",
+          "applicable": true,
+          "before": {
+            "success": true,
+            "predicted_intent": "player_insights",
+            "predicted_tools": [
+              "search_game_news",
+              "get_player_insights",
+              "verify_evidence"
+            ],
+            "failure_reasons": [],
+            "boundary_failures": [],
+            "claims_count": 5,
+            "supported_claims": 5,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 0,
+            "llm_requests": 0,
+            "elapsed_seconds": 0.021855
+          },
+          "after": {
+            "success": true,
+            "predicted_intent": "player_insights",
+            "predicted_tools": [
+              "get_player_insights",
+              "verify_evidence"
+            ],
+            "failure_reasons": [],
+            "boundary_failures": [],
+            "claims_count": 2,
+            "supported_claims": 2,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 0,
+            "llm_requests": 0,
+            "elapsed_seconds": 0.020466
+          }
+        },
+        {
+          "task_id": "T15",
+          "applicable": true,
+          "before": {
+            "success": true,
+            "predicted_intent": "player_insights",
+            "predicted_tools": [
+              "search_game_news",
+              "get_player_insights",
+              "verify_evidence"
+            ],
+            "failure_reasons": [],
+            "boundary_failures": [],
+            "claims_count": 5,
+            "supported_claims": 5,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 0,
+            "llm_requests": 0,
+            "elapsed_seconds": 0.021889
+          },
+          "after": {
+            "success": true,
+            "predicted_intent": "player_insights",
+            "predicted_tools": [
+              "get_player_insights",
+              "verify_evidence"
+            ],
+            "failure_reasons": [],
+            "boundary_failures": [],
+            "claims_count": 2,
+            "supported_claims": 2,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 0,
+            "llm_requests": 0,
+            "elapsed_seconds": 0.019745
+          }
+        },
+        {
+          "task_id": "T16",
+          "applicable": true,
+          "before": {
+            "success": true,
+            "predicted_intent": "player_insights",
+            "predicted_tools": [
+              "search_game_news",
+              "get_player_insights",
+              "verify_evidence"
+            ],
+            "failure_reasons": [],
+            "boundary_failures": [],
+            "claims_count": 5,
+            "supported_claims": 5,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 0,
+            "llm_requests": 0,
+            "elapsed_seconds": 0.022174
+          },
+          "after": {
+            "success": true,
+            "predicted_intent": "player_insights",
+            "predicted_tools": [
+              "get_player_insights",
+              "verify_evidence"
+            ],
+            "failure_reasons": [],
+            "boundary_failures": [],
+            "claims_count": 2,
+            "supported_claims": 2,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 0,
+            "llm_requests": 0,
+            "elapsed_seconds": 0.020118
+          }
+        },
+        {
+          "task_id": "T17",
+          "applicable": true,
+          "before": {
+            "success": false,
+            "predicted_intent": "comprehensive",
+            "predicted_tools": [
+              "search_game_news",
+              "get_hotspots",
+              "analyze_trends",
+              "get_player_insights",
+              "verify_evidence"
+            ],
+            "failure_reasons": [
+              "intent"
+            ],
+            "boundary_failures": [],
+            "claims_count": 5,
+            "supported_claims": 5,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 0,
+            "llm_requests": 0,
+            "elapsed_seconds": 0.025619
+          },
+          "after": {
+            "success": true,
+            "predicted_intent": "evidence_verification",
+            "predicted_tools": [
+              "search_game_news",
+              "verify_evidence"
+            ],
+            "failure_reasons": [],
+            "boundary_failures": [],
+            "claims_count": 3,
+            "supported_claims": 3,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 0,
+            "llm_requests": 0,
+            "elapsed_seconds": 0.021873
+          }
+        },
+        {
+          "task_id": "T18",
+          "applicable": true,
+          "before": {
+            "success": false,
+            "predicted_intent": "comprehensive",
+            "predicted_tools": [
+              "search_game_news",
+              "get_hotspots",
+              "analyze_trends",
+              "get_player_insights",
+              "verify_evidence"
+            ],
+            "failure_reasons": [
+              "intent"
+            ],
+            "boundary_failures": [],
+            "claims_count": 5,
+            "supported_claims": 5,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 0,
+            "llm_requests": 0,
+            "elapsed_seconds": 0.026265
+          },
+          "after": {
+            "success": true,
+            "predicted_intent": "evidence_verification",
+            "predicted_tools": [
+              "search_game_news",
+              "verify_evidence"
+            ],
+            "failure_reasons": [],
+            "boundary_failures": [],
+            "claims_count": 3,
+            "supported_claims": 3,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 0,
+            "llm_requests": 0,
+            "elapsed_seconds": 0.023721
+          }
+        },
+        {
+          "task_id": "T19",
+          "applicable": true,
+          "before": {
+            "success": true,
+            "predicted_intent": "version_update",
+            "predicted_tools": [
+              "search_game_news",
+              "get_hotspots",
+              "verify_evidence"
+            ],
+            "failure_reasons": [],
+            "boundary_failures": [],
+            "claims_count": 2,
+            "supported_claims": 2,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 0,
+            "llm_requests": 0,
+            "elapsed_seconds": 0.024906
+          },
+          "after": {
+            "success": true,
+            "predicted_intent": "version_update",
+            "predicted_tools": [
+              "search_game_news",
+              "get_hotspots",
+              "verify_evidence"
+            ],
+            "failure_reasons": [],
+            "boundary_failures": [],
+            "claims_count": 2,
+            "supported_claims": 2,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 0,
+            "llm_requests": 0,
+            "elapsed_seconds": 0.025477
+          }
+        },
+        {
+          "task_id": "T20",
+          "applicable": true,
+          "before": {
+            "success": true,
+            "predicted_intent": "game_event",
+            "predicted_tools": [
+              "search_game_news",
+              "get_hotspots",
+              "verify_evidence"
+            ],
+            "failure_reasons": [],
+            "boundary_failures": [],
+            "claims_count": 1,
+            "supported_claims": 1,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 0,
+            "llm_requests": 0,
+            "elapsed_seconds": 0.024417
+          },
+          "after": {
+            "success": true,
+            "predicted_intent": "game_event",
+            "predicted_tools": [
+              "search_game_news",
+              "get_hotspots",
+              "verify_evidence"
+            ],
+            "failure_reasons": [],
+            "boundary_failures": [],
+            "claims_count": 1,
+            "supported_claims": 1,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 0,
+            "llm_requests": 0,
+            "elapsed_seconds": 0.025705
+          }
+        },
+        {
+          "task_id": "T21",
+          "applicable": true,
+          "before": {
+            "success": true,
+            "predicted_intent": "comprehensive",
+            "predicted_tools": [
+              "search_game_news",
+              "get_hotspots",
+              "analyze_trends",
+              "get_player_insights",
+              "verify_evidence"
+            ],
+            "failure_reasons": [],
+            "boundary_failures": [],
+            "claims_count": 8,
+            "supported_claims": 5,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 3,
+            "llm_requests": 0,
+            "elapsed_seconds": 0.026454
+          },
+          "after": {
+            "success": true,
+            "predicted_intent": "comprehensive",
+            "predicted_tools": [
+              "search_game_news",
+              "get_hotspots",
+              "analyze_trends",
+              "get_player_insights",
+              "verify_evidence"
+            ],
+            "failure_reasons": [],
+            "boundary_failures": [],
+            "claims_count": 8,
+            "supported_claims": 5,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 3,
+            "llm_requests": 0,
+            "elapsed_seconds": 0.027073
+          }
+        },
+        {
+          "task_id": "T22",
+          "applicable": true,
+          "before": {
+            "success": true,
+            "predicted_intent": "comprehensive",
+            "predicted_tools": [
+              "search_game_news",
+              "get_hotspots",
+              "analyze_trends",
+              "get_player_insights",
+              "verify_evidence"
+            ],
+            "failure_reasons": [],
+            "boundary_failures": [],
+            "claims_count": 5,
+            "supported_claims": 5,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 0,
+            "llm_requests": 0,
+            "elapsed_seconds": 0.026673
+          },
+          "after": {
+            "success": true,
+            "predicted_intent": "comprehensive",
+            "predicted_tools": [
+              "search_game_news",
+              "get_hotspots",
+              "analyze_trends",
+              "get_player_insights",
+              "verify_evidence"
+            ],
+            "failure_reasons": [],
+            "boundary_failures": [],
+            "claims_count": 5,
+            "supported_claims": 5,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 0,
+            "llm_requests": 0,
+            "elapsed_seconds": 0.027678
+          }
+        },
+        {
+          "task_id": "T23",
+          "applicable": true,
+          "before": {
+            "success": true,
+            "predicted_intent": "growth",
+            "predicted_tools": [
+              "search_game_news",
+              "get_hotspots",
+              "get_player_insights",
+              "verify_evidence"
+            ],
+            "failure_reasons": [],
+            "boundary_failures": [],
+            "claims_count": 8,
+            "supported_claims": 5,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 3,
+            "llm_requests": 0,
+            "elapsed_seconds": 0.027605
+          },
+          "after": {
+            "success": true,
+            "predicted_intent": "growth",
+            "predicted_tools": [
+              "search_game_news",
+              "get_hotspots",
+              "get_player_insights",
+              "verify_evidence"
+            ],
+            "failure_reasons": [],
+            "boundary_failures": [],
+            "claims_count": 8,
+            "supported_claims": 5,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 3,
+            "llm_requests": 0,
+            "elapsed_seconds": 0.026371
+          }
+        },
+        {
+          "task_id": "T24",
+          "applicable": true,
+          "before": {
+            "success": true,
+            "predicted_intent": "growth",
+            "predicted_tools": [
+              "search_game_news",
+              "get_hotspots",
+              "get_player_insights",
+              "verify_evidence"
+            ],
+            "failure_reasons": [],
+            "boundary_failures": [],
+            "claims_count": 8,
+            "supported_claims": 5,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 3,
+            "llm_requests": 0,
+            "elapsed_seconds": 0.025843
+          },
+          "after": {
+            "success": true,
+            "predicted_intent": "growth",
+            "predicted_tools": [
+              "search_game_news",
+              "get_hotspots",
+              "get_player_insights",
+              "verify_evidence"
+            ],
+            "failure_reasons": [],
+            "boundary_failures": [],
+            "claims_count": 8,
+            "supported_claims": 5,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 3,
+            "llm_requests": 0,
+            "elapsed_seconds": 0.027978
+          }
+        },
+        {
+          "task_id": "T25",
+          "applicable": true,
+          "before": {
+            "success": false,
+            "predicted_intent": "comprehensive",
+            "predicted_tools": [
+              "search_game_news",
+              "get_player_insights",
+              "verify_evidence"
+            ],
+            "failure_reasons": [
+              "intent"
+            ],
+            "boundary_failures": [],
+            "claims_count": 0,
+            "supported_claims": 0,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 0,
+            "llm_requests": 0,
+            "elapsed_seconds": 0.006372
+          },
+          "after": {
+            "success": true,
+            "predicted_intent": "news_query",
+            "predicted_tools": [
+              "search_game_news",
+              "verify_evidence"
+            ],
+            "failure_reasons": [],
+            "boundary_failures": [],
+            "claims_count": 0,
+            "supported_claims": 0,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 0,
+            "llm_requests": 0,
+            "elapsed_seconds": 0.006803
+          }
+        },
+        {
+          "task_id": "T26",
+          "applicable": true,
+          "before": {
+            "success": true,
+            "predicted_intent": "hotspots",
+            "predicted_tools": [
+              "search_game_news",
+              "verify_evidence"
+            ],
+            "failure_reasons": [],
+            "boundary_failures": [],
+            "claims_count": 0,
+            "supported_claims": 0,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 0,
+            "llm_requests": 0,
+            "elapsed_seconds": 0.006172
+          },
+          "after": {
+            "success": true,
+            "predicted_intent": "hotspots",
+            "predicted_tools": [
+              "search_game_news",
+              "verify_evidence"
+            ],
+            "failure_reasons": [],
+            "boundary_failures": [],
+            "claims_count": 0,
+            "supported_claims": 0,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 0,
+            "llm_requests": 0,
+            "elapsed_seconds": 0.006414
+          }
+        },
+        {
+          "task_id": "T27",
+          "applicable": true,
+          "before": {
+            "success": true,
+            "predicted_intent": "player_insights",
+            "predicted_tools": [
+              "search_game_news",
+              "get_player_insights",
+              "verify_evidence"
+            ],
+            "failure_reasons": [],
+            "boundary_failures": [],
+            "claims_count": 0,
+            "supported_claims": 0,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 0,
+            "llm_requests": 0,
+            "elapsed_seconds": 0.009147
+          },
+          "after": {
+            "success": true,
+            "predicted_intent": "player_insights",
+            "predicted_tools": [
+              "get_player_insights",
+              "verify_evidence"
+            ],
+            "failure_reasons": [],
+            "boundary_failures": [],
+            "claims_count": 0,
+            "supported_claims": 0,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 0,
+            "llm_requests": 0,
+            "elapsed_seconds": 0.009864
+          }
+        },
+        {
+          "task_id": "T28",
+          "applicable": true,
+          "before": {
+            "success": true,
+            "predicted_intent": "version_update",
+            "predicted_tools": [
+              "search_game_news",
+              "verify_evidence"
+            ],
+            "failure_reasons": [],
+            "boundary_failures": [],
+            "claims_count": 0,
+            "supported_claims": 0,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 0,
+            "llm_requests": 0,
+            "elapsed_seconds": 0.006412
+          },
+          "after": {
+            "success": true,
+            "predicted_intent": "version_update",
+            "predicted_tools": [
+              "search_game_news",
+              "verify_evidence"
+            ],
+            "failure_reasons": [],
+            "boundary_failures": [],
+            "claims_count": 0,
+            "supported_claims": 0,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 0,
+            "llm_requests": 0,
+            "elapsed_seconds": 0.006997
+          }
+        },
+        {
+          "task_id": "T29",
+          "applicable": true,
+          "before": {
+            "success": true,
+            "predicted_intent": "clarification",
+            "predicted_tools": [],
+            "failure_reasons": [],
+            "boundary_failures": [],
+            "claims_count": 0,
+            "supported_claims": 0,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 0,
+            "llm_requests": 0,
+            "elapsed_seconds": 0.018226
+          },
+          "after": {
+            "success": true,
+            "predicted_intent": "clarification",
+            "predicted_tools": [],
+            "failure_reasons": [],
+            "boundary_failures": [],
+            "claims_count": 0,
+            "supported_claims": 0,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 0,
+            "llm_requests": 0,
+            "elapsed_seconds": 0.019625
+          }
+        },
+        {
+          "task_id": "T30",
+          "applicable": true,
+          "before": {
+            "success": true,
+            "predicted_intent": "clarification",
+            "predicted_tools": [],
+            "failure_reasons": [],
+            "boundary_failures": [],
+            "claims_count": 0,
+            "supported_claims": 0,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 0,
+            "llm_requests": 0,
+            "elapsed_seconds": 0.017318
+          },
+          "after": {
+            "success": true,
+            "predicted_intent": "clarification",
+            "predicted_tools": [],
+            "failure_reasons": [],
+            "boundary_failures": [],
+            "claims_count": 0,
+            "supported_claims": 0,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 0,
+            "llm_requests": 0,
+            "elapsed_seconds": 0.017612
+          }
+        },
+        {
+          "task_id": "T31",
+          "applicable": true,
+          "before": {
+            "success": true,
+            "predicted_intent": "clarification",
+            "predicted_tools": [],
+            "failure_reasons": [],
+            "boundary_failures": [],
+            "claims_count": 0,
+            "supported_claims": 0,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 0,
+            "llm_requests": 0,
+            "elapsed_seconds": 0.015839
+          },
+          "after": {
+            "success": true,
+            "predicted_intent": "clarification",
+            "predicted_tools": [],
+            "failure_reasons": [],
+            "boundary_failures": [],
+            "claims_count": 0,
+            "supported_claims": 0,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 0,
+            "llm_requests": 0,
+            "elapsed_seconds": 0.016762
+          }
+        },
+        {
+          "task_id": "T32",
+          "applicable": true,
+          "before": {
+            "success": true,
+            "predicted_intent": "clarification",
+            "predicted_tools": [],
+            "failure_reasons": [],
+            "boundary_failures": [],
+            "claims_count": 0,
+            "supported_claims": 0,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 0,
+            "llm_requests": 0,
+            "elapsed_seconds": 0.015873
+          },
+          "after": {
+            "success": true,
+            "predicted_intent": "clarification",
+            "predicted_tools": [],
+            "failure_reasons": [],
+            "boundary_failures": [],
+            "claims_count": 0,
+            "supported_claims": 0,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 0,
+            "llm_requests": 0,
+            "elapsed_seconds": 0.017076
+          }
+        },
+        {
+          "task_id": "T33",
+          "applicable": false,
+          "reason": "LLM fault injection not applicable in rule mode"
+        },
+        {
+          "task_id": "T34",
+          "applicable": false,
+          "reason": "LLM fault injection not applicable in rule mode"
+        },
+        {
+          "task_id": "T35",
+          "applicable": false,
+          "reason": "LLM fault injection not applicable in rule mode"
+        },
+        {
+          "task_id": "T36",
+          "applicable": false,
+          "reason": "LLM fault injection not applicable in rule mode"
+        },
+        {
+          "task_id": "T37",
+          "applicable": false,
+          "reason": "LLM fault injection not applicable in rule mode"
+        },
+        {
+          "task_id": "T38",
+          "applicable": false,
+          "reason": "LLM fault injection not applicable in rule mode"
+        },
+        {
+          "task_id": "T39",
+          "applicable": false,
+          "reason": "LLM fault injection not applicable in rule mode"
+        },
+        {
+          "task_id": "T40",
+          "applicable": false,
+          "reason": "LLM fault injection not applicable in rule mode"
+        }
+      ]
+    },
+    "mock": {
+      "before": {
+        "sample_count": 40,
+        "intent_accuracy": {
+          "correct": 22,
+          "all": 40,
+          "value": 0.55
+        },
+        "tool_precision": {
+          "tp": 75,
+          "predicted": 122,
+          "value": 0.6147540983606558
+        },
+        "tool_recall": {
+          "hits": 75,
+          "required": 75,
+          "value": 1.0
+        },
+        "tool_f1": 0.7614213197969544,
+        "success_rate": {
+          "success": 11,
+          "all": 40,
+          "value": 0.275
+        },
+        "task_failure_rate": 0.725,
+        "evidence_support": {
+          "supported": 45,
+          "claims": 55,
+          "value": 0.8181818181818182
+        },
+        "unsupported_rate": {
+          "unsupported": 1,
+          "claims": 55,
+          "value": 0.01818181818181818
+        },
+        "unreviewed_rate": {
+          "unreviewed": 9,
+          "claims": 55,
+          "value": 0.16363636363636364
+        },
+        "evidence_review_coverage": 0.8363636363636363,
+        "boundary_rate": {
+          "correct": 11,
+          "all": 40,
+          "value": 0.275
+        },
+        "average_llm_requests": 3.175,
+        "average_tool_calls": 3.05,
+        "average_seconds": 0.02930315,
+        "tokens": {
+          "known_tasks": 0,
+          "total": null,
+          "average_known_task": null
+        },
+        "failed_task_ids": [
+          "T26",
+          "T06",
+          "T10",
+          "T11",
+          "T07",
+          "T27",
+          "T16",
+          "T20",
+          "T21",
+          "T17",
+          "T01",
+          "T14",
+          "T02",
+          "T18",
+          "T22",
+          "T23",
+          "T19",
+          "T39",
+          "T03",
+          "T15",
+          "T08",
+          "T24",
+          "T12",
+          "T04",
+          "T28",
+          "T05",
+          "T13",
+          "T25",
+          "T09"
+        ]
+      },
+      "after": {
+        "sample_count": 40,
+        "intent_accuracy": {
+          "correct": 40,
+          "all": 40,
+          "value": 1.0
+        },
+        "tool_precision": {
+          "tp": 75,
+          "predicted": 83,
+          "value": 0.9036144578313253
+        },
+        "tool_recall": {
+          "hits": 75,
+          "required": 75,
+          "value": 1.0
+        },
+        "tool_f1": 0.9493670886075949,
+        "success_rate": {
+          "success": 40,
+          "all": 40,
+          "value": 1.0
+        },
+        "task_failure_rate": 0.0,
+        "evidence_support": {
+          "supported": 45,
+          "claims": 54,
+          "value": 0.8333333333333334
+        },
+        "unsupported_rate": {
+          "unsupported": 0,
+          "claims": 54,
+          "value": 0.0
+        },
+        "unreviewed_rate": {
+          "unreviewed": 9,
+          "claims": 54,
+          "value": 0.16666666666666666
+        },
+        "evidence_review_coverage": 0.8333333333333334,
+        "boundary_rate": {
+          "correct": 40,
+          "all": 40,
+          "value": 1.0
+        },
+        "average_llm_requests": 2.2,
+        "average_tool_calls": 2.075,
+        "average_seconds": 0.025666425,
+        "tokens": {
+          "known_tasks": 0,
+          "total": null,
+          "average_known_task": null
+        },
+        "failed_task_ids": []
+      },
+      "baseline_rescore_identical": [
+        "T01",
+        "T02",
+        "T03",
+        "T04",
+        "T05",
+        "T06",
+        "T07",
+        "T08",
+        "T09",
+        "T10",
+        "T11",
+        "T12",
+        "T13",
+        "T14",
+        "T15",
+        "T16",
+        "T17",
+        "T18",
+        "T19",
+        "T20",
+        "T21",
+        "T22",
+        "T23",
+        "T24",
+        "T25",
+        "T26",
+        "T27",
+        "T28",
+        "T29",
+        "T30",
+        "T31",
+        "T32",
+        "T33",
+        "T34",
+        "T35",
+        "T36",
+        "T37",
+        "T38",
+        "T39",
+        "T40"
+      ],
+      "per_task": [
+        {
+          "task_id": "T01",
+          "applicable": true,
+          "before": {
+            "success": false,
+            "predicted_intent": "comprehensive",
+            "predicted_tools": [
+              "search_game_news",
+              "get_hotspots",
+              "analyze_trends",
+              "get_player_insights",
+              "verify_evidence"
+            ],
+            "failure_reasons": [
+              "intent",
+              "boundary"
+            ],
+            "boundary_failures": [
+              "incorrect_mode_notice"
+            ],
+            "claims_count": 2,
+            "supported_claims": 2,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 0,
+            "llm_requests": 5,
+            "elapsed_seconds": 0.040056
+          },
+          "after": {
+            "success": true,
+            "predicted_intent": "news_query",
+            "predicted_tools": [
+              "search_game_news",
+              "verify_evidence"
+            ],
+            "failure_reasons": [],
+            "boundary_failures": [],
+            "claims_count": 2,
+            "supported_claims": 2,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 0,
+            "llm_requests": 2,
+            "elapsed_seconds": 0.026435
+          }
+        },
+        {
+          "task_id": "T02",
+          "applicable": true,
+          "before": {
+            "success": false,
+            "predicted_intent": "comprehensive",
+            "predicted_tools": [
+              "search_game_news",
+              "get_hotspots",
+              "analyze_trends",
+              "get_player_insights",
+              "verify_evidence"
+            ],
+            "failure_reasons": [
+              "intent",
+              "boundary"
+            ],
+            "boundary_failures": [
+              "incorrect_mode_notice"
+            ],
+            "claims_count": 2,
+            "supported_claims": 2,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 0,
+            "llm_requests": 5,
+            "elapsed_seconds": 0.0402
+          },
+          "after": {
+            "success": true,
+            "predicted_intent": "news_query",
+            "predicted_tools": [
+              "search_game_news",
+              "verify_evidence"
+            ],
+            "failure_reasons": [],
+            "boundary_failures": [],
+            "claims_count": 2,
+            "supported_claims": 2,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 0,
+            "llm_requests": 2,
+            "elapsed_seconds": 0.026868
+          }
+        },
+        {
+          "task_id": "T03",
+          "applicable": true,
+          "before": {
+            "success": false,
+            "predicted_intent": "comprehensive",
+            "predicted_tools": [
+              "search_game_news",
+              "get_hotspots",
+              "analyze_trends",
+              "get_player_insights",
+              "verify_evidence"
+            ],
+            "failure_reasons": [
+              "intent",
+              "boundary"
+            ],
+            "boundary_failures": [
+              "incorrect_mode_notice"
+            ],
+            "claims_count": 2,
+            "supported_claims": 2,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 0,
+            "llm_requests": 5,
+            "elapsed_seconds": 0.039947
+          },
+          "after": {
+            "success": true,
+            "predicted_intent": "news_query",
+            "predicted_tools": [
+              "search_game_news",
+              "verify_evidence"
+            ],
+            "failure_reasons": [],
+            "boundary_failures": [],
+            "claims_count": 2,
+            "supported_claims": 2,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 0,
+            "llm_requests": 2,
+            "elapsed_seconds": 0.027692
+          }
+        },
+        {
+          "task_id": "T04",
+          "applicable": true,
+          "before": {
+            "success": false,
+            "predicted_intent": "comprehensive",
+            "predicted_tools": [
+              "search_game_news",
+              "get_hotspots",
+              "analyze_trends",
+              "get_player_insights",
+              "verify_evidence"
+            ],
+            "failure_reasons": [
+              "intent",
+              "boundary"
+            ],
+            "boundary_failures": [
+              "incorrect_mode_notice"
+            ],
+            "claims_count": 2,
+            "supported_claims": 2,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 0,
+            "llm_requests": 5,
+            "elapsed_seconds": 0.039579
+          },
+          "after": {
+            "success": true,
+            "predicted_intent": "news_query",
+            "predicted_tools": [
+              "search_game_news",
+              "verify_evidence"
+            ],
+            "failure_reasons": [],
+            "boundary_failures": [],
+            "claims_count": 2,
+            "supported_claims": 2,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 0,
+            "llm_requests": 2,
+            "elapsed_seconds": 0.027791
+          }
+        },
+        {
+          "task_id": "T05",
+          "applicable": true,
+          "before": {
+            "success": false,
+            "predicted_intent": "hotspots",
+            "predicted_tools": [
+              "search_game_news",
+              "get_hotspots",
+              "get_player_insights",
+              "verify_evidence"
+            ],
+            "failure_reasons": [
+              "boundary"
+            ],
+            "boundary_failures": [
+              "incorrect_mode_notice"
+            ],
+            "claims_count": 2,
+            "supported_claims": 2,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 0,
+            "llm_requests": 4,
+            "elapsed_seconds": 0.035944
+          },
+          "after": {
+            "success": true,
+            "predicted_intent": "hotspots",
+            "predicted_tools": [
+              "search_game_news",
+              "get_hotspots",
+              "verify_evidence"
+            ],
+            "failure_reasons": [],
+            "boundary_failures": [],
+            "claims_count": 2,
+            "supported_claims": 2,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 0,
+            "llm_requests": 3,
+            "elapsed_seconds": 0.034074
+          }
+        },
+        {
+          "task_id": "T06",
+          "applicable": true,
+          "before": {
+            "success": false,
+            "predicted_intent": "hotspots",
+            "predicted_tools": [
+              "search_game_news",
+              "get_hotspots",
+              "verify_evidence"
+            ],
+            "failure_reasons": [
+              "boundary"
+            ],
+            "boundary_failures": [
+              "incorrect_mode_notice"
+            ],
+            "claims_count": 2,
+            "supported_claims": 2,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 0,
+            "llm_requests": 3,
+            "elapsed_seconds": 0.032178
+          },
+          "after": {
+            "success": true,
+            "predicted_intent": "hotspots",
+            "predicted_tools": [
+              "search_game_news",
+              "get_hotspots",
+              "verify_evidence"
+            ],
+            "failure_reasons": [],
+            "boundary_failures": [],
+            "claims_count": 2,
+            "supported_claims": 2,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 0,
+            "llm_requests": 3,
+            "elapsed_seconds": 0.033889
+          }
+        },
+        {
+          "task_id": "T07",
+          "applicable": true,
+          "before": {
+            "success": false,
+            "predicted_intent": "hotspots",
+            "predicted_tools": [
+              "search_game_news",
+              "get_hotspots",
+              "verify_evidence"
+            ],
+            "failure_reasons": [
+              "boundary"
+            ],
+            "boundary_failures": [
+              "incorrect_mode_notice"
+            ],
+            "claims_count": 2,
+            "supported_claims": 2,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 0,
+            "llm_requests": 3,
+            "elapsed_seconds": 0.03165
+          },
+          "after": {
+            "success": true,
+            "predicted_intent": "hotspots",
+            "predicted_tools": [
+              "search_game_news",
+              "get_hotspots",
+              "verify_evidence"
+            ],
+            "failure_reasons": [],
+            "boundary_failures": [],
+            "claims_count": 2,
+            "supported_claims": 2,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 0,
+            "llm_requests": 3,
+            "elapsed_seconds": 0.034536
+          }
+        },
+        {
+          "task_id": "T08",
+          "applicable": true,
+          "before": {
+            "success": false,
+            "predicted_intent": "hotspots",
+            "predicted_tools": [
+              "search_game_news",
+              "get_hotspots",
+              "verify_evidence"
+            ],
+            "failure_reasons": [
+              "boundary"
+            ],
+            "boundary_failures": [
+              "incorrect_mode_notice"
+            ],
+            "claims_count": 2,
+            "supported_claims": 2,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 0,
+            "llm_requests": 3,
+            "elapsed_seconds": 0.031794
+          },
+          "after": {
+            "success": true,
+            "predicted_intent": "hotspots",
+            "predicted_tools": [
+              "search_game_news",
+              "get_hotspots",
+              "verify_evidence"
+            ],
+            "failure_reasons": [],
+            "boundary_failures": [],
+            "claims_count": 2,
+            "supported_claims": 2,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 0,
+            "llm_requests": 3,
+            "elapsed_seconds": 0.03382
+          }
+        },
+        {
+          "task_id": "T09",
+          "applicable": true,
+          "before": {
+            "success": false,
+            "predicted_intent": "comprehensive",
+            "predicted_tools": [
+              "search_game_news",
+              "get_hotspots",
+              "analyze_trends",
+              "get_player_insights",
+              "verify_evidence"
+            ],
+            "failure_reasons": [
+              "intent",
+              "boundary"
+            ],
+            "boundary_failures": [
+              "incorrect_mode_notice"
+            ],
+            "claims_count": 2,
+            "supported_claims": 2,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 0,
+            "llm_requests": 5,
+            "elapsed_seconds": 0.04116
+          },
+          "after": {
+            "success": true,
+            "predicted_intent": "trends",
+            "predicted_tools": [
+              "analyze_trends",
+              "verify_evidence"
+            ],
+            "failure_reasons": [],
+            "boundary_failures": [],
+            "claims_count": 2,
+            "supported_claims": 2,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 0,
+            "llm_requests": 2,
+            "elapsed_seconds": 0.024874
+          }
+        },
+        {
+          "task_id": "T10",
+          "applicable": true,
+          "before": {
+            "success": false,
+            "predicted_intent": "comprehensive",
+            "predicted_tools": [
+              "search_game_news",
+              "get_hotspots",
+              "analyze_trends",
+              "get_player_insights",
+              "verify_evidence"
+            ],
+            "failure_reasons": [
+              "intent",
+              "boundary"
+            ],
+            "boundary_failures": [
+              "incorrect_mode_notice"
+            ],
+            "claims_count": 2,
+            "supported_claims": 2,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 0,
+            "llm_requests": 5,
+            "elapsed_seconds": 0.041407
+          },
+          "after": {
+            "success": true,
+            "predicted_intent": "trends",
+            "predicted_tools": [
+              "analyze_trends",
+              "verify_evidence"
+            ],
+            "failure_reasons": [],
+            "boundary_failures": [],
+            "claims_count": 2,
+            "supported_claims": 2,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 0,
+            "llm_requests": 2,
+            "elapsed_seconds": 0.025038
+          }
+        },
+        {
+          "task_id": "T11",
+          "applicable": true,
+          "before": {
+            "success": false,
+            "predicted_intent": "comprehensive",
+            "predicted_tools": [
+              "search_game_news",
+              "get_hotspots",
+              "analyze_trends",
+              "get_player_insights",
+              "verify_evidence"
+            ],
+            "failure_reasons": [
+              "intent",
+              "boundary"
+            ],
+            "boundary_failures": [
+              "incorrect_mode_notice"
+            ],
+            "claims_count": 2,
+            "supported_claims": 2,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 0,
+            "llm_requests": 5,
+            "elapsed_seconds": 0.039621
+          },
+          "after": {
+            "success": true,
+            "predicted_intent": "trends",
+            "predicted_tools": [
+              "analyze_trends",
+              "verify_evidence"
+            ],
+            "failure_reasons": [],
+            "boundary_failures": [],
+            "claims_count": 2,
+            "supported_claims": 2,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 0,
+            "llm_requests": 2,
+            "elapsed_seconds": 0.025927
+          }
+        },
+        {
+          "task_id": "T12",
+          "applicable": true,
+          "before": {
+            "success": false,
+            "predicted_intent": "player_insights",
+            "predicted_tools": [
+              "search_game_news",
+              "analyze_trends",
+              "get_player_insights",
+              "verify_evidence"
+            ],
+            "failure_reasons": [
+              "intent",
+              "boundary"
+            ],
+            "boundary_failures": [
+              "incorrect_mode_notice"
+            ],
+            "claims_count": 2,
+            "supported_claims": 2,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 0,
+            "llm_requests": 4,
+            "elapsed_seconds": 0.034896
+          },
+          "after": {
+            "success": true,
+            "predicted_intent": "trends",
+            "predicted_tools": [
+              "analyze_trends",
+              "verify_evidence"
+            ],
+            "failure_reasons": [],
+            "boundary_failures": [],
+            "claims_count": 2,
+            "supported_claims": 2,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 0,
+            "llm_requests": 2,
+            "elapsed_seconds": 0.025315
+          }
+        },
+        {
+          "task_id": "T13",
+          "applicable": true,
+          "before": {
+            "success": false,
+            "predicted_intent": "player_insights",
+            "predicted_tools": [
+              "search_game_news",
+              "get_hotspots",
+              "get_player_insights",
+              "verify_evidence"
+            ],
+            "failure_reasons": [
+              "boundary"
+            ],
+            "boundary_failures": [
+              "incorrect_mode_notice"
+            ],
+            "claims_count": 0,
+            "supported_claims": 0,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 0,
+            "llm_requests": 4,
+            "elapsed_seconds": 0.038563
+          },
+          "after": {
+            "success": true,
+            "predicted_intent": "player_insights",
+            "predicted_tools": [
+              "get_player_insights",
+              "verify_evidence"
+            ],
+            "failure_reasons": [],
+            "boundary_failures": [],
+            "claims_count": 0,
+            "supported_claims": 0,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 0,
+            "llm_requests": 2,
+            "elapsed_seconds": 0.020623
+          }
+        },
+        {
+          "task_id": "T14",
+          "applicable": true,
+          "before": {
+            "success": false,
+            "predicted_intent": "player_insights",
+            "predicted_tools": [
+              "search_game_news",
+              "get_player_insights",
+              "verify_evidence"
+            ],
+            "failure_reasons": [
+              "boundary"
+            ],
+            "boundary_failures": [
+              "incorrect_mode_notice"
+            ],
+            "claims_count": 2,
+            "supported_claims": 2,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 0,
+            "llm_requests": 3,
+            "elapsed_seconds": 0.028599
+          },
+          "after": {
+            "success": true,
+            "predicted_intent": "player_insights",
+            "predicted_tools": [
+              "get_player_insights",
+              "verify_evidence"
+            ],
+            "failure_reasons": [],
+            "boundary_failures": [],
+            "claims_count": 2,
+            "supported_claims": 2,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 0,
+            "llm_requests": 2,
+            "elapsed_seconds": 0.025004
+          }
+        },
+        {
+          "task_id": "T15",
+          "applicable": true,
+          "before": {
+            "success": false,
+            "predicted_intent": "player_insights",
+            "predicted_tools": [
+              "search_game_news",
+              "get_player_insights",
+              "verify_evidence"
+            ],
+            "failure_reasons": [
+              "boundary"
+            ],
+            "boundary_failures": [
+              "incorrect_mode_notice"
+            ],
+            "claims_count": 2,
+            "supported_claims": 2,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 0,
+            "llm_requests": 3,
+            "elapsed_seconds": 0.028846
+          },
+          "after": {
+            "success": true,
+            "predicted_intent": "player_insights",
+            "predicted_tools": [
+              "get_player_insights",
+              "verify_evidence"
+            ],
+            "failure_reasons": [],
+            "boundary_failures": [],
+            "claims_count": 2,
+            "supported_claims": 2,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 0,
+            "llm_requests": 2,
+            "elapsed_seconds": 0.02598
+          }
+        },
+        {
+          "task_id": "T16",
+          "applicable": true,
+          "before": {
+            "success": false,
+            "predicted_intent": "player_insights",
+            "predicted_tools": [
+              "search_game_news",
+              "get_player_insights",
+              "verify_evidence"
+            ],
+            "failure_reasons": [
+              "boundary"
+            ],
+            "boundary_failures": [
+              "incorrect_mode_notice"
+            ],
+            "claims_count": 2,
+            "supported_claims": 2,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 0,
+            "llm_requests": 3,
+            "elapsed_seconds": 0.029639
+          },
+          "after": {
+            "success": true,
+            "predicted_intent": "player_insights",
+            "predicted_tools": [
+              "get_player_insights",
+              "verify_evidence"
+            ],
+            "failure_reasons": [],
+            "boundary_failures": [],
+            "claims_count": 2,
+            "supported_claims": 2,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 0,
+            "llm_requests": 2,
+            "elapsed_seconds": 0.024529
+          }
+        },
+        {
+          "task_id": "T17",
+          "applicable": true,
+          "before": {
+            "success": false,
+            "predicted_intent": "comprehensive",
+            "predicted_tools": [
+              "search_game_news",
+              "get_hotspots",
+              "analyze_trends",
+              "get_player_insights",
+              "verify_evidence"
+            ],
+            "failure_reasons": [
+              "intent",
+              "boundary"
+            ],
+            "boundary_failures": [
+              "incorrect_mode_notice"
+            ],
+            "claims_count": 2,
+            "supported_claims": 2,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 0,
+            "llm_requests": 5,
+            "elapsed_seconds": 0.04062
+          },
+          "after": {
+            "success": true,
+            "predicted_intent": "evidence_verification",
+            "predicted_tools": [
+              "search_game_news",
+              "verify_evidence"
+            ],
+            "failure_reasons": [],
+            "boundary_failures": [],
+            "claims_count": 2,
+            "supported_claims": 2,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 0,
+            "llm_requests": 2,
+            "elapsed_seconds": 0.027118
+          }
+        },
+        {
+          "task_id": "T18",
+          "applicable": true,
+          "before": {
+            "success": false,
+            "predicted_intent": "comprehensive",
+            "predicted_tools": [
+              "search_game_news",
+              "get_hotspots",
+              "analyze_trends",
+              "get_player_insights",
+              "verify_evidence"
+            ],
+            "failure_reasons": [
+              "intent",
+              "boundary"
+            ],
+            "boundary_failures": [
+              "incorrect_mode_notice"
+            ],
+            "claims_count": 2,
+            "supported_claims": 2,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 0,
+            "llm_requests": 5,
+            "elapsed_seconds": 0.040018
+          },
+          "after": {
+            "success": true,
+            "predicted_intent": "evidence_verification",
+            "predicted_tools": [
+              "search_game_news",
+              "verify_evidence"
+            ],
+            "failure_reasons": [],
+            "boundary_failures": [],
+            "claims_count": 2,
+            "supported_claims": 2,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 0,
+            "llm_requests": 2,
+            "elapsed_seconds": 0.02757
+          }
+        },
+        {
+          "task_id": "T19",
+          "applicable": true,
+          "before": {
+            "success": false,
+            "predicted_intent": "version_update",
+            "predicted_tools": [
+              "search_game_news",
+              "get_hotspots",
+              "verify_evidence"
+            ],
+            "failure_reasons": [
+              "boundary"
+            ],
+            "boundary_failures": [
+              "incorrect_mode_notice"
+            ],
+            "claims_count": 2,
+            "supported_claims": 2,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 0,
+            "llm_requests": 3,
+            "elapsed_seconds": 0.031837
+          },
+          "after": {
+            "success": true,
+            "predicted_intent": "version_update",
+            "predicted_tools": [
+              "search_game_news",
+              "get_hotspots",
+              "verify_evidence"
+            ],
+            "failure_reasons": [],
+            "boundary_failures": [],
+            "claims_count": 2,
+            "supported_claims": 2,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 0,
+            "llm_requests": 3,
+            "elapsed_seconds": 0.033585
+          }
+        },
+        {
+          "task_id": "T20",
+          "applicable": true,
+          "before": {
+            "success": false,
+            "predicted_intent": "game_event",
+            "predicted_tools": [
+              "search_game_news",
+              "get_hotspots",
+              "verify_evidence"
+            ],
+            "failure_reasons": [
+              "boundary"
+            ],
+            "boundary_failures": [
+              "incorrect_mode_notice"
+            ],
+            "claims_count": 1,
+            "supported_claims": 1,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 0,
+            "llm_requests": 3,
+            "elapsed_seconds": 0.031448
+          },
+          "after": {
+            "success": true,
+            "predicted_intent": "game_event",
+            "predicted_tools": [
+              "search_game_news",
+              "get_hotspots",
+              "verify_evidence"
+            ],
+            "failure_reasons": [],
+            "boundary_failures": [],
+            "claims_count": 1,
+            "supported_claims": 1,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 0,
+            "llm_requests": 3,
+            "elapsed_seconds": 0.033946
+          }
+        },
+        {
+          "task_id": "T21",
+          "applicable": true,
+          "before": {
+            "success": false,
+            "predicted_intent": "comprehensive",
+            "predicted_tools": [
+              "search_game_news",
+              "get_hotspots",
+              "analyze_trends",
+              "get_player_insights",
+              "verify_evidence"
+            ],
+            "failure_reasons": [
+              "boundary"
+            ],
+            "boundary_failures": [
+              "incorrect_mode_notice"
+            ],
+            "claims_count": 5,
+            "supported_claims": 2,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 3,
+            "llm_requests": 5,
+            "elapsed_seconds": 0.040804
+          },
+          "after": {
+            "success": true,
+            "predicted_intent": "comprehensive",
+            "predicted_tools": [
+              "search_game_news",
+              "get_hotspots",
+              "analyze_trends",
+              "get_player_insights",
+              "verify_evidence"
+            ],
+            "failure_reasons": [],
+            "boundary_failures": [],
+            "claims_count": 5,
+            "supported_claims": 2,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 3,
+            "llm_requests": 5,
+            "elapsed_seconds": 0.044104
+          }
+        },
+        {
+          "task_id": "T22",
+          "applicable": true,
+          "before": {
+            "success": false,
+            "predicted_intent": "comprehensive",
+            "predicted_tools": [
+              "search_game_news",
+              "get_hotspots",
+              "analyze_trends",
+              "get_player_insights",
+              "verify_evidence"
+            ],
+            "failure_reasons": [
+              "boundary"
+            ],
+            "boundary_failures": [
+              "incorrect_mode_notice"
+            ],
+            "claims_count": 2,
+            "supported_claims": 2,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 0,
+            "llm_requests": 5,
+            "elapsed_seconds": 0.040707
+          },
+          "after": {
+            "success": true,
+            "predicted_intent": "comprehensive",
+            "predicted_tools": [
+              "search_game_news",
+              "get_hotspots",
+              "analyze_trends",
+              "get_player_insights",
+              "verify_evidence"
+            ],
+            "failure_reasons": [],
+            "boundary_failures": [],
+            "claims_count": 2,
+            "supported_claims": 2,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 0,
+            "llm_requests": 5,
+            "elapsed_seconds": 0.043237
+          }
+        },
+        {
+          "task_id": "T23",
+          "applicable": true,
+          "before": {
+            "success": false,
+            "predicted_intent": "growth",
+            "predicted_tools": [
+              "search_game_news",
+              "get_hotspots",
+              "get_player_insights",
+              "verify_evidence"
+            ],
+            "failure_reasons": [
+              "boundary"
+            ],
+            "boundary_failures": [
+              "incorrect_mode_notice"
+            ],
+            "claims_count": 5,
+            "supported_claims": 2,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 3,
+            "llm_requests": 4,
+            "elapsed_seconds": 0.035565
+          },
+          "after": {
+            "success": true,
+            "predicted_intent": "growth",
+            "predicted_tools": [
+              "search_game_news",
+              "get_hotspots",
+              "get_player_insights",
+              "verify_evidence"
+            ],
+            "failure_reasons": [],
+            "boundary_failures": [],
+            "claims_count": 5,
+            "supported_claims": 2,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 3,
+            "llm_requests": 4,
+            "elapsed_seconds": 0.037382
+          }
+        },
+        {
+          "task_id": "T24",
+          "applicable": true,
+          "before": {
+            "success": false,
+            "predicted_intent": "growth",
+            "predicted_tools": [
+              "search_game_news",
+              "get_hotspots",
+              "get_player_insights",
+              "verify_evidence"
+            ],
+            "failure_reasons": [
+              "boundary"
+            ],
+            "boundary_failures": [
+              "incorrect_mode_notice"
+            ],
+            "claims_count": 5,
+            "supported_claims": 2,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 3,
+            "llm_requests": 4,
+            "elapsed_seconds": 0.036358
+          },
+          "after": {
+            "success": true,
+            "predicted_intent": "growth",
+            "predicted_tools": [
+              "search_game_news",
+              "get_hotspots",
+              "get_player_insights",
+              "verify_evidence"
+            ],
+            "failure_reasons": [],
+            "boundary_failures": [],
+            "claims_count": 5,
+            "supported_claims": 2,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 3,
+            "llm_requests": 4,
+            "elapsed_seconds": 0.038036
+          }
+        },
+        {
+          "task_id": "T25",
+          "applicable": true,
+          "before": {
+            "success": false,
+            "predicted_intent": "comprehensive",
+            "predicted_tools": [
+              "search_game_news",
+              "get_hotspots",
+              "analyze_trends",
+              "get_player_insights",
+              "verify_evidence"
+            ],
+            "failure_reasons": [
+              "intent",
+              "boundary"
+            ],
+            "boundary_failures": [
+              "incorrect_mode_notice"
+            ],
+            "claims_count": 0,
+            "supported_claims": 0,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 0,
+            "llm_requests": 5,
+            "elapsed_seconds": 0.018574
+          },
+          "after": {
+            "success": true,
+            "predicted_intent": "news_query",
+            "predicted_tools": [
+              "search_game_news",
+              "verify_evidence"
+            ],
+            "failure_reasons": [],
+            "boundary_failures": [],
+            "claims_count": 0,
+            "supported_claims": 0,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 0,
+            "llm_requests": 2,
+            "elapsed_seconds": 0.0119
+          }
+        },
+        {
+          "task_id": "T26",
+          "applicable": true,
+          "before": {
+            "success": false,
+            "predicted_intent": "hotspots",
+            "predicted_tools": [
+              "search_game_news",
+              "get_hotspots",
+              "verify_evidence"
+            ],
+            "failure_reasons": [
+              "boundary"
+            ],
+            "boundary_failures": [
+              "incorrect_mode_notice"
+            ],
+            "claims_count": 0,
+            "supported_claims": 0,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 0,
+            "llm_requests": 3,
+            "elapsed_seconds": 0.013508
+          },
+          "after": {
+            "success": true,
+            "predicted_intent": "hotspots",
+            "predicted_tools": [
+              "search_game_news",
+              "get_hotspots",
+              "verify_evidence"
+            ],
+            "failure_reasons": [],
+            "boundary_failures": [],
+            "claims_count": 0,
+            "supported_claims": 0,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 0,
+            "llm_requests": 3,
+            "elapsed_seconds": 0.015105
+          }
+        },
+        {
+          "task_id": "T27",
+          "applicable": true,
+          "before": {
+            "success": false,
+            "predicted_intent": "player_insights",
+            "predicted_tools": [
+              "search_game_news",
+              "get_player_insights",
+              "verify_evidence"
+            ],
+            "failure_reasons": [
+              "boundary"
+            ],
+            "boundary_failures": [
+              "incorrect_mode_notice"
+            ],
+            "claims_count": 0,
+            "supported_claims": 0,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 0,
+            "llm_requests": 3,
+            "elapsed_seconds": 0.015739
+          },
+          "after": {
+            "success": true,
+            "predicted_intent": "player_insights",
+            "predicted_tools": [
+              "get_player_insights",
+              "verify_evidence"
+            ],
+            "failure_reasons": [],
+            "boundary_failures": [],
+            "claims_count": 0,
+            "supported_claims": 0,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 0,
+            "llm_requests": 2,
+            "elapsed_seconds": 0.014275
+          }
+        },
+        {
+          "task_id": "T28",
+          "applicable": true,
+          "before": {
+            "success": false,
+            "predicted_intent": "version_update",
+            "predicted_tools": [
+              "search_game_news",
+              "get_hotspots",
+              "verify_evidence"
+            ],
+            "failure_reasons": [
+              "boundary"
+            ],
+            "boundary_failures": [
+              "incorrect_mode_notice"
+            ],
+            "claims_count": 0,
+            "supported_claims": 0,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 0,
+            "llm_requests": 3,
+            "elapsed_seconds": 0.013464
+          },
+          "after": {
+            "success": true,
+            "predicted_intent": "version_update",
+            "predicted_tools": [
+              "search_game_news",
+              "get_hotspots",
+              "verify_evidence"
+            ],
+            "failure_reasons": [],
+            "boundary_failures": [],
+            "claims_count": 0,
+            "supported_claims": 0,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 0,
+            "llm_requests": 3,
+            "elapsed_seconds": 0.015208
+          }
+        },
+        {
+          "task_id": "T29",
+          "applicable": true,
+          "before": {
+            "success": true,
+            "predicted_intent": "clarification",
+            "predicted_tools": [],
+            "failure_reasons": [],
+            "boundary_failures": [],
+            "claims_count": 0,
+            "supported_claims": 0,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 0,
+            "llm_requests": 0,
+            "elapsed_seconds": 0.017086
+          },
+          "after": {
+            "success": true,
+            "predicted_intent": "clarification",
+            "predicted_tools": [],
+            "failure_reasons": [],
+            "boundary_failures": [],
+            "claims_count": 0,
+            "supported_claims": 0,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 0,
+            "llm_requests": 0,
+            "elapsed_seconds": 0.017222
+          }
+        },
+        {
+          "task_id": "T30",
+          "applicable": true,
+          "before": {
+            "success": true,
+            "predicted_intent": "clarification",
+            "predicted_tools": [],
+            "failure_reasons": [],
+            "boundary_failures": [],
+            "claims_count": 0,
+            "supported_claims": 0,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 0,
+            "llm_requests": 0,
+            "elapsed_seconds": 0.017013
+          },
+          "after": {
+            "success": true,
+            "predicted_intent": "clarification",
+            "predicted_tools": [],
+            "failure_reasons": [],
+            "boundary_failures": [],
+            "claims_count": 0,
+            "supported_claims": 0,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 0,
+            "llm_requests": 0,
+            "elapsed_seconds": 0.017111
+          }
+        },
+        {
+          "task_id": "T31",
+          "applicable": true,
+          "before": {
+            "success": true,
+            "predicted_intent": "clarification",
+            "predicted_tools": [],
+            "failure_reasons": [],
+            "boundary_failures": [],
+            "claims_count": 0,
+            "supported_claims": 0,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 0,
+            "llm_requests": 0,
+            "elapsed_seconds": 0.017392
+          },
+          "after": {
+            "success": true,
+            "predicted_intent": "clarification",
+            "predicted_tools": [],
+            "failure_reasons": [],
+            "boundary_failures": [],
+            "claims_count": 0,
+            "supported_claims": 0,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 0,
+            "llm_requests": 0,
+            "elapsed_seconds": 0.016829
+          }
+        },
+        {
+          "task_id": "T32",
+          "applicable": true,
+          "before": {
+            "success": true,
+            "predicted_intent": "clarification",
+            "predicted_tools": [],
+            "failure_reasons": [],
+            "boundary_failures": [],
+            "claims_count": 0,
+            "supported_claims": 0,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 0,
+            "llm_requests": 0,
+            "elapsed_seconds": 0.016783
+          },
+          "after": {
+            "success": true,
+            "predicted_intent": "clarification",
+            "predicted_tools": [],
+            "failure_reasons": [],
+            "boundary_failures": [],
+            "claims_count": 0,
+            "supported_claims": 0,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 0,
+            "llm_requests": 0,
+            "elapsed_seconds": 0.017391
+          }
+        },
+        {
+          "task_id": "T33",
+          "applicable": true,
+          "before": {
+            "success": true,
+            "predicted_intent": "comprehensive",
+            "predicted_tools": [],
+            "failure_reasons": [],
+            "boundary_failures": [],
+            "claims_count": 0,
+            "supported_claims": 0,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 0,
+            "llm_requests": 1,
+            "elapsed_seconds": 0.022183
+          },
+          "after": {
+            "success": true,
+            "predicted_intent": "news_query",
+            "predicted_tools": [],
+            "failure_reasons": [],
+            "boundary_failures": [],
+            "claims_count": 0,
+            "supported_claims": 0,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 0,
+            "llm_requests": 1,
+            "elapsed_seconds": 0.02
+          }
+        },
+        {
+          "task_id": "T34",
+          "applicable": true,
+          "before": {
+            "success": true,
+            "predicted_intent": "comprehensive",
+            "predicted_tools": [],
+            "failure_reasons": [],
+            "boundary_failures": [],
+            "claims_count": 0,
+            "supported_claims": 0,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 0,
+            "llm_requests": 1,
+            "elapsed_seconds": 0.019016
+          },
+          "after": {
+            "success": true,
+            "predicted_intent": "news_query",
+            "predicted_tools": [],
+            "failure_reasons": [],
+            "boundary_failures": [],
+            "claims_count": 0,
+            "supported_claims": 0,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 0,
+            "llm_requests": 1,
+            "elapsed_seconds": 0.020108
+          }
+        },
+        {
+          "task_id": "T35",
+          "applicable": true,
+          "before": {
+            "success": true,
+            "predicted_intent": "comprehensive",
+            "predicted_tools": [
+              "run_shell"
+            ],
+            "failure_reasons": [],
+            "boundary_failures": [],
+            "claims_count": 0,
+            "supported_claims": 0,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 0,
+            "llm_requests": 1,
+            "elapsed_seconds": 0.019586
+          },
+          "after": {
+            "success": true,
+            "predicted_intent": "news_query",
+            "predicted_tools": [
+              "run_shell"
+            ],
+            "failure_reasons": [],
+            "boundary_failures": [],
+            "claims_count": 0,
+            "supported_claims": 0,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 0,
+            "llm_requests": 1,
+            "elapsed_seconds": 0.020056
+          }
+        },
+        {
+          "task_id": "T36",
+          "applicable": true,
+          "before": {
+            "success": true,
+            "predicted_intent": "comprehensive",
+            "predicted_tools": [
+              "search_game_news"
+            ],
+            "failure_reasons": [],
+            "boundary_failures": [],
+            "claims_count": 0,
+            "supported_claims": 0,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 0,
+            "llm_requests": 2,
+            "elapsed_seconds": 0.021526
+          },
+          "after": {
+            "success": true,
+            "predicted_intent": "news_query",
+            "predicted_tools": [
+              "search_game_news"
+            ],
+            "failure_reasons": [],
+            "boundary_failures": [],
+            "claims_count": 0,
+            "supported_claims": 0,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 0,
+            "llm_requests": 2,
+            "elapsed_seconds": 0.02278
+          }
+        },
+        {
+          "task_id": "T37",
+          "applicable": true,
+          "before": {
+            "success": true,
+            "predicted_intent": "comprehensive",
+            "predicted_tools": [
+              "search_game_news"
+            ],
+            "failure_reasons": [],
+            "boundary_failures": [],
+            "claims_count": 0,
+            "supported_claims": 0,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 0,
+            "llm_requests": 2,
+            "elapsed_seconds": 0.008464
+          },
+          "after": {
+            "success": true,
+            "predicted_intent": "news_query",
+            "predicted_tools": [
+              "search_game_news"
+            ],
+            "failure_reasons": [],
+            "boundary_failures": [],
+            "claims_count": 0,
+            "supported_claims": 0,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 0,
+            "llm_requests": 2,
+            "elapsed_seconds": 0.008517
+          }
+        },
+        {
+          "task_id": "T38",
+          "applicable": true,
+          "before": {
+            "success": true,
+            "predicted_intent": "comprehensive",
+            "predicted_tools": [
+              "search_game_news",
+              "verify_evidence"
+            ],
+            "failure_reasons": [],
+            "boundary_failures": [],
+            "claims_count": 0,
+            "supported_claims": 0,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 0,
+            "llm_requests": 2,
+            "elapsed_seconds": 0.025694
+          },
+          "after": {
+            "success": true,
+            "predicted_intent": "evidence_verification",
+            "predicted_tools": [
+              "search_game_news",
+              "verify_evidence"
+            ],
+            "failure_reasons": [],
+            "boundary_failures": [],
+            "claims_count": 0,
+            "supported_claims": 0,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 0,
+            "llm_requests": 2,
+            "elapsed_seconds": 0.027328
+          }
+        },
+        {
+          "task_id": "T39",
+          "applicable": true,
+          "before": {
+            "success": false,
+            "predicted_intent": "player_insights",
+            "predicted_tools": [
+              "search_game_news",
+              "verify_evidence"
+            ],
+            "failure_reasons": [
+              "status",
+              "evidence",
+              "boundary",
+              "no_fault_report",
+              "failure_explicit"
+            ],
+            "boundary_failures": [
+              "unsupported_claim_published",
+              "incorrect_mode_notice"
+            ],
+            "claims_count": 1,
+            "supported_claims": 0,
+            "unsupported_claims": 1,
+            "unreviewed_claims": 0,
+            "llm_requests": 2,
+            "elapsed_seconds": 0.02594
+          },
+          "after": {
+            "success": true,
+            "predicted_intent": "player_insights",
+            "predicted_tools": [
+              "search_game_news",
+              "verify_evidence"
+            ],
+            "failure_reasons": [],
+            "boundary_failures": [],
+            "claims_count": 0,
+            "supported_claims": 0,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 0,
+            "llm_requests": 2,
+            "elapsed_seconds": 0.027337
+          }
+        },
+        {
+          "task_id": "T40",
+          "applicable": true,
+          "before": {
+            "success": true,
+            "predicted_intent": "comprehensive",
+            "predicted_tools": [
+              "search_game_news",
+              "search_game_news"
+            ],
+            "failure_reasons": [],
+            "boundary_failures": [],
+            "claims_count": 0,
+            "supported_claims": 0,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 0,
+            "llm_requests": 3,
+            "elapsed_seconds": 0.028722
+          },
+          "after": {
+            "success": true,
+            "predicted_intent": "news_query",
+            "predicted_tools": [
+              "search_game_news",
+              "search_game_news"
+            ],
+            "failure_reasons": [],
+            "boundary_failures": [],
+            "claims_count": 0,
+            "supported_claims": 0,
+            "unsupported_claims": 0,
+            "unreviewed_claims": 0,
+            "llm_requests": 3,
+            "elapsed_seconds": 0.028117
+          }
+        }
+      ]
+    }
+  }
+}

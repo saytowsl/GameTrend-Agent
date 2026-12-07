@@ -1,0 +1,2499 @@
+{
+  "date": "2026-12-07",
+  "timezone": "Asia/Shanghai",
+  "as_of_notice": "Fixed reproducible evaluation parameter, not run clock.",
+  "sqlite_runs": [
+    {
+      "status": "insufficient_data",
+      "mode": "rules",
+      "user_task": "分析 CS2 最近7天热点，给出三个内容运营建议",
+      "plan": {
+        "user_task": "分析 CS2 最近7天热点，给出三个内容运营建议",
+        "game_name": "CS2",
+        "window": "7d",
+        "as_of": "2026-12-07T12:00:00Z",
+        "goals": [
+          "游戏热点分析",
+          "增长创意生成"
+        ],
+        "topic_category": null,
+        "suggestion_count": 3,
+        "idea_type": "内容运营",
+        "planned_tools": [
+          "search_game_news",
+          "get_hotspots",
+          "get_player_insights",
+          "verify_evidence"
+        ],
+        "assumptions": []
+      },
+      "calls": [
+        {
+          "index": 1,
+          "tool_name": "search_game_news",
+          "arguments": {
+            "game_name": "CS2",
+            "window": "7d",
+            "limit": 12,
+            "keyword": null,
+            "topic_category": null
+          },
+          "reason": "根据任务目标与已有执行结果查询实际资料。",
+          "started_at": "2026-12-07T07:35:12.364499Z",
+          "finished_at": "2026-12-07T07:35:12.368356Z",
+          "result": {
+            "tool_name": "search_game_news",
+            "status": "insufficient_data",
+            "data": {
+              "items": [],
+              "matched_count": 1,
+              "truncated": false
+            },
+            "evidence": [],
+            "errors": [],
+            "notices": [
+              "真实 SQLite 资讯样本；明确低相关记录仅从本结果排除，未删除原文。",
+              "未返回全部记录或查询截断时，不能据此判断完整网络覆盖。"
+            ]
+          }
+        },
+        {
+          "index": 2,
+          "tool_name": "get_player_insights",
+          "arguments": {
+            "game_name": "CS2",
+            "window": "7d",
+            "limit": 12,
+            "keyword": null,
+            "topic_category": null
+          },
+          "reason": "根据任务目标与已有执行结果查询实际资料。",
+          "started_at": "2026-12-07T07:35:12.368365Z",
+          "finished_at": "2026-12-07T07:35:12.368711Z",
+          "result": {
+            "tool_name": "get_player_insights",
+            "status": "insufficient_data",
+            "data": {
+              "comments": [],
+              "sample_count": 0,
+              "analysis_level": "raw_feedback_evidence"
+            },
+            "evidence": [],
+            "errors": [],
+            "notices": [
+              "返回真实原始评论及已有标签，未伪装成已持久化的 LLM 洞察；语义推断由 Agent 明确标记。",
+              "评论样本不等于独立玩家人数或总体需求；没有真实评论时不会用新闻/模拟数据替代。",
+              "已按任务范围读取实际评论。"
+            ]
+          }
+        },
+        {
+          "index": 3,
+          "tool_name": "verify_evidence",
+          "arguments": {
+            "claims": []
+          },
+          "reason": "报告发布前强制回查原始证据。",
+          "started_at": "2026-12-07T07:35:12.368739Z",
+          "finished_at": "2026-12-07T07:35:12.369180Z",
+          "result": {
+            "tool_name": "verify_evidence",
+            "status": "success",
+            "data": {
+              "valid": true,
+              "checked_claims": 0,
+              "issues": [],
+              "meaning": "验证输入溯源与原文引句，不证明事实真实或推断/运营效果正确。"
+            },
+            "evidence": [],
+            "errors": [],
+            "notices": [
+              "验证输入溯源与原文引句，不证明事实真实或推断/运营效果正确。"
+            ]
+          }
+        }
+      ],
+      "evidence": [],
+      "report": {
+        "title": "CS2 · 7d 游戏情报",
+        "claims": [],
+        "limitations": [
+          "仅使用实际 SQLite 资料；资讯数不是玩家讨论量。原文说法未独立核验，推断与运营假设不能当作事实。",
+          "规则模式只引用工具原文并提出假设，没有伪装为模型推断。",
+          "当前范围没有可用证据，不能给出确定性结论或有依据的运营建议。",
+          "没有真实社区评论；不能声称已识别真实玩家需求、抱怨或共识。",
+          "search_game_news：数据不足。",
+          "get_player_insights：数据不足。",
+          "资讯查询为空，未继续执行 get_hotspots。",
+          "部分目标未查询对应工具：get_hotspots"
+        ]
+      },
+      "llm_calls": [],
+      "errors": [],
+      "notices": [
+        "仅使用实际 SQLite 资料；资讯数不是玩家讨论量。原文说法未独立核验，推断与运营假设不能当作事实。"
+      ],
+      "max_tool_calls": 8
+    },
+    {
+      "status": "partial",
+      "mode": "rules",
+      "user_task": "分析 CS2 最近30天热点，给出三个内容运营建议",
+      "plan": {
+        "user_task": "分析 CS2 最近30天热点，给出三个内容运营建议",
+        "game_name": "CS2",
+        "window": "30d",
+        "as_of": "2026-12-07T12:00:00Z",
+        "goals": [
+          "游戏热点分析",
+          "增长创意生成"
+        ],
+        "topic_category": null,
+        "suggestion_count": 3,
+        "idea_type": "内容运营",
+        "planned_tools": [
+          "search_game_news",
+          "get_hotspots",
+          "get_player_insights",
+          "verify_evidence"
+        ],
+        "assumptions": []
+      },
+      "calls": [
+        {
+          "index": 1,
+          "tool_name": "search_game_news",
+          "arguments": {
+            "game_name": "CS2",
+            "window": "30d",
+            "limit": 12,
+            "keyword": null,
+            "topic_category": null
+          },
+          "reason": "根据任务目标与已有执行结果查询实际资料。",
+          "started_at": "2026-12-07T07:35:12.369240Z",
+          "finished_at": "2026-12-07T07:35:12.375285Z",
+          "result": {
+            "tool_name": "search_game_news",
+            "status": "success",
+            "data": {
+              "items": [
+                {
+                  "title": "Counter-Strike 2 Update",
+                  "evidence_id": "ev_cfd284f376ca68532d40",
+                  "category": "版本更新",
+                  "relevance": {
+                    "category": "游戏版本更新",
+                    "score": 80.0,
+                    "confidence": 0.65,
+                    "status": "relevant",
+                    "reasons": [
+                      "游戏身份与原文行动/对象上下文相互支持，而非单个关键词命中。",
+                      "原文明确提及目标游戏。"
+                    ],
+                    "evidence_spans": [
+                      "Counter-Strike 2 Update"
+                    ],
+                    "notice": "规则置信度未经人工标注集校准；相关性不证明事实或玩家需求。"
+                  }
+                },
+                {
+                  "title": "Counter-Strike 2 Update",
+                  "evidence_id": "ev_5c2713f2a542b89f8df5",
+                  "category": "版本更新",
+                  "relevance": {
+                    "category": "游戏版本更新",
+                    "score": 90.0,
+                    "confidence": 0.85,
+                    "status": "relevant",
+                    "reasons": [
+                      "游戏身份与原文行动/对象上下文相互支持，而非单个关键词命中。",
+                      "原文明确提及目标游戏。"
+                    ],
+                    "evidence_spans": [
+                      "Counter-Strike 2 Update",
+                      "fixed map issue that was loading an empty skybox"
+                    ],
+                    "notice": "规则置信度未经人工标注集校准；相关性不证明事实或玩家需求。"
+                  }
+                },
+                {
+                  "title": "Valve опубликовала тизер зимней версии карты Cobblestone для Counter-Strike 2",
+                  "evidence_id": "ev_06daf9075cc4d6ad49a7",
+                  "category": "其他",
+                  "relevance": {
+                    "category": "低相关性或无关资讯",
+                    "score": null,
+                    "confidence": 0.3,
+                    "status": "review",
+                    "reasons": [
+                      "待人工确认：标题/正文不足，或缺少游戏身份与动作/对象的共同上下文；不能仅凭采集 AppID 或关键词判定。"
+                    ],
+                    "evidence_spans": [
+                      "Valve опубликовала тизер зимней версии карты Cobblestone для Counter-Strike 2"
+                    ],
+                    "notice": "规则置信度未经人工标注集校准；相关性不证明事实或玩家需求。"
+                  }
+                },
+                {
+                  "title": "Counter-Strike 2 Update",
+                  "evidence_id": "ev_894743f0a62900540504",
+                  "category": "版本更新",
+                  "relevance": {
+                    "category": "游戏版本更新",
+                    "score": 80.0,
+                    "confidence": 0.65,
+                    "status": "relevant",
+                    "reasons": [
+                      "游戏身份与原文行动/对象上下文相互支持，而非单个关键词命中。",
+                      "原文明确提及目标游戏。"
+                    ],
+                    "evidence_spans": [
+                      "Counter-Strike 2 Update"
+                    ],
+                    "notice": "规则置信度未经人工标注集校准；相关性不证明事实或玩家需求。"
+                  }
+                },
+                {
+                  "title": "The Cobbled Road to Singapore",
+                  "evidence_id": "ev_da9095566a95f449f18c",
+                  "category": "游戏运营活动",
+                  "relevance": {
+                    "category": "游戏版本更新",
+                    "score": 65.0,
+                    "confidence": 0.65,
+                    "status": "relevant",
+                    "reasons": [
+                      "游戏身份与原文行动/对象上下文相互支持，而非单个关键词命中。",
+                      "原文未明确提及游戏时，仅使用元数据与多个游戏机制上下文支持，仍需核对适用范围。"
+                    ],
+                    "evidence_spans": [
+                      "The Cobbled Road to Singapore",
+                      "but don't get cold feet, the map has undergone changes and features new pathways and locations for players to master",
+                      "as before, 50% of the proceeds go to the players, teams and tournament organizer, with revenue shared based on a team's initial seed and final placement"
+                    ],
+                    "notice": "规则置信度未经人工标注集校准；相关性不证明事实或玩家需求。"
+                  }
+                },
+                {
+                  "title": "Counter-Strike 2 Update",
+                  "evidence_id": "ev_18e0ac906e17c3978c82",
+                  "category": "版本更新",
+                  "relevance": {
+                    "category": "游戏版本更新",
+                    "score": 90.0,
+                    "confidence": 0.85,
+                    "status": "relevant",
+                    "reasons": [
+                      "游戏身份与原文行动/对象上下文相互支持，而非单个关键词命中。",
+                      "原文明确提及目标游戏。"
+                    ],
+                    "evidence_spans": [
+                      "Counter-Strike 2 Update",
+                      "fixed bot pathing issue in retakes game mode"
+                    ],
+                    "notice": "规则置信度未经人工标注集校准；相关性不证明事实或玩家需求。"
+                  }
+                }
+              ],
+              "matched_count": 7,
+              "truncated": false
+            },
+            "evidence": [
+              {
+                "evidence_id": "ev_cfd284f376ca68532d40",
+                "evidence_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110444052",
+                "game_name": "CS2",
+                "source_name": "Steam",
+                "source_type": "news",
+                "title": "Counter-Strike 2 Update",
+                "excerpt": "\\[ MAPS ]\nCobblestone\nFixed a spot in princess tower where the bomb could be thrown out of reach\nFixed some bad wall bang locations\nFixes for smoother player movement throughout the level\nFixed some bad boosts and walkable ledges\nFixed a location at B where grenades could fall through the world\nFixed various gaps in the world\n\\[ MISC ]\nFixed third-person silent reload animations to play at correct speed\nVarious stability improvements",
+                "published_at": "2026-11-23T23:02:07Z",
+                "collected_at": "2026-12-06T08:39:16.246108Z",
+                "is_mock": false
+              },
+              {
+                "evidence_id": "ev_5c2713f2a542b89f8df5",
+                "evidence_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110426557",
+                "game_name": "CS2",
+                "source_name": "Steam",
+                "source_type": "news",
+                "title": "Counter-Strike 2 Update",
+                "excerpt": "\\[ MAPS ]\nCobblestone\nFixed some walkable ledges in long A\nFixed map issue that was loading an empty skybox\nFixed an audio blocker issue by mid/A\nAdded a grenade clip to assault van bumper\nFixed various gaps in the world\nInferno\nFixed grenade and Molotov exploit spot from church to dark on bombsite B.\n\\[ MISC ]\nUpdated slow reload animation for the AWP\nOptimized ground burn decals under smoke on very high graphics settings\n\\[ X-RAY SCANNER ]\nPlayers in Switzerland will have an X-Ray Scanner tab in their Inventory. For those players, containers can only be opened via X-Ray Scanner. The X-Ray Scanner will come preloaded with a one-time exclusive non-tradable \"Genuine P250 | X-Ray\", which must be claimed before using the X-Ray Scanner to reveal items in other containers.",
+                "published_at": "2026-11-19T00:57:59Z",
+                "collected_at": "2026-12-06T08:39:16.246129Z",
+                "is_mock": false
+              },
+              {
+                "evidence_id": "ev_06daf9075cc4d6ad49a7",
+                "evidence_url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru%20-%20%D0%BE%D1%84%D0%B8%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F%20%D0%B3%D1%80%D1%83%D0%BF%D0%BF%D0%B0/1849827110423066",
+                "game_name": "CS2",
+                "source_name": "Steam",
+                "source_type": "news",
+                "title": "Valve опубликовала тизер зимней версии карты Cobblestone для Counter-Strike 2",
+                "excerpt": "Студия Valve представила короткий тизер, намекающий на скорое возвращение легендарной карты Cobblestone в Counter-Strike 2. Судя по ролику, локацию переработали в зимней стилистике, однако точная дата выхода и её статус в соревновательном режиме пока остаются в тайне.\nВ свежем видео показан заснеженный облик хорошо знакомой фанатам арены. Пока неясно, затронут ли изменения только визуальную часть или разработчики также скорректируют геометрию уровней, проходы и ключевые позиции.\nХотя официальных комментариев о грядущем апдейте еще не поступало, Valve традиционно публикует подобные анонсы прямо перед выходом крупных патчей. Это позволяет надеяться, что релиз обновленной карты состоится совсем скоро.\nУ Cobblestone богатое киберспортивное прошлое: она входила в активный турнирный список с 2014 по апрель 2018 года, после чего уступила место Dust2 и со временем пропала из матчмейкинга. Послед",
+                "published_at": "2026-11-18T07:17:49Z",
+                "collected_at": "2026-12-06T08:39:16.246150Z",
+                "is_mock": false
+              },
+              {
+                "evidence_id": "ev_894743f0a62900540504",
+                "evidence_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110421976",
+                "game_name": "CS2",
+                "source_name": "Steam",
+                "source_type": "news",
+                "title": "Counter-Strike 2 Update",
+                "excerpt": "[ SINGAPORE 2026 MAJOR ]\nThe PGL Singapore 2026 Major Hub is now available. Visit the hub to purchase tournament items, play the Pick'Em Challenge, and more.\nPurchase a Singapore 2026 Viewer Pass to receive an upgradable Singapore 2026 Coin. With an active pass, you can upgrade your coin and earn rewards by playing the Pick'Em Challenge. Additionally, you will show up on the Active Pass Leaderboard where you can compare your Pick'Em Challenge performance to your friends.\n[ MAPS ]\nAdded Cobblestone map to official Casual, Competitive, Wingman, Retakes, and Deathmatch matchmaking.\nRemoved Boulder, Fachwerk, and Shelter from official matchmaking pool.\n[ MUSIC ]\nAdded 8 new music kits from Monstercat.\n[ ANIMATION ]\nFixed head dipping too low at extreme aim angles.\nRestored T-side lowered aim pose.\n[ MISC ]\nFixed a case of defuse kits not getting correctly granted in Retakes.\nFixed T-side bot",
+                "published_at": "2026-11-17T23:40:07Z",
+                "collected_at": "2026-12-06T08:39:16.246162Z",
+                "is_mock": false
+              },
+              {
+                "evidence_id": "ev_da9095566a95f449f18c",
+                "evidence_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110421973",
+                "game_name": "CS2",
+                "source_name": "Steam",
+                "source_type": "news",
+                "title": "The Cobbled Road to Singapore",
+                "excerpt": "[video webm=\"https://clan.fastly.steamstatic.com/images/3381077/cbaf2e646b6b20b7c1c1c27d30e76732fbe60b26.webm\" mp4=\"https://clan.fastly.steamstatic.com/images/3381077/dec767ae6d99eb5782d0975a4627a51ca7f7931b.mp4\" poster=\"https://clan.fastly.steamstatic.com/images/3381077/8e96d2f497ad35d8e7919ee24cfc3c97ebde0dff.png\" autoplay=\"true\" controls=\"false\"][/video]\nToday's update features the return of a legendary map. Welcome back, Cobblestone!\nCobblestone veterans will feel at home in familiar locations like drop, chicken coop, and stables. But don't get cold feet, the map has undergone changes and features new pathways and locations for players to master. And it's cold now, so watch your crunchy footsteps as you trudge through the snow to the bombsites.\nCobblestone can be found in Competitive, Wingman, and in its own map group in Casual, Deathmatch, and Retakes.\nPGL Major Singapore 2026 Tourn",
+                "published_at": "2026-11-17T23:38:40Z",
+                "collected_at": "2026-12-06T08:39:16.246174Z",
+                "is_mock": false
+              },
+              {
+                "evidence_id": "ev_18e0ac906e17c3978c82",
+                "evidence_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849192144180746",
+                "game_name": "CS2",
+                "source_name": "Steam",
+                "source_type": "news",
+                "title": "Counter-Strike 2 Update",
+                "excerpt": "\\[ ANIMATION ]\nFixed some cases of popping and glitching when switching weapons and reloading at extreme angles\n\\[ MISC ]\nFixed bot pathing issue in Retakes game mode\nFixed a rendering hang on DX11\nImproved avx / avx512 instruction set detection\nMiscellaneous stability and performance improvements",
+                "published_at": "2026-11-11T23:03:20Z",
+                "collected_at": "2026-12-06T08:39:16.246186Z",
+                "is_mock": false
+              }
+            ],
+            "errors": [],
+            "notices": [
+              "真实 SQLite 资讯样本；明确低相关记录仅从本结果排除，未删除原文。",
+              "未返回全部记录或查询截断时，不能据此判断完整网络覆盖。"
+            ]
+          }
+        },
+        {
+          "index": 2,
+          "tool_name": "get_hotspots",
+          "arguments": {
+            "game_name": "CS2",
+            "window": "30d",
+            "limit": 12,
+            "keyword": null,
+            "topic_category": null
+          },
+          "reason": "根据任务目标与已有执行结果查询实际资料。",
+          "started_at": "2026-12-07T07:35:12.375292Z",
+          "finished_at": "2026-12-07T07:35:12.392925Z",
+          "result": {
+            "tool_name": "get_hotspots",
+            "status": "success",
+            "data": {
+              "hotspots": [
+                {
+                  "hotspot_id": "16f2a128a5c77025e55b",
+                  "title": "The Cobbled Road to Singapore",
+                  "category": "游戏运营活动",
+                  "news_count": 1,
+                  "source_count": 1,
+                  "review_required": false,
+                  "reviewed_score": {
+                    "version": "evidence_v2",
+                    "reliability_score": null,
+                    "trend_score": null,
+                    "consistency_score": null,
+                    "relevance_score": 79.75,
+                    "composite_score": null,
+                    "information_value_score": null,
+                    "player_heat_score": null,
+                    "information_evidence_coverage": 0.2667,
+                    "missing_metrics": [
+                      "R",
+                      "T",
+                      "C"
+                    ],
+                    "evidence": {
+                      "R": "证据不足：至少一个来源没有明确评级，不自动给 Steam 或聚合转载高分。",
+                      "T": "热度证据不足：需要每条关联记录在所选窗口内至少三个同口径真实互动快照，覆盖至少半个窗口且观测不早于发布；不使用新闻条数或单次累计互动数推算。",
+                      "C": "证据不足：不足两个独立候选来源单元；单一来源或完全转载不等于观点不一致。",
+                      "G": "逐条计算后等权平均：已知游戏25 + 原文明确提及游戏15 + 非其他主题的规则置信值×35 + 玩家相关操作主题词种类min(k,3)/3×25；不因新闻数或AppID加满分。本组各项均值=[25.0, 0.0, 29.75, 25.0]。该规则未校准，不是玩家需求测量；聚合条数不增加分值。",
+                      "S": "S=αR+βT+γC+δG；正权重维度有缺失则为空，不填零、不重分配权重。",
+                      "information": "信息价值=(αR+γC+δG)/(α+γ+δ)，仅全部正权重信息维度可用时计算。"
+                    },
+                    "weights": {
+                      "alpha": 0.3,
+                      "beta": 0.25,
+                      "gamma": 0.25,
+                      "delta": 0.2
+                    },
+                    "heat_notice": "暂无真实热度数据",
+                    "score_notice": "信息价值评分证据不足；只展示已知维度，不生成伪完整分数。"
+                  },
+                  "evidence_ids": [
+                    "ev_da9095566a95f449f18c"
+                  ]
+                },
+                {
+                  "hotspot_id": "3b504a2c8c16bdf7adc4",
+                  "title": "Counter-Strike 2 Update",
+                  "category": "版本更新",
+                  "news_count": 1,
+                  "source_count": 1,
+                  "review_required": false,
+                  "reviewed_score": {
+                    "version": "evidence_v2",
+                    "reliability_score": null,
+                    "trend_score": null,
+                    "consistency_score": null,
+                    "relevance_score": 71.42,
+                    "composite_score": null,
+                    "information_value_score": null,
+                    "player_heat_score": null,
+                    "information_evidence_coverage": 0.2667,
+                    "missing_metrics": [
+                      "R",
+                      "T",
+                      "C"
+                    ],
+                    "evidence": {
+                      "R": "证据不足：至少一个来源没有明确评级，不自动给 Steam 或聚合转载高分。",
+                      "T": "热度证据不足：需要每条关联记录在所选窗口内至少三个同口径真实互动快照，覆盖至少半个窗口且观测不早于发布；不使用新闻条数或单次累计互动数推算。",
+                      "C": "证据不足：不足两个独立候选来源单元；单一来源或完全转载不等于观点不一致。",
+                      "G": "逐条计算后等权平均：已知游戏25 + 原文明确提及游戏15 + 非其他主题的规则置信值×35 + 玩家相关操作主题词种类min(k,3)/3×25；不因新闻数或AppID加满分。本组各项均值=[25.0, 0.0, 29.75, 16.67]。该规则未校准，不是玩家需求测量；聚合条数不增加分值。",
+                      "S": "S=αR+βT+γC+δG；正权重维度有缺失则为空，不填零、不重分配权重。",
+                      "information": "信息价值=(αR+γC+δG)/(α+γ+δ)，仅全部正权重信息维度可用时计算。"
+                    },
+                    "weights": {
+                      "alpha": 0.3,
+                      "beta": 0.25,
+                      "gamma": 0.25,
+                      "delta": 0.2
+                    },
+                    "heat_notice": "暂无真实热度数据",
+                    "score_notice": "信息价值评分证据不足；只展示已知维度，不生成伪完整分数。"
+                  },
+                  "evidence_ids": [
+                    "ev_894743f0a62900540504"
+                  ]
+                },
+                {
+                  "hotspot_id": "00e35645927091215149",
+                  "title": "Counter-Strike 2 Update",
+                  "category": "版本更新",
+                  "news_count": 1,
+                  "source_count": 1,
+                  "review_required": false,
+                  "reviewed_score": {
+                    "version": "evidence_v2",
+                    "reliability_score": null,
+                    "trend_score": null,
+                    "consistency_score": null,
+                    "relevance_score": 54.75,
+                    "composite_score": null,
+                    "information_value_score": null,
+                    "player_heat_score": null,
+                    "information_evidence_coverage": 0.2667,
+                    "missing_metrics": [
+                      "R",
+                      "T",
+                      "C"
+                    ],
+                    "evidence": {
+                      "R": "证据不足：至少一个来源没有明确评级，不自动给 Steam 或聚合转载高分。",
+                      "T": "热度证据不足：需要每条关联记录在所选窗口内至少三个同口径真实互动快照，覆盖至少半个窗口且观测不早于发布；不使用新闻条数或单次累计互动数推算。",
+                      "C": "证据不足：不足两个独立候选来源单元；单一来源或完全转载不等于观点不一致。",
+                      "G": "逐条计算后等权平均：已知游戏25 + 原文明确提及游戏15 + 非其他主题的规则置信值×35 + 玩家相关操作主题词种类min(k,3)/3×25；不因新闻数或AppID加满分。本组各项均值=[25.0, 0.0, 29.75, 0.0]。该规则未校准，不是玩家需求测量；聚合条数不增加分值。",
+                      "S": "S=αR+βT+γC+δG；正权重维度有缺失则为空，不填零、不重分配权重。",
+                      "information": "信息价值=(αR+γC+δG)/(α+γ+δ)，仅全部正权重信息维度可用时计算。"
+                    },
+                    "weights": {
+                      "alpha": 0.3,
+                      "beta": 0.25,
+                      "gamma": 0.25,
+                      "delta": 0.2
+                    },
+                    "heat_notice": "暂无真实热度数据",
+                    "score_notice": "信息价值评分证据不足；只展示已知维度，不生成伪完整分数。"
+                  },
+                  "evidence_ids": [
+                    "ev_18e0ac906e17c3978c82"
+                  ]
+                },
+                {
+                  "hotspot_id": "2e423b4b7ed665e92288",
+                  "title": "Counter-Strike 2 Update",
+                  "category": "版本更新",
+                  "news_count": 1,
+                  "source_count": 1,
+                  "review_required": false,
+                  "reviewed_score": {
+                    "version": "evidence_v2",
+                    "reliability_score": null,
+                    "trend_score": null,
+                    "consistency_score": null,
+                    "relevance_score": 54.75,
+                    "composite_score": null,
+                    "information_value_score": null,
+                    "player_heat_score": null,
+                    "information_evidence_coverage": 0.2667,
+                    "missing_metrics": [
+                      "R",
+                      "T",
+                      "C"
+                    ],
+                    "evidence": {
+                      "R": "证据不足：至少一个来源没有明确评级，不自动给 Steam 或聚合转载高分。",
+                      "T": "热度证据不足：需要每条关联记录在所选窗口内至少三个同口径真实互动快照，覆盖至少半个窗口且观测不早于发布；不使用新闻条数或单次累计互动数推算。",
+                      "C": "证据不足：不足两个独立候选来源单元；单一来源或完全转载不等于观点不一致。",
+                      "G": "逐条计算后等权平均：已知游戏25 + 原文明确提及游戏15 + 非其他主题的规则置信值×35 + 玩家相关操作主题词种类min(k,3)/3×25；不因新闻数或AppID加满分。本组各项均值=[25.0, 0.0, 29.75, 0.0]。该规则未校准，不是玩家需求测量；聚合条数不增加分值。",
+                      "S": "S=αR+βT+γC+δG；正权重维度有缺失则为空，不填零、不重分配权重。",
+                      "information": "信息价值=(αR+γC+δG)/(α+γ+δ)，仅全部正权重信息维度可用时计算。"
+                    },
+                    "weights": {
+                      "alpha": 0.3,
+                      "beta": 0.25,
+                      "gamma": 0.25,
+                      "delta": 0.2
+                    },
+                    "heat_notice": "暂无真实热度数据",
+                    "score_notice": "信息价值评分证据不足；只展示已知维度，不生成伪完整分数。"
+                  },
+                  "evidence_ids": [
+                    "ev_5c2713f2a542b89f8df5"
+                  ]
+                },
+                {
+                  "hotspot_id": "59a861595f13e980047c",
+                  "title": "Counter-Strike 2 Update",
+                  "category": "版本更新",
+                  "news_count": 1,
+                  "source_count": 1,
+                  "review_required": false,
+                  "reviewed_score": {
+                    "version": "evidence_v2",
+                    "reliability_score": null,
+                    "trend_score": null,
+                    "consistency_score": null,
+                    "relevance_score": 54.75,
+                    "composite_score": null,
+                    "information_value_score": null,
+                    "player_heat_score": null,
+                    "information_evidence_coverage": 0.2667,
+                    "missing_metrics": [
+                      "R",
+                      "T",
+                      "C"
+                    ],
+                    "evidence": {
+                      "R": "证据不足：至少一个来源没有明确评级，不自动给 Steam 或聚合转载高分。",
+                      "T": "热度证据不足：需要每条关联记录在所选窗口内至少三个同口径真实互动快照，覆盖至少半个窗口且观测不早于发布；不使用新闻条数或单次累计互动数推算。",
+                      "C": "证据不足：不足两个独立候选来源单元；单一来源或完全转载不等于观点不一致。",
+                      "G": "逐条计算后等权平均：已知游戏25 + 原文明确提及游戏15 + 非其他主题的规则置信值×35 + 玩家相关操作主题词种类min(k,3)/3×25；不因新闻数或AppID加满分。本组各项均值=[25.0, 0.0, 29.75, 0.0]。该规则未校准，不是玩家需求测量；聚合条数不增加分值。",
+                      "S": "S=αR+βT+γC+δG；正权重维度有缺失则为空，不填零、不重分配权重。",
+                      "information": "信息价值=(αR+γC+δG)/(α+γ+δ)，仅全部正权重信息维度可用时计算。"
+                    },
+                    "weights": {
+                      "alpha": 0.3,
+                      "beta": 0.25,
+                      "gamma": 0.25,
+                      "delta": 0.2
+                    },
+                    "heat_notice": "暂无真实热度数据",
+                    "score_notice": "信息价值评分证据不足；只展示已知维度，不生成伪完整分数。"
+                  },
+                  "evidence_ids": [
+                    "ev_cfd284f376ca68532d40"
+                  ]
+                },
+                {
+                  "hotspot_id": "543729a3b318456fe5a1",
+                  "title": "Valve опубликовала тизер зимней версии карты Cobblestone для Counter-Strike 2",
+                  "category": "其他",
+                  "news_count": 1,
+                  "source_count": 1,
+                  "review_required": true,
+                  "reviewed_score": {
+                    "version": "evidence_v2",
+                    "reliability_score": null,
+                    "trend_score": null,
+                    "consistency_score": null,
+                    "relevance_score": 25.0,
+                    "composite_score": null,
+                    "information_value_score": null,
+                    "player_heat_score": null,
+                    "information_evidence_coverage": 0.2667,
+                    "missing_metrics": [
+                      "R",
+                      "T",
+                      "C"
+                    ],
+                    "evidence": {
+                      "R": "证据不足：至少一个来源没有明确评级，不自动给 Steam 或聚合转载高分。",
+                      "T": "热度证据不足：需要每条关联记录在所选窗口内至少三个同口径真实互动快照，覆盖至少半个窗口且观测不早于发布；不使用新闻条数或单次累计互动数推算。",
+                      "C": "证据不足：不足两个独立候选来源单元；单一来源或完全转载不等于观点不一致。",
+                      "G": "逐条计算后等权平均：已知游戏25 + 原文明确提及游戏15 + 非其他主题的规则置信值×35 + 玩家相关操作主题词种类min(k,3)/3×25；不因新闻数或AppID加满分。本组各项均值=[25.0, 0.0, 0.0, 0.0]。该规则未校准，不是玩家需求测量；聚合条数不增加分值。",
+                      "S": "S=αR+βT+γC+δG；正权重维度有缺失则为空，不填零、不重分配权重。",
+                      "information": "信息价值=(αR+γC+δG)/(α+γ+δ)，仅全部正权重信息维度可用时计算。"
+                    },
+                    "weights": {
+                      "alpha": 0.3,
+                      "beta": 0.25,
+                      "gamma": 0.25,
+                      "delta": 0.2
+                    },
+                    "heat_notice": "暂无真实热度数据",
+                    "score_notice": "信息价值评分证据不足；只展示已知维度，不生成伪完整分数。"
+                  },
+                  "evidence_ids": [
+                    "ev_06daf9075cc4d6ad49a7"
+                  ]
+                }
+              ],
+              "input_count": 7,
+              "excluded_count": 1
+            },
+            "evidence": [
+              {
+                "evidence_id": "ev_da9095566a95f449f18c",
+                "evidence_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110421973",
+                "game_name": "CS2",
+                "source_name": "Steam",
+                "source_type": "news",
+                "title": "The Cobbled Road to Singapore",
+                "excerpt": "[video webm=\"https://clan.fastly.steamstatic.com/images/3381077/cbaf2e646b6b20b7c1c1c27d30e76732fbe60b26.webm\" mp4=\"https://clan.fastly.steamstatic.com/images/3381077/dec767ae6d99eb5782d0975a4627a51ca7f7931b.mp4\" poster=\"https://clan.fastly.steamstatic.com/images/3381077/8e96d2f497ad35d8e7919ee24cfc3c97ebde0dff.png\" autoplay=\"true\" controls=\"false\"][/video]\nToday's update features the return of a legendary map. Welcome back, Cobblestone!\nCobblestone veterans will feel at home in familiar locations like drop, chicken coop, and stables. But don't get cold feet, the map has undergone changes and features new pathways and locations for players to master. And it's cold now, so watch your crunchy footsteps as you trudge through the snow to the bombsites.\nCobblestone can be found in Competitive, Wingman, and in its own map group in Casual, Deathmatch, and Retakes.\nPGL Major Singapore 2026 Tourn",
+                "published_at": "2026-11-17T23:38:40Z",
+                "collected_at": "2026-12-06T08:39:16.246174Z",
+                "is_mock": false
+              },
+              {
+                "evidence_id": "ev_894743f0a62900540504",
+                "evidence_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110421976",
+                "game_name": "CS2",
+                "source_name": "Steam",
+                "source_type": "news",
+                "title": "Counter-Strike 2 Update",
+                "excerpt": "[ SINGAPORE 2026 MAJOR ]\nThe PGL Singapore 2026 Major Hub is now available. Visit the hub to purchase tournament items, play the Pick'Em Challenge, and more.\nPurchase a Singapore 2026 Viewer Pass to receive an upgradable Singapore 2026 Coin. With an active pass, you can upgrade your coin and earn rewards by playing the Pick'Em Challenge. Additionally, you will show up on the Active Pass Leaderboard where you can compare your Pick'Em Challenge performance to your friends.\n[ MAPS ]\nAdded Cobblestone map to official Casual, Competitive, Wingman, Retakes, and Deathmatch matchmaking.\nRemoved Boulder, Fachwerk, and Shelter from official matchmaking pool.\n[ MUSIC ]\nAdded 8 new music kits from Monstercat.\n[ ANIMATION ]\nFixed head dipping too low at extreme aim angles.\nRestored T-side lowered aim pose.\n[ MISC ]\nFixed a case of defuse kits not getting correctly granted in Retakes.\nFixed T-side bot",
+                "published_at": "2026-11-17T23:40:07Z",
+                "collected_at": "2026-12-06T08:39:16.246162Z",
+                "is_mock": false
+              },
+              {
+                "evidence_id": "ev_18e0ac906e17c3978c82",
+                "evidence_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849192144180746",
+                "game_name": "CS2",
+                "source_name": "Steam",
+                "source_type": "news",
+                "title": "Counter-Strike 2 Update",
+                "excerpt": "\\[ ANIMATION ]\nFixed some cases of popping and glitching when switching weapons and reloading at extreme angles\n\\[ MISC ]\nFixed bot pathing issue in Retakes game mode\nFixed a rendering hang on DX11\nImproved avx / avx512 instruction set detection\nMiscellaneous stability and performance improvements",
+                "published_at": "2026-11-11T23:03:20Z",
+                "collected_at": "2026-12-06T08:39:16.246186Z",
+                "is_mock": false
+              },
+              {
+                "evidence_id": "ev_5c2713f2a542b89f8df5",
+                "evidence_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110426557",
+                "game_name": "CS2",
+                "source_name": "Steam",
+                "source_type": "news",
+                "title": "Counter-Strike 2 Update",
+                "excerpt": "\\[ MAPS ]\nCobblestone\nFixed some walkable ledges in long A\nFixed map issue that was loading an empty skybox\nFixed an audio blocker issue by mid/A\nAdded a grenade clip to assault van bumper\nFixed various gaps in the world\nInferno\nFixed grenade and Molotov exploit spot from church to dark on bombsite B.\n\\[ MISC ]\nUpdated slow reload animation for the AWP\nOptimized ground burn decals under smoke on very high graphics settings\n\\[ X-RAY SCANNER ]\nPlayers in Switzerland will have an X-Ray Scanner tab in their Inventory. For those players, containers can only be opened via X-Ray Scanner. The X-Ray Scanner will come preloaded with a one-time exclusive non-tradable \"Genuine P250 | X-Ray\", which must be claimed before using the X-Ray Scanner to reveal items in other containers.",
+                "published_at": "2026-11-19T00:57:59Z",
+                "collected_at": "2026-12-06T08:39:16.246129Z",
+                "is_mock": false
+              },
+              {
+                "evidence_id": "ev_cfd284f376ca68532d40",
+                "evidence_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110444052",
+                "game_name": "CS2",
+                "source_name": "Steam",
+                "source_type": "news",
+                "title": "Counter-Strike 2 Update",
+                "excerpt": "\\[ MAPS ]\nCobblestone\nFixed a spot in princess tower where the bomb could be thrown out of reach\nFixed some bad wall bang locations\nFixes for smoother player movement throughout the level\nFixed some bad boosts and walkable ledges\nFixed a location at B where grenades could fall through the world\nFixed various gaps in the world\n\\[ MISC ]\nFixed third-person silent reload animations to play at correct speed\nVarious stability improvements",
+                "published_at": "2026-11-23T23:02:07Z",
+                "collected_at": "2026-12-06T08:39:16.246108Z",
+                "is_mock": false
+              },
+              {
+                "evidence_id": "ev_06daf9075cc4d6ad49a7",
+                "evidence_url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru%20-%20%D0%BE%D1%84%D0%B8%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F%20%D0%B3%D1%80%D1%83%D0%BF%D0%BF%D0%B0/1849827110423066",
+                "game_name": "CS2",
+                "source_name": "Steam",
+                "source_type": "news",
+                "title": "Valve опубликовала тизер зимней версии карты Cobblestone для Counter-Strike 2",
+                "excerpt": "Студия Valve представила короткий тизер, намекающий на скорое возвращение легендарной карты Cobblestone в Counter-Strike 2. Судя по ролику, локацию переработали в зимней стилистике, однако точная дата выхода и её статус в соревновательном режиме пока остаются в тайне.\nВ свежем видео показан заснеженный облик хорошо знакомой фанатам арены. Пока неясно, затронут ли изменения только визуальную часть или разработчики также скорректируют геометрию уровней, проходы и ключевые позиции.\nХотя официальных комментариев о грядущем апдейте еще не поступало, Valve традиционно публикует подобные анонсы прямо перед выходом крупных патчей. Это позволяет надеяться, что релиз обновленной карты состоится совсем скоро.\nУ Cobblestone богатое киберспортивное прошлое: она входила в активный турнирный список с 2014 по апрель 2018 года, после чего уступила место Dust2 и со временем пропала из матчмейкинга. Послед",
+                "published_at": "2026-11-18T07:17:49Z",
+                "collected_at": "2026-12-06T08:39:16.246150Z",
+                "is_mock": false
+              }
+            ],
+            "errors": [],
+            "notices": [
+              "资讯发布数量和来源数量不是玩家讨论量。",
+              "没有真实、同口径的时间序列互动快照时，trend_score=null，热点仅为资讯线索，不构成玩家热度排名。",
+              "模拟数据与真实数据分别计分和排序；模拟互动指标不用于真实热点结论。",
+              "publication_* 仅描述已采集资讯发布量变化，不是完整媒体覆盖、玩家热度或观测连续性证明。",
+              "本轮榜单使用 reviewed_score/evidence_v2；原顶层评分只为旧接口兼容保留，不能解读为当前完整评分。",
+              "关联资讯数不是玩家讨论数；证据不足的评分保持未知。"
+            ]
+          }
+        },
+        {
+          "index": 3,
+          "tool_name": "get_player_insights",
+          "arguments": {
+            "game_name": "CS2",
+            "window": "30d",
+            "limit": 12,
+            "keyword": null,
+            "topic_category": null
+          },
+          "reason": "根据任务目标与已有执行结果查询实际资料。",
+          "started_at": "2026-12-07T07:35:12.392931Z",
+          "finished_at": "2026-12-07T07:35:12.393168Z",
+          "result": {
+            "tool_name": "get_player_insights",
+            "status": "insufficient_data",
+            "data": {
+              "comments": [],
+              "sample_count": 0,
+              "analysis_level": "raw_feedback_evidence"
+            },
+            "evidence": [],
+            "errors": [],
+            "notices": [
+              "返回真实原始评论及已有标签，未伪装成已持久化的 LLM 洞察；语义推断由 Agent 明确标记。",
+              "评论样本不等于独立玩家人数或总体需求；没有真实评论时不会用新闻/模拟数据替代。",
+              "已按任务范围读取实际评论。"
+            ]
+          }
+        },
+        {
+          "index": 4,
+          "tool_name": "verify_evidence",
+          "arguments": {
+            "claims": [
+              {
+                "kind": "source_fact",
+                "text": "\\[ MAPS ]\nCobblestone\nFixed a spot in princess tower where the bomb could be thrown out of reach\nFixed some bad wall bang locations\nFixes for smoother player movement throughout the level\nFixed some bad boosts and walkable ledges\nFixed a location at B where grenades could fall through the world\nFixed various gaps in th",
+                "citations": [
+                  {
+                    "evidence_id": "ev_cfd284f376ca68532d40",
+                    "evidence_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110444052"
+                  }
+                ]
+              },
+              {
+                "kind": "source_fact",
+                "text": "\\[ MAPS ]\nCobblestone\nFixed some walkable ledges in long A\nFixed map issue that was loading an empty skybox\nFixed an audio blocker issue by mid/A\nAdded a grenade clip to assault van bumper\nFixed various gaps in the world\nInferno\nFixed grenade and Molotov exploit spot from church to dark on bombsite B.\n\\[ MISC ]\nUpdated",
+                "citations": [
+                  {
+                    "evidence_id": "ev_5c2713f2a542b89f8df5",
+                    "evidence_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110426557"
+                  }
+                ]
+              },
+              {
+                "kind": "source_fact",
+                "text": "Студия Valve представила короткий тизер, намекающий на скорое возвращение легендарной карты Cobblestone в Counter-Strike 2. Судя по ролику, локацию переработали в зимней стилистике, однако точная дата выхода и её статус в соревновательном режиме пока остаются в тайне.\nВ свежем видео показан заснеженный облик хорошо зна",
+                "citations": [
+                  {
+                    "evidence_id": "ev_06daf9075cc4d6ad49a7",
+                    "evidence_url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru%20-%20%D0%BE%D1%84%D0%B8%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F%20%D0%B3%D1%80%D1%83%D0%BF%D0%BF%D0%B0/1849827110423066"
+                  }
+                ]
+              },
+              {
+                "kind": "source_fact",
+                "text": "[ SINGAPORE 2026 MAJOR ]\nThe PGL Singapore 2026 Major Hub is now available. Visit the hub to purchase tournament items, play the Pick'Em Challenge, and more.\nPurchase a Singapore 2026 Viewer Pass to receive an upgradable Singapore 2026 Coin. With an active pass, you can upgrade your coin and earn rewards by playing the",
+                "citations": [
+                  {
+                    "evidence_id": "ev_894743f0a62900540504",
+                    "evidence_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110421976"
+                  }
+                ]
+              },
+              {
+                "kind": "source_fact",
+                "text": "The Cobbled Road to Singapore",
+                "citations": [
+                  {
+                    "evidence_id": "ev_da9095566a95f449f18c",
+                    "evidence_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110421973"
+                  }
+                ]
+              },
+              {
+                "kind": "source_fact",
+                "text": "\\[ ANIMATION ]\nFixed some cases of popping and glitching when switching weapons and reloading at extreme angles\n\\[ MISC ]\nFixed bot pathing issue in Retakes game mode\nFixed a rendering hang on DX11\nImproved avx / avx512 instruction set detection\nMiscellaneous stability and performance improvements",
+                "citations": [
+                  {
+                    "evidence_id": "ev_18e0ac906e17c3978c82",
+                    "evidence_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849192144180746"
+                  }
+                ]
+              },
+              {
+                "kind": "operational_hypothesis",
+                "text": "假设：内容运营可围绕《Counter-Strike 2 Update》制作原文要点问答，邀请自愿参与者反馈，并以有效问题条数评价；玩家需求、资源可行性和效果均待验证。",
+                "citations": [
+                  {
+                    "evidence_id": "ev_cfd284f376ca68532d40",
+                    "evidence_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110444052"
+                  }
+                ]
+              },
+              {
+                "kind": "operational_hypothesis",
+                "text": "假设：内容运营可围绕《Counter-Strike 2 Update》围绕原文制作短视频解释草稿，人工核对后小范围测试理解效果；玩家需求、资源可行性和效果均待验证。",
+                "citations": [
+                  {
+                    "evidence_id": "ev_5c2713f2a542b89f8df5",
+                    "evidence_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110426557"
+                  }
+                ]
+              },
+              {
+                "kind": "operational_hypothesis",
+                "text": "假设：内容运营可围绕《Valve опубликовала тизер зимней версии карты Cobblestone для Counter-Strike 2》制作附原文链接的内容选题卡，记录自愿阅读和反馈，不预设增长幅度；玩家需求、资源可行性和效果均待验证。",
+                "citations": [
+                  {
+                    "evidence_id": "ev_06daf9075cc4d6ad49a7",
+                    "evidence_url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru%20-%20%D0%BE%D1%84%D0%B8%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F%20%D0%B3%D1%80%D1%83%D0%BF%D0%BF%D0%B0/1849827110423066"
+                  }
+                ]
+              }
+            ]
+          },
+          "reason": "报告发布前强制回查原始证据。",
+          "started_at": "2026-12-07T07:35:12.393302Z",
+          "finished_at": "2026-12-07T07:35:12.394079Z",
+          "result": {
+            "tool_name": "verify_evidence",
+            "status": "success",
+            "data": {
+              "valid": true,
+              "checked_claims": 9,
+              "issues": [],
+              "meaning": "验证输入溯源与原文引句，不证明事实真实或推断/运营效果正确。"
+            },
+            "evidence": [],
+            "errors": [],
+            "notices": [
+              "验证输入溯源与原文引句，不证明事实真实或推断/运营效果正确。"
+            ]
+          }
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_cfd284f376ca68532d40",
+          "evidence_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110444052",
+          "game_name": "CS2",
+          "source_name": "Steam",
+          "source_type": "news",
+          "title": "Counter-Strike 2 Update",
+          "excerpt": "\\[ MAPS ]\nCobblestone\nFixed a spot in princess tower where the bomb could be thrown out of reach\nFixed some bad wall bang locations\nFixes for smoother player movement throughout the level\nFixed some bad boosts and walkable ledges\nFixed a location at B where grenades could fall through the world\nFixed various gaps in the world\n\\[ MISC ]\nFixed third-person silent reload animations to play at correct speed\nVarious stability improvements",
+          "published_at": "2026-11-23T23:02:07Z",
+          "collected_at": "2026-12-06T08:39:16.246108Z",
+          "is_mock": false
+        },
+        {
+          "evidence_id": "ev_5c2713f2a542b89f8df5",
+          "evidence_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110426557",
+          "game_name": "CS2",
+          "source_name": "Steam",
+          "source_type": "news",
+          "title": "Counter-Strike 2 Update",
+          "excerpt": "\\[ MAPS ]\nCobblestone\nFixed some walkable ledges in long A\nFixed map issue that was loading an empty skybox\nFixed an audio blocker issue by mid/A\nAdded a grenade clip to assault van bumper\nFixed various gaps in the world\nInferno\nFixed grenade and Molotov exploit spot from church to dark on bombsite B.\n\\[ MISC ]\nUpdated slow reload animation for the AWP\nOptimized ground burn decals under smoke on very high graphics settings\n\\[ X-RAY SCANNER ]\nPlayers in Switzerland will have an X-Ray Scanner tab in their Inventory. For those players, containers can only be opened via X-Ray Scanner. The X-Ray Scanner will come preloaded with a one-time exclusive non-tradable \"Genuine P250 | X-Ray\", which must be claimed before using the X-Ray Scanner to reveal items in other containers.",
+          "published_at": "2026-11-19T00:57:59Z",
+          "collected_at": "2026-12-06T08:39:16.246129Z",
+          "is_mock": false
+        },
+        {
+          "evidence_id": "ev_06daf9075cc4d6ad49a7",
+          "evidence_url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru%20-%20%D0%BE%D1%84%D0%B8%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F%20%D0%B3%D1%80%D1%83%D0%BF%D0%BF%D0%B0/1849827110423066",
+          "game_name": "CS2",
+          "source_name": "Steam",
+          "source_type": "news",
+          "title": "Valve опубликовала тизер зимней версии карты Cobblestone для Counter-Strike 2",
+          "excerpt": "Студия Valve представила короткий тизер, намекающий на скорое возвращение легендарной карты Cobblestone в Counter-Strike 2. Судя по ролику, локацию переработали в зимней стилистике, однако точная дата выхода и её статус в соревновательном режиме пока остаются в тайне.\nВ свежем видео показан заснеженный облик хорошо знакомой фанатам арены. Пока неясно, затронут ли изменения только визуальную часть или разработчики также скорректируют геометрию уровней, проходы и ключевые позиции.\nХотя официальных комментариев о грядущем апдейте еще не поступало, Valve традиционно публикует подобные анонсы прямо перед выходом крупных патчей. Это позволяет надеяться, что релиз обновленной карты состоится совсем скоро.\nУ Cobblestone богатое киберспортивное прошлое: она входила в активный турнирный список с 2014 по апрель 2018 года, после чего уступила место Dust2 и со временем пропала из матчмейкинга. Послед",
+          "published_at": "2026-11-18T07:17:49Z",
+          "collected_at": "2026-12-06T08:39:16.246150Z",
+          "is_mock": false
+        },
+        {
+          "evidence_id": "ev_894743f0a62900540504",
+          "evidence_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110421976",
+          "game_name": "CS2",
+          "source_name": "Steam",
+          "source_type": "news",
+          "title": "Counter-Strike 2 Update",
+          "excerpt": "[ SINGAPORE 2026 MAJOR ]\nThe PGL Singapore 2026 Major Hub is now available. Visit the hub to purchase tournament items, play the Pick'Em Challenge, and more.\nPurchase a Singapore 2026 Viewer Pass to receive an upgradable Singapore 2026 Coin. With an active pass, you can upgrade your coin and earn rewards by playing the Pick'Em Challenge. Additionally, you will show up on the Active Pass Leaderboard where you can compare your Pick'Em Challenge performance to your friends.\n[ MAPS ]\nAdded Cobblestone map to official Casual, Competitive, Wingman, Retakes, and Deathmatch matchmaking.\nRemoved Boulder, Fachwerk, and Shelter from official matchmaking pool.\n[ MUSIC ]\nAdded 8 new music kits from Monstercat.\n[ ANIMATION ]\nFixed head dipping too low at extreme aim angles.\nRestored T-side lowered aim pose.\n[ MISC ]\nFixed a case of defuse kits not getting correctly granted in Retakes.\nFixed T-side bot",
+          "published_at": "2026-11-17T23:40:07Z",
+          "collected_at": "2026-12-06T08:39:16.246162Z",
+          "is_mock": false
+        },
+        {
+          "evidence_id": "ev_da9095566a95f449f18c",
+          "evidence_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110421973",
+          "game_name": "CS2",
+          "source_name": "Steam",
+          "source_type": "news",
+          "title": "The Cobbled Road to Singapore",
+          "excerpt": "[video webm=\"https://clan.fastly.steamstatic.com/images/3381077/cbaf2e646b6b20b7c1c1c27d30e76732fbe60b26.webm\" mp4=\"https://clan.fastly.steamstatic.com/images/3381077/dec767ae6d99eb5782d0975a4627a51ca7f7931b.mp4\" poster=\"https://clan.fastly.steamstatic.com/images/3381077/8e96d2f497ad35d8e7919ee24cfc3c97ebde0dff.png\" autoplay=\"true\" controls=\"false\"][/video]\nToday's update features the return of a legendary map. Welcome back, Cobblestone!\nCobblestone veterans will feel at home in familiar locations like drop, chicken coop, and stables. But don't get cold feet, the map has undergone changes and features new pathways and locations for players to master. And it's cold now, so watch your crunchy footsteps as you trudge through the snow to the bombsites.\nCobblestone can be found in Competitive, Wingman, and in its own map group in Casual, Deathmatch, and Retakes.\nPGL Major Singapore 2026 Tourn",
+          "published_at": "2026-11-17T23:38:40Z",
+          "collected_at": "2026-12-06T08:39:16.246174Z",
+          "is_mock": false
+        },
+        {
+          "evidence_id": "ev_18e0ac906e17c3978c82",
+          "evidence_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849192144180746",
+          "game_name": "CS2",
+          "source_name": "Steam",
+          "source_type": "news",
+          "title": "Counter-Strike 2 Update",
+          "excerpt": "\\[ ANIMATION ]\nFixed some cases of popping and glitching when switching weapons and reloading at extreme angles\n\\[ MISC ]\nFixed bot pathing issue in Retakes game mode\nFixed a rendering hang on DX11\nImproved avx / avx512 instruction set detection\nMiscellaneous stability and performance improvements",
+          "published_at": "2026-11-11T23:03:20Z",
+          "collected_at": "2026-12-06T08:39:16.246186Z",
+          "is_mock": false
+        }
+      ],
+      "report": {
+        "title": "CS2 · 30d 游戏情报",
+        "claims": [
+          {
+            "kind": "source_fact",
+            "text": "\\[ MAPS ]\nCobblestone\nFixed a spot in princess tower where the bomb could be thrown out of reach\nFixed some bad wall bang locations\nFixes for smoother player movement throughout the level\nFixed some bad boosts and walkable ledges\nFixed a location at B where grenades could fall through the world\nFixed various gaps in th",
+            "citations": [
+              {
+                "evidence_id": "ev_cfd284f376ca68532d40",
+                "evidence_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110444052"
+              }
+            ]
+          },
+          {
+            "kind": "source_fact",
+            "text": "\\[ MAPS ]\nCobblestone\nFixed some walkable ledges in long A\nFixed map issue that was loading an empty skybox\nFixed an audio blocker issue by mid/A\nAdded a grenade clip to assault van bumper\nFixed various gaps in the world\nInferno\nFixed grenade and Molotov exploit spot from church to dark on bombsite B.\n\\[ MISC ]\nUpdated",
+            "citations": [
+              {
+                "evidence_id": "ev_5c2713f2a542b89f8df5",
+                "evidence_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110426557"
+              }
+            ]
+          },
+          {
+            "kind": "source_fact",
+            "text": "Студия Valve представила короткий тизер, намекающий на скорое возвращение легендарной карты Cobblestone в Counter-Strike 2. Судя по ролику, локацию переработали в зимней стилистике, однако точная дата выхода и её статус в соревновательном режиме пока остаются в тайне.\nВ свежем видео показан заснеженный облик хорошо зна",
+            "citations": [
+              {
+                "evidence_id": "ev_06daf9075cc4d6ad49a7",
+                "evidence_url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru%20-%20%D0%BE%D1%84%D0%B8%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F%20%D0%B3%D1%80%D1%83%D0%BF%D0%BF%D0%B0/1849827110423066"
+              }
+            ]
+          },
+          {
+            "kind": "source_fact",
+            "text": "[ SINGAPORE 2026 MAJOR ]\nThe PGL Singapore 2026 Major Hub is now available. Visit the hub to purchase tournament items, play the Pick'Em Challenge, and more.\nPurchase a Singapore 2026 Viewer Pass to receive an upgradable Singapore 2026 Coin. With an active pass, you can upgrade your coin and earn rewards by playing the",
+            "citations": [
+              {
+                "evidence_id": "ev_894743f0a62900540504",
+                "evidence_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110421976"
+              }
+            ]
+          },
+          {
+            "kind": "source_fact",
+            "text": "The Cobbled Road to Singapore",
+            "citations": [
+              {
+                "evidence_id": "ev_da9095566a95f449f18c",
+                "evidence_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110421973"
+              }
+            ]
+          },
+          {
+            "kind": "source_fact",
+            "text": "\\[ ANIMATION ]\nFixed some cases of popping and glitching when switching weapons and reloading at extreme angles\n\\[ MISC ]\nFixed bot pathing issue in Retakes game mode\nFixed a rendering hang on DX11\nImproved avx / avx512 instruction set detection\nMiscellaneous stability and performance improvements",
+            "citations": [
+              {
+                "evidence_id": "ev_18e0ac906e17c3978c82",
+                "evidence_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849192144180746"
+              }
+            ]
+          },
+          {
+            "kind": "operational_hypothesis",
+            "text": "假设：内容运营可围绕《Counter-Strike 2 Update》制作原文要点问答，邀请自愿参与者反馈，并以有效问题条数评价；玩家需求、资源可行性和效果均待验证。",
+            "citations": [
+              {
+                "evidence_id": "ev_cfd284f376ca68532d40",
+                "evidence_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110444052"
+              }
+            ]
+          },
+          {
+            "kind": "operational_hypothesis",
+            "text": "假设：内容运营可围绕《Counter-Strike 2 Update》围绕原文制作短视频解释草稿，人工核对后小范围测试理解效果；玩家需求、资源可行性和效果均待验证。",
+            "citations": [
+              {
+                "evidence_id": "ev_5c2713f2a542b89f8df5",
+                "evidence_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110426557"
+              }
+            ]
+          },
+          {
+            "kind": "operational_hypothesis",
+            "text": "假设：内容运营可围绕《Valve опубликовала тизер зимней версии карты Cobblestone для Counter-Strike 2》制作附原文链接的内容选题卡，记录自愿阅读和反馈，不预设增长幅度；玩家需求、资源可行性和效果均待验证。",
+            "citations": [
+              {
+                "evidence_id": "ev_06daf9075cc4d6ad49a7",
+                "evidence_url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru%20-%20%D0%BE%D1%84%D0%B8%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F%20%D0%B3%D1%80%D1%83%D0%BF%D0%BF%D0%B0/1849827110423066"
+              }
+            ]
+          }
+        ],
+        "limitations": [
+          "仅使用实际 SQLite 资料；资讯数不是玩家讨论量。原文说法未独立核验，推断与运营假设不能当作事实。",
+          "规则模式只引用工具原文并提出假设，没有伪装为模型推断。",
+          "没有真实社区评论；不能声称已识别真实玩家需求、抱怨或共识。",
+          "get_player_insights：数据不足。"
+        ]
+      },
+      "llm_calls": [],
+      "errors": [],
+      "notices": [
+        "仅使用实际 SQLite 资料；资讯数不是玩家讨论量。原文说法未独立核验，推断与运营假设不能当作事实。"
+      ],
+      "max_tool_calls": 8
+    },
+    {
+      "status": "partial",
+      "mode": "rules",
+      "user_task": "PUBG 最近7天综合情报报告",
+      "plan": {
+        "user_task": "PUBG 最近7天综合情报报告",
+        "game_name": "PUBG",
+        "window": "7d",
+        "as_of": "2026-12-07T12:00:00Z",
+        "goals": [
+          "综合情报报告"
+        ],
+        "topic_category": null,
+        "suggestion_count": 3,
+        "idea_type": "全部",
+        "planned_tools": [
+          "search_game_news",
+          "get_hotspots",
+          "analyze_trends",
+          "get_player_insights",
+          "verify_evidence"
+        ],
+        "assumptions": []
+      },
+      "calls": [
+        {
+          "index": 1,
+          "tool_name": "search_game_news",
+          "arguments": {
+            "game_name": "PUBG",
+            "window": "7d",
+            "limit": 12,
+            "keyword": null,
+            "topic_category": null
+          },
+          "reason": "根据任务目标与已有执行结果查询实际资料。",
+          "started_at": "2026-12-07T07:35:12.394218Z",
+          "finished_at": "2026-12-07T07:35:12.440188Z",
+          "result": {
+            "tool_name": "search_game_news",
+            "status": "success",
+            "data": {
+              "items": [
+                {
+                  "title": "PGC 2026: Survival Stage Day 5 is LIVE!",
+                  "evidence_id": "ev_06ab1384ff0fa1fc9063",
+                  "category": "游戏赛事",
+                  "relevance": {
+                    "category": "游戏赛事",
+                    "score": 90.0,
+                    "confidence": 0.85,
+                    "status": "relevant",
+                    "reasons": [
+                      "游戏身份与原文行动/对象上下文相互支持，而非单个关键词命中。",
+                      "原文明确提及目标游戏。"
+                    ],
+                    "evidence_spans": [
+                      "PGC 2026: Survival Stage Day 5 is LIVE!",
+                      "the better your selected teams perform in actual matches, the more fantasy points you'll earn",
+                      "popular teams selected by many players increase in price, while less-selected teams decrease in price"
+                    ],
+                    "notice": "规则置信度未经人工标注集校准；相关性不证明事实或玩家需求。"
+                  }
+                },
+                {
+                  "title": "PGC 2026: Survival Stage Day 4 is LIVE!",
+                  "evidence_id": "ev_66887c49f1b4ca8c8d9b",
+                  "category": "游戏赛事",
+                  "relevance": {
+                    "category": "游戏赛事",
+                    "score": 90.0,
+                    "confidence": 0.85,
+                    "status": "relevant",
+                    "reasons": [
+                      "游戏身份与原文行动/对象上下文相互支持，而非单个关键词命中。",
+                      "原文明确提及目标游戏。"
+                    ],
+                    "evidence_spans": [
+                      "PGC 2026: Survival Stage Day 4 is LIVE!",
+                      "the better your selected teams perform in actual matches, the more fantasy points you'll earn",
+                      "popular teams selected by many players increase in price, while less-selected teams decrease in price"
+                    ],
+                    "notice": "规则置信度未经人工标注集校准；相关性不证明事实或玩家需求。"
+                  }
+                },
+                {
+                  "title": "PGC 2026: Survival Stage Day 3 is LIVE!",
+                  "evidence_id": "ev_18bc1964d0df61b56660",
+                  "category": "游戏赛事",
+                  "relevance": {
+                    "category": "游戏赛事",
+                    "score": 90.0,
+                    "confidence": 0.85,
+                    "status": "relevant",
+                    "reasons": [
+                      "游戏身份与原文行动/对象上下文相互支持，而非单个关键词命中。",
+                      "原文明确提及目标游戏。"
+                    ],
+                    "evidence_spans": [
+                      "PGC 2026: Survival Stage Day 3 is LIVE!",
+                      "the better your selected teams perform in actual matches, the more fantasy points you'll earn",
+                      "popular teams selected by many players increase in price, while less-selected teams decrease in price"
+                    ],
+                    "notice": "规则置信度未经人工标注集校准；相关性不证明事实或玩家需求。"
+                  }
+                },
+                {
+                  "title": "PGC 2026: Survival Stage Day 2 is LIVE!",
+                  "evidence_id": "ev_7b0ffd3cb666ac49bf3f",
+                  "category": "游戏赛事",
+                  "relevance": {
+                    "category": "游戏赛事",
+                    "score": 90.0,
+                    "confidence": 0.85,
+                    "status": "relevant",
+                    "reasons": [
+                      "游戏身份与原文行动/对象上下文相互支持，而非单个关键词命中。",
+                      "原文明确提及目标游戏。"
+                    ],
+                    "evidence_spans": [
+                      "PGC 2026: Survival Stage Day 2 is LIVE!",
+                      "the better your selected teams perform in actual matches, the more fantasy points you'll earn",
+                      "popular teams selected by many players increase in price, while less-selected teams decrease in price"
+                    ],
+                    "notice": "规则置信度未经人工标注集校准；相关性不证明事实或玩家需求。"
+                  }
+                },
+                {
+                  "title": "Настоящий аирдроп в Стамбуле, бесплатные скины и 1000 G-COIN - анонсирована кампания PUBG UNITED 2026",
+                  "evidence_id": "ev_d3545e95a5e9b24a09b6",
+                  "category": "游戏赛事",
+                  "relevance": {
+                    "category": "低相关性或无关资讯",
+                    "score": null,
+                    "confidence": 0.3,
+                    "status": "review",
+                    "reasons": [
+                      "待人工确认：标题/正文不足，或缺少游戏身份与动作/对象的共同上下文；不能仅凭采集 AppID 或关键词判定。"
+                    ],
+                    "evidence_spans": [
+                      "Настоящий аирдроп в Стамбуле, бесплатные скины и 1000 G-COIN - анонсирована кампания PUBG UNITED 2026"
+                    ],
+                    "notice": "规则置信度未经人工标注集校准；相关性不证明事实或玩家需求。"
+                  }
+                },
+                {
+                  "title": "PGC 2026: Survival Stage Day 1 is LIVE!",
+                  "evidence_id": "ev_dc9043a55d5701321a1b",
+                  "category": "游戏赛事",
+                  "relevance": {
+                    "category": "游戏赛事",
+                    "score": 90.0,
+                    "confidence": 0.85,
+                    "status": "relevant",
+                    "reasons": [
+                      "游戏身份与原文行动/对象上下文相互支持，而非单个关键词命中。",
+                      "原文明确提及目标游戏。"
+                    ],
+                    "evidence_spans": [
+                      "PGC 2026: Survival Stage Day 1 is LIVE!",
+                      "the better your selected teams perform in actual matches, the more fantasy points you'll earn",
+                      "popular teams selected by many players increase in price, while less-selected teams decrease in price"
+                    ],
+                    "notice": "规则置信度未经人工标注集校准；相关性不证明事实或玩家需求。"
+                  }
+                },
+                {
+                  "title": "PUBG: BATTLEGROUNDS Weekly Bans Notice (11/23~11/29)",
+                  "evidence_id": "ev_b7115ed9df30be80f1b0",
+                  "category": "其他",
+                  "relevance": {
+                    "category": "低相关性或无关资讯",
+                    "score": null,
+                    "confidence": 0.3,
+                    "status": "review",
+                    "reasons": [
+                      "待人工确认：标题/正文不足，或缺少游戏身份与动作/对象的共同上下文；不能仅凭采集 AppID 或关键词判定。"
+                    ],
+                    "evidence_spans": [
+                      "PUBG: BATTLEGROUNDS Weekly Bans Notice (11/23~11/29)"
+                    ],
+                    "notice": "规则置信度未经人工标注集校准；相关性不证明事实或玩家需求。"
+                  }
+                },
+                {
+                  "title": "Special Drops - December 2026",
+                  "evidence_id": "ev_3282971659beb0f9b2bf",
+                  "category": "其他",
+                  "relevance": {
+                    "category": "低相关性或无关资讯",
+                    "score": null,
+                    "confidence": 0.3,
+                    "status": "review",
+                    "reasons": [
+                      "待人工确认：标题/正文不足，或缺少游戏身份与动作/对象的共同上下文；不能仅凭采集 AppID 或关键词判定。"
+                    ],
+                    "evidence_spans": [
+                      "Special Drops - December 2026"
+                    ],
+                    "notice": "规则置信度未经人工标注集校准；相关性不证明事实或玩家需求。"
+                  }
+                },
+                {
+                  "title": "Community Custom Games return on Saturday!",
+                  "evidence_id": "ev_e7345cff66e727cb3271",
+                  "category": "其他",
+                  "relevance": {
+                    "category": "游戏社区运营",
+                    "score": 90.0,
+                    "confidence": 0.85,
+                    "status": "relevant",
+                    "reasons": [
+                      "游戏身份与原文行动/对象上下文相互支持，而非单个关键词命中。",
+                      "原文明确提及目标游戏。"
+                    ],
+                    "evidence_spans": [
+                      "Community Custom Games return on Saturday!",
+                      "during this month’s event, players will have the chance to win:"
+                    ],
+                    "notice": "规则置信度未经人工标注集校准；相关性不证明事实或玩家需求。"
+                  }
+                },
+                {
+                  "title": "Map Service Report - Update 44.2",
+                  "evidence_id": "ev_f69f55e571af2d2f7146",
+                  "category": "版本更新",
+                  "relevance": {
+                    "category": "低相关性或无关资讯",
+                    "score": null,
+                    "confidence": 0.3,
+                    "status": "review",
+                    "reasons": [
+                      "待人工确认：标题/正文不足，或缺少游戏身份与动作/对象的共同上下文；不能仅凭采集 AppID 或关键词判定。"
+                    ],
+                    "evidence_spans": [
+                      "Map Service Report - Update 44.2"
+                    ],
+                    "notice": "规则置信度未经人工标注集校准；相关性不证明事实或玩家需求。"
+                  }
+                },
+                {
+                  "title": "December Store Update 2026",
+                  "evidence_id": "ev_ec84fcd072bc1dc35354",
+                  "category": "版本更新",
+                  "relevance": {
+                    "category": "低相关性或无关资讯",
+                    "score": null,
+                    "confidence": 0.3,
+                    "status": "review",
+                    "reasons": [
+                      "待人工确认：标题/正文不足，或缺少游戏身份与动作/对象的共同上下文；不能仅凭采集 AppID 或关键词判定。"
+                    ],
+                    "evidence_spans": [
+                      "December Store Update 2026"
+                    ],
+                    "notice": "规则置信度未经人工标注集校准；相关性不证明事实或玩家需求。"
+                  }
+                }
+              ],
+              "matched_count": 11,
+              "truncated": false
+            },
+            "evidence": [
+              {
+                "evidence_id": "ev_06ab1384ff0fa1fc9063",
+                "evidence_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567583956",
+                "game_name": "PUBG",
+                "source_name": "Steam",
+                "source_type": "news",
+                "title": "PGC 2026: Survival Stage Day 5 is LIVE!",
+                "excerpt": "Make PGC 2026 even more special in PUBG: BATTLEGROUNDS!\n[p align=\"start\"]\n[p align=\"start\"]As the world's top teams prepare to compete for the title at PUBG Global Championship 2026 (PGC 2026), PUBG Fantasy, first introduced at PNC 2026, is back! Build your own dream roster and compete with players around the world for the top spot.\n[p align=\"start\"]\n[p align=\"start\"]Check out what's new for PGC 2026!\n[p align=\"start\"]\n[p align=\"start\"]Key Updates for PUBG Fantasy: PGC 2026\nPC and Console Support: PUBG Fantasy is now available on both PC and console.\nNine Game Days: PUBG Fantasy runs across nine Game Days, from the Qualifying Stage through the Grand Finals.\nExtended Roster Selection Period: Team selection now opens earlier, allowing players to select their roster for the next Game Day after the previous Game Day's scores have been updated.\nUpdated Event Pass Missions: The Event Pass feat",
+                "published_at": "2026-12-06T10:09:16Z",
+                "collected_at": "2026-12-07T06:22:21.515414Z",
+                "is_mock": false
+              },
+              {
+                "evidence_id": "ev_66887c49f1b4ca8c8d9b",
+                "evidence_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567580985",
+                "game_name": "PUBG",
+                "source_name": "Steam",
+                "source_type": "news",
+                "title": "PGC 2026: Survival Stage Day 4 is LIVE!",
+                "excerpt": "Make PGC 2026 even more special in PUBG: BATTLEGROUNDS!\n[p align=\"start\"]\n[p align=\"start\"]As the world's top teams prepare to compete for the title at PUBG Global Championship 2026 (PGC 2026), PUBG Fantasy, first introduced at PNC 2026, is back! Build your own dream roster and compete with players around the world for the top spot.\n[p align=\"start\"]\n[p align=\"start\"]Check out what's new for PGC 2026!\n[p align=\"start\"]\n[p align=\"start\"]Key Updates for PUBG Fantasy: PGC 2026\nPC and Console Support: PUBG Fantasy is now available on both PC and console.\nNine Game Days: PUBG Fantasy runs across nine Game Days, from the Qualifying Stage through the Grand Finals.\nExtended Roster Selection Period: Team selection now opens earlier, allowing players to select their roster for the next Game Day after the previous Game Day's scores have been updated.\nUpdated Event Pass Missions: The Event Pass feat",
+                "published_at": "2026-12-05T08:00:17Z",
+                "collected_at": "2026-12-06T08:39:20.338896Z",
+                "is_mock": false
+              },
+              {
+                "evidence_id": "ev_18bc1964d0df61b56660",
+                "evidence_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567575024",
+                "game_name": "PUBG",
+                "source_name": "Steam",
+                "source_type": "news",
+                "title": "PGC 2026: Survival Stage Day 3 is LIVE!",
+                "excerpt": "Make PGC 2026 even more special in PUBG: BATTLEGROUNDS!\n[p align=\"start\"]\n[p align=\"start\"]As the world's top teams prepare to compete for the title at PUBG Global Championship 2026 (PGC 2026), PUBG Fantasy, first introduced at PNC 2026, is back! Build your own dream roster and compete with players around the world for the top spot.\n[p align=\"start\"]\n[p align=\"start\"]Check out what's new for PGC 2026!\n[p align=\"start\"]\n[p align=\"start\"]Key Updates for PUBG Fantasy: PGC 2026\nPC and Console Support: PUBG Fantasy is now available on both PC and console.\nNine Game Days: PUBG Fantasy runs across nine Game Days, from the Qualifying Stage through the Grand Finals.\nExtended Roster Selection Period: Team selection now opens earlier, allowing players to select their roster for the next Game Day after the previous Game Day's scores have been updated.\nUpdated Event Pass Missions: The Event Pass feat",
+                "published_at": "2026-12-03T20:58:47Z",
+                "collected_at": "2026-12-06T08:39:20.338956Z",
+                "is_mock": false
+              },
+              {
+                "evidence_id": "ev_7b0ffd3cb666ac49bf3f",
+                "evidence_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567570472",
+                "game_name": "PUBG",
+                "source_name": "Steam",
+                "source_type": "news",
+                "title": "PGC 2026: Survival Stage Day 2 is LIVE!",
+                "excerpt": "Make PGC 2026 even more special in PUBG: BATTLEGROUNDS!\n[p align=\"start\"]\n[p align=\"start\"]As the world's top teams prepare to compete for the title at PUBG Global Championship 2026 (PGC 2026), PUBG Fantasy, first introduced at PNC 2026, is back! Build your own dream roster and compete with players around the world for the top spot.\n[p align=\"start\"]\n[p align=\"start\"]Check out what's new for PGC 2026!\n[p align=\"start\"]\n[p align=\"start\"]Key Updates for PUBG Fantasy: PGC 2026\nPC and Console Support: PUBG Fantasy is now available on both PC and console.\nNine Game Days: PUBG Fantasy runs across nine Game Days, from the Qualifying Stage through the Grand Finals.\nExtended Roster Selection Period: Team selection now opens earlier, allowing players to select their roster for the next Game Day after the previous Game Day's scores have been updated.\nUpdated Event Pass Missions: The Event Pass feat",
+                "published_at": "2026-12-02T21:59:08Z",
+                "collected_at": "2026-12-06T08:39:20.338995Z",
+                "is_mock": false
+              },
+              {
+                "evidence_id": "ev_d3545e95a5e9b24a09b6",
+                "evidence_url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru%20-%20%D0%BE%D1%84%D0%B8%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F%20%D0%B3%D1%80%D1%83%D0%BF%D0%BF%D0%B0/1851095567567730",
+                "game_name": "PUBG",
+                "source_name": "Steam",
+                "source_type": "news",
+                "title": "Настоящий аирдроп в Стамбуле, бесплатные скины и 1000 G-COIN - анонсирована кампания PUBG UNITED 2026",
+                "excerpt": "Организаторы PUBG UNITED 2026 представили специальную кампанию для зрителей киберспортивного турнира по PUBG: Battlegrounds. В её рамках поклонники смогут получить внутриигровые награды, включая эксклюзивные скины и 1000 G-COIN, а количество зрителей трансляций будет влиять на спуск настоящего контейнера с припасами, установленного в Стамбуле.\nГлавной особенностью кампании станет мероприятие PUBG UNITED DROP. Организаторы установят в Стамбуле настоящий аирдроп, который будет постепенно опускаться по мере достижения определённых показателей зрительской аудитории PUBG Global Championship 2026. Каждый новый этап спуска контейнера будет сопровождаться раскрытием промокодов на внутриигровые награды.\nСледить за происходящим можно будет на официальном YouTube-канале PUBG Esports. Промокоды также будут распространяться во время трансляций стримеров, участвующих в мероприятии. При подсчёте аудито",
+                "published_at": "2026-12-02T09:17:39Z",
+                "collected_at": "2026-12-06T08:39:20.339030Z",
+                "is_mock": false
+              },
+              {
+                "evidence_id": "ev_dc9043a55d5701321a1b",
+                "evidence_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567567499",
+                "game_name": "PUBG",
+                "source_name": "Steam",
+                "source_type": "news",
+                "title": "PGC 2026: Survival Stage Day 1 is LIVE!",
+                "excerpt": "Make PGC 2026 even more special in PUBG: BATTLEGROUNDS!\n[p align=\"start\"]\n[p align=\"start\"]As the world's top teams prepare to compete for the title at PUBG Global Championship 2026 (PGC 2026), PUBG Fantasy, first introduced at PNC 2026, is back! Build your own dream roster and compete with players around the world for the top spot.\n[p align=\"start\"]\n[p align=\"start\"]Check out what's new for PGC 2026!\n[p align=\"start\"]\n[p align=\"start\"]Key Updates for PUBG Fantasy: PGC 2026\nPC and Console Support: PUBG Fantasy is now available on both PC and console.\nNine Game Days: PUBG Fantasy runs across nine Game Days, from the Qualifying Stage through the Grand Finals.\nExtended Roster Selection Period: Team selection now opens earlier, allowing players to select their roster for the next Game Day after the previous Game Day's scores have been updated.\nUpdated Event Pass Missions: The Event Pass feat",
+                "published_at": "2026-12-02T08:35:16Z",
+                "collected_at": "2026-12-06T08:39:20.339067Z",
+                "is_mock": false
+              },
+              {
+                "evidence_id": "ev_b7115ed9df30be80f1b0",
+                "evidence_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567567218",
+                "game_name": "PUBG",
+                "source_name": "Steam",
+                "source_type": "news",
+                "title": "PUBG: BATTLEGROUNDS Weekly Bans Notice (11/23~11/29)",
+                "excerpt": "Read the full announcement here!",
+                "published_at": "2026-12-02T07:00:22Z",
+                "collected_at": "2026-12-06T08:39:20.339081Z",
+                "is_mock": false
+              },
+              {
+                "evidence_id": "ev_3282971659beb0f9b2bf",
+                "evidence_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567566955",
+                "game_name": "PUBG",
+                "source_name": "Steam",
+                "source_type": "news",
+                "title": "Special Drops - December 2026",
+                "excerpt": "Read the full announcement here!",
+                "published_at": "2026-12-02T05:00:16Z",
+                "collected_at": "2026-12-06T08:39:20.339094Z",
+                "is_mock": false
+              },
+              {
+                "evidence_id": "ev_e7345cff66e727cb3271",
+                "evidence_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460853004513",
+                "game_name": "PUBG",
+                "source_name": "Steam",
+                "source_type": "news",
+                "title": "Community Custom Games return on Saturday!",
+                "excerpt": "The next edition of PUBG Saturday Custom Games is happening this Saturday, December 5th at 20:00 CET, bringing the community together once again for custom matches, creator co-streams, and G-Coin giveaways.\nTune in live on Twitch:\nJoin the games, squad up with the community, and follow the broadcast for your chance to win rewards throughout the event.\nG-Coin Giveaways\nDuring this month’s event, players will have the chance to win:\nMain broadcast raffle\n10x 1,000 G-Coin codes\nCreator giveaways\n5x 500 G-Coin codes per participating co-streaming creator\nWhether you are jumping into the custom games or watching along with your favorite creators, there will be plenty of chances to get involved.\nKeep an eye on the official PUBG Discord, the Twitch broadcast, and participating creator channels for lobby details, event updates, and giveaway information.\nSee you on the Battlegrounds this Saturday",
+                "published_at": "2026-12-01T18:00:39Z",
+                "collected_at": "2026-12-06T08:39:20.339109Z",
+                "is_mock": false
+              },
+              {
+                "evidence_id": "ev_f69f55e571af2d2f7146",
+                "evidence_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460853002006",
+                "game_name": "PUBG",
+                "source_name": "Steam",
+                "source_type": "news",
+                "title": "Map Service Report - Update 44.2",
+                "excerpt": "Read the full announcement here!",
+                "published_at": "2026-12-01T06:00:03Z",
+                "collected_at": "2026-12-06T08:39:20.339122Z",
+                "is_mock": false
+              },
+              {
+                "evidence_id": "ev_ec84fcd072bc1dc35354",
+                "evidence_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460853002005",
+                "game_name": "PUBG",
+                "source_name": "Steam",
+                "source_type": "news",
+                "title": "December Store Update 2026",
+                "excerpt": "Read the full announcement here!",
+                "published_at": "2026-12-01T06:00:02Z",
+                "collected_at": "2026-12-06T08:39:20.339134Z",
+                "is_mock": false
+              }
+            ],
+            "errors": [],
+            "notices": [
+              "真实 SQLite 资讯样本；明确低相关记录仅从本结果排除，未删除原文。",
+              "未返回全部记录或查询截断时，不能据此判断完整网络覆盖。"
+            ]
+          }
+        },
+        {
+          "index": 2,
+          "tool_name": "get_hotspots",
+          "arguments": {
+            "game_name": "PUBG",
+            "window": "7d",
+            "limit": 12,
+            "keyword": null,
+            "topic_category": null
+          },
+          "reason": "根据任务目标与已有执行结果查询实际资料。",
+          "started_at": "2026-12-07T07:35:12.440193Z",
+          "finished_at": "2026-12-07T07:35:12.570865Z",
+          "result": {
+            "tool_name": "get_hotspots",
+            "status": "success",
+            "data": {
+              "hotspots": [
+                {
+                  "hotspot_id": "41c0dcbe590d6aa30d33",
+                  "title": "PGC 2026 · survival stage（赛事系列报道）",
+                  "category": "游戏赛事",
+                  "news_count": 5,
+                  "source_count": 1,
+                  "review_required": false,
+                  "reviewed_score": {
+                    "version": "evidence_v2",
+                    "reliability_score": null,
+                    "trend_score": null,
+                    "consistency_score": null,
+                    "relevance_score": 86.42,
+                    "composite_score": null,
+                    "information_value_score": null,
+                    "player_heat_score": null,
+                    "information_evidence_coverage": 0.2667,
+                    "missing_metrics": [
+                      "R",
+                      "T",
+                      "C"
+                    ],
+                    "evidence": {
+                      "R": "证据不足：至少一个来源没有明确评级，不自动给 Steam 或聚合转载高分。",
+                      "T": "热度证据不足：需要每条关联记录在所选窗口内至少三个同口径真实互动快照，覆盖至少半个窗口且观测不早于发布；不使用新闻条数或单次累计互动数推算。",
+                      "C": "证据不足：不足两个独立候选来源单元；单一来源或完全转载不等于观点不一致。",
+                      "G": "逐条计算后等权平均：已知游戏25 + 原文明确提及游戏15 + 非其他主题的规则置信值×35 + 玩家相关操作主题词种类min(k,3)/3×25；不因新闻数或AppID加满分。本组各项均值=[25.0, 15.0, 29.75, 16.67]。该规则未校准，不是玩家需求测量；聚合条数不增加分值。",
+                      "S": "S=αR+βT+γC+δG；正权重维度有缺失则为空，不填零、不重分配权重。",
+                      "information": "信息价值=(αR+γC+δG)/(α+γ+δ)，仅全部正权重信息维度可用时计算。"
+                    },
+                    "weights": {
+                      "alpha": 0.3,
+                      "beta": 0.25,
+                      "gamma": 0.25,
+                      "delta": 0.2
+                    },
+                    "heat_notice": "暂无真实热度数据",
+                    "score_notice": "信息价值评分证据不足；只展示已知维度，不生成伪完整分数。"
+                  },
+                  "evidence_ids": [
+                    "ev_dc9043a55d5701321a1b",
+                    "ev_7b0ffd3cb666ac49bf3f",
+                    "ev_18bc1964d0df61b56660",
+                    "ev_66887c49f1b4ca8c8d9b",
+                    "ev_06ab1384ff0fa1fc9063"
+                  ]
+                },
+                {
+                  "hotspot_id": "5d060b7c9acc753010fa",
+                  "title": "Настоящий аирдроп в Стамбуле, бесплатные скины и 1000 G-COIN - анонсирована кампания PUBG UNITED 2026",
+                  "category": "游戏赛事",
+                  "news_count": 1,
+                  "source_count": 1,
+                  "review_required": true,
+                  "reviewed_score": {
+                    "version": "evidence_v2",
+                    "reliability_score": null,
+                    "trend_score": null,
+                    "consistency_score": null,
+                    "relevance_score": 69.75,
+                    "composite_score": null,
+                    "information_value_score": null,
+                    "player_heat_score": null,
+                    "information_evidence_coverage": 0.2667,
+                    "missing_metrics": [
+                      "R",
+                      "T",
+                      "C"
+                    ],
+                    "evidence": {
+                      "R": "证据不足：至少一个来源没有明确评级，不自动给 Steam 或聚合转载高分。",
+                      "T": "热度证据不足：需要每条关联记录在所选窗口内至少三个同口径真实互动快照，覆盖至少半个窗口且观测不早于发布；不使用新闻条数或单次累计互动数推算。",
+                      "C": "证据不足：不足两个独立候选来源单元；单一来源或完全转载不等于观点不一致。",
+                      "G": "逐条计算后等权平均：已知游戏25 + 原文明确提及游戏15 + 非其他主题的规则置信值×35 + 玩家相关操作主题词种类min(k,3)/3×25；不因新闻数或AppID加满分。本组各项均值=[25.0, 15.0, 29.75, 0.0]。该规则未校准，不是玩家需求测量；聚合条数不增加分值。",
+                      "S": "S=αR+βT+γC+δG；正权重维度有缺失则为空，不填零、不重分配权重。",
+                      "information": "信息价值=(αR+γC+δG)/(α+γ+δ)，仅全部正权重信息维度可用时计算。"
+                    },
+                    "weights": {
+                      "alpha": 0.3,
+                      "beta": 0.25,
+                      "gamma": 0.25,
+                      "delta": 0.2
+                    },
+                    "heat_notice": "暂无真实热度数据",
+                    "score_notice": "信息价值评分证据不足；只展示已知维度，不生成伪完整分数。"
+                  },
+                  "evidence_ids": [
+                    "ev_d3545e95a5e9b24a09b6"
+                  ]
+                },
+                {
+                  "hotspot_id": "2b1dd1b2612c0657a443",
+                  "title": "Map Service Report - Update 44.2",
+                  "category": "版本更新",
+                  "news_count": 1,
+                  "source_count": 1,
+                  "review_required": true,
+                  "reviewed_score": {
+                    "version": "evidence_v2",
+                    "reliability_score": null,
+                    "trend_score": null,
+                    "consistency_score": null,
+                    "relevance_score": 54.75,
+                    "composite_score": null,
+                    "information_value_score": null,
+                    "player_heat_score": null,
+                    "information_evidence_coverage": 0.2667,
+                    "missing_metrics": [
+                      "R",
+                      "T",
+                      "C"
+                    ],
+                    "evidence": {
+                      "R": "证据不足：至少一个来源没有明确评级，不自动给 Steam 或聚合转载高分。",
+                      "T": "热度证据不足：需要每条关联记录在所选窗口内至少三个同口径真实互动快照，覆盖至少半个窗口且观测不早于发布；不使用新闻条数或单次累计互动数推算。",
+                      "C": "证据不足：不足两个独立候选来源单元；单一来源或完全转载不等于观点不一致。",
+                      "G": "逐条计算后等权平均：已知游戏25 + 原文明确提及游戏15 + 非其他主题的规则置信值×35 + 玩家相关操作主题词种类min(k,3)/3×25；不因新闻数或AppID加满分。本组各项均值=[25.0, 0.0, 29.75, 0.0]。该规则未校准，不是玩家需求测量；聚合条数不增加分值。",
+                      "S": "S=αR+βT+γC+δG；正权重维度有缺失则为空，不填零、不重分配权重。",
+                      "information": "信息价值=(αR+γC+δG)/(α+γ+δ)，仅全部正权重信息维度可用时计算。"
+                    },
+                    "weights": {
+                      "alpha": 0.3,
+                      "beta": 0.25,
+                      "gamma": 0.25,
+                      "delta": 0.2
+                    },
+                    "heat_notice": "暂无真实热度数据",
+                    "score_notice": "信息价值评分证据不足；只展示已知维度，不生成伪完整分数。"
+                  },
+                  "evidence_ids": [
+                    "ev_f69f55e571af2d2f7146"
+                  ]
+                },
+                {
+                  "hotspot_id": "c3e57b20adcf41d41b2b",
+                  "title": "December Store Update 2026",
+                  "category": "版本更新",
+                  "news_count": 1,
+                  "source_count": 1,
+                  "review_required": true,
+                  "reviewed_score": {
+                    "version": "evidence_v2",
+                    "reliability_score": null,
+                    "trend_score": null,
+                    "consistency_score": null,
+                    "relevance_score": 54.75,
+                    "composite_score": null,
+                    "information_value_score": null,
+                    "player_heat_score": null,
+                    "information_evidence_coverage": 0.2667,
+                    "missing_metrics": [
+                      "R",
+                      "T",
+                      "C"
+                    ],
+                    "evidence": {
+                      "R": "证据不足：至少一个来源没有明确评级，不自动给 Steam 或聚合转载高分。",
+                      "T": "热度证据不足：需要每条关联记录在所选窗口内至少三个同口径真实互动快照，覆盖至少半个窗口且观测不早于发布；不使用新闻条数或单次累计互动数推算。",
+                      "C": "证据不足：不足两个独立候选来源单元；单一来源或完全转载不等于观点不一致。",
+                      "G": "逐条计算后等权平均：已知游戏25 + 原文明确提及游戏15 + 非其他主题的规则置信值×35 + 玩家相关操作主题词种类min(k,3)/3×25；不因新闻数或AppID加满分。本组各项均值=[25.0, 0.0, 29.75, 0.0]。该规则未校准，不是玩家需求测量；聚合条数不增加分值。",
+                      "S": "S=αR+βT+γC+δG；正权重维度有缺失则为空，不填零、不重分配权重。",
+                      "information": "信息价值=(αR+γC+δG)/(α+γ+δ)，仅全部正权重信息维度可用时计算。"
+                    },
+                    "weights": {
+                      "alpha": 0.3,
+                      "beta": 0.25,
+                      "gamma": 0.25,
+                      "delta": 0.2
+                    },
+                    "heat_notice": "暂无真实热度数据",
+                    "score_notice": "信息价值评分证据不足；只展示已知维度，不生成伪完整分数。"
+                  },
+                  "evidence_ids": [
+                    "ev_ec84fcd072bc1dc35354"
+                  ]
+                },
+                {
+                  "hotspot_id": "9732c2a8a8482bd5e1f1",
+                  "title": "Community Custom Games return on Saturday!",
+                  "category": "其他",
+                  "news_count": 1,
+                  "source_count": 1,
+                  "review_required": false,
+                  "reviewed_score": {
+                    "version": "evidence_v2",
+                    "reliability_score": null,
+                    "trend_score": null,
+                    "consistency_score": null,
+                    "relevance_score": 48.33,
+                    "composite_score": null,
+                    "information_value_score": null,
+                    "player_heat_score": null,
+                    "information_evidence_coverage": 0.2667,
+                    "missing_metrics": [
+                      "R",
+                      "T",
+                      "C"
+                    ],
+                    "evidence": {
+                      "R": "证据不足：至少一个来源没有明确评级，不自动给 Steam 或聚合转载高分。",
+                      "T": "热度证据不足：需要每条关联记录在所选窗口内至少三个同口径真实互动快照，覆盖至少半个窗口且观测不早于发布；不使用新闻条数或单次累计互动数推算。",
+                      "C": "证据不足：不足两个独立候选来源单元；单一来源或完全转载不等于观点不一致。",
+                      "G": "逐条计算后等权平均：已知游戏25 + 原文明确提及游戏15 + 非其他主题的规则置信值×35 + 玩家相关操作主题词种类min(k,3)/3×25；不因新闻数或AppID加满分。本组各项均值=[25.0, 15.0, 0.0, 8.33]。该规则未校准，不是玩家需求测量；聚合条数不增加分值。",
+                      "S": "S=αR+βT+γC+δG；正权重维度有缺失则为空，不填零、不重分配权重。",
+                      "information": "信息价值=(αR+γC+δG)/(α+γ+δ)，仅全部正权重信息维度可用时计算。"
+                    },
+                    "weights": {
+                      "alpha": 0.3,
+                      "beta": 0.25,
+                      "gamma": 0.25,
+                      "delta": 0.2
+                    },
+                    "heat_notice": "暂无真实热度数据",
+                    "score_notice": "信息价值评分证据不足；只展示已知维度，不生成伪完整分数。"
+                  },
+                  "evidence_ids": [
+                    "ev_e7345cff66e727cb3271"
+                  ]
+                },
+                {
+                  "hotspot_id": "3c9e97f9c4f3b74af4f1",
+                  "title": "PUBG: BATTLEGROUNDS Weekly Bans Notice (11/23~11/29)",
+                  "category": "其他",
+                  "news_count": 1,
+                  "source_count": 1,
+                  "review_required": true,
+                  "reviewed_score": {
+                    "version": "evidence_v2",
+                    "reliability_score": null,
+                    "trend_score": null,
+                    "consistency_score": null,
+                    "relevance_score": 40.0,
+                    "composite_score": null,
+                    "information_value_score": null,
+                    "player_heat_score": null,
+                    "information_evidence_coverage": 0.2667,
+                    "missing_metrics": [
+                      "R",
+                      "T",
+                      "C"
+                    ],
+                    "evidence": {
+                      "R": "证据不足：至少一个来源没有明确评级，不自动给 Steam 或聚合转载高分。",
+                      "T": "热度证据不足：需要每条关联记录在所选窗口内至少三个同口径真实互动快照，覆盖至少半个窗口且观测不早于发布；不使用新闻条数或单次累计互动数推算。",
+                      "C": "证据不足：不足两个独立候选来源单元；单一来源或完全转载不等于观点不一致。",
+                      "G": "逐条计算后等权平均：已知游戏25 + 原文明确提及游戏15 + 非其他主题的规则置信值×35 + 玩家相关操作主题词种类min(k,3)/3×25；不因新闻数或AppID加满分。本组各项均值=[25.0, 15.0, 0.0, 0.0]。该规则未校准，不是玩家需求测量；聚合条数不增加分值。",
+                      "S": "S=αR+βT+γC+δG；正权重维度有缺失则为空，不填零、不重分配权重。",
+                      "information": "信息价值=(αR+γC+δG)/(α+γ+δ)，仅全部正权重信息维度可用时计算。"
+                    },
+                    "weights": {
+                      "alpha": 0.3,
+                      "beta": 0.25,
+                      "gamma": 0.25,
+                      "delta": 0.2
+                    },
+                    "heat_notice": "暂无真实热度数据",
+                    "score_notice": "信息价值评分证据不足；只展示已知维度，不生成伪完整分数。"
+                  },
+                  "evidence_ids": [
+                    "ev_b7115ed9df30be80f1b0"
+                  ]
+                },
+                {
+                  "hotspot_id": "2abb2b62ef52ebc8b52c",
+                  "title": "Special Drops - December 2026",
+                  "category": "其他",
+                  "news_count": 1,
+                  "source_count": 1,
+                  "review_required": true,
+                  "reviewed_score": {
+                    "version": "evidence_v2",
+                    "reliability_score": null,
+                    "trend_score": null,
+                    "consistency_score": null,
+                    "relevance_score": 25.0,
+                    "composite_score": null,
+                    "information_value_score": null,
+                    "player_heat_score": null,
+                    "information_evidence_coverage": 0.2667,
+                    "missing_metrics": [
+                      "R",
+                      "T",
+                      "C"
+                    ],
+                    "evidence": {
+                      "R": "证据不足：至少一个来源没有明确评级，不自动给 Steam 或聚合转载高分。",
+                      "T": "热度证据不足：需要每条关联记录在所选窗口内至少三个同口径真实互动快照，覆盖至少半个窗口且观测不早于发布；不使用新闻条数或单次累计互动数推算。",
+                      "C": "证据不足：不足两个独立候选来源单元；单一来源或完全转载不等于观点不一致。",
+                      "G": "逐条计算后等权平均：已知游戏25 + 原文明确提及游戏15 + 非其他主题的规则置信值×35 + 玩家相关操作主题词种类min(k,3)/3×25；不因新闻数或AppID加满分。本组各项均值=[25.0, 0.0, 0.0, 0.0]。该规则未校准，不是玩家需求测量；聚合条数不增加分值。",
+                      "S": "S=αR+βT+γC+δG；正权重维度有缺失则为空，不填零、不重分配权重。",
+                      "information": "信息价值=(αR+γC+δG)/(α+γ+δ)，仅全部正权重信息维度可用时计算。"
+                    },
+                    "weights": {
+                      "alpha": 0.3,
+                      "beta": 0.25,
+                      "gamma": 0.25,
+                      "delta": 0.2
+                    },
+                    "heat_notice": "暂无真实热度数据",
+                    "score_notice": "信息价值评分证据不足；只展示已知维度，不生成伪完整分数。"
+                  },
+                  "evidence_ids": [
+                    "ev_3282971659beb0f9b2bf"
+                  ]
+                }
+              ],
+              "input_count": 11,
+              "excluded_count": 0
+            },
+            "evidence": [
+              {
+                "evidence_id": "ev_dc9043a55d5701321a1b",
+                "evidence_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567567499",
+                "game_name": "PUBG",
+                "source_name": "Steam",
+                "source_type": "news",
+                "title": "PGC 2026: Survival Stage Day 1 is LIVE!",
+                "excerpt": "Make PGC 2026 even more special in PUBG: BATTLEGROUNDS!\n[p align=\"start\"]\n[p align=\"start\"]As the world's top teams prepare to compete for the title at PUBG Global Championship 2026 (PGC 2026), PUBG Fantasy, first introduced at PNC 2026, is back! Build your own dream roster and compete with players around the world for the top spot.\n[p align=\"start\"]\n[p align=\"start\"]Check out what's new for PGC 2026!\n[p align=\"start\"]\n[p align=\"start\"]Key Updates for PUBG Fantasy: PGC 2026\nPC and Console Support: PUBG Fantasy is now available on both PC and console.\nNine Game Days: PUBG Fantasy runs across nine Game Days, from the Qualifying Stage through the Grand Finals.\nExtended Roster Selection Period: Team selection now opens earlier, allowing players to select their roster for the next Game Day after the previous Game Day's scores have been updated.\nUpdated Event Pass Missions: The Event Pass feat",
+                "published_at": "2026-12-02T08:35:16Z",
+                "collected_at": "2026-12-06T08:39:20.339067Z",
+                "is_mock": false
+              },
+              {
+                "evidence_id": "ev_7b0ffd3cb666ac49bf3f",
+                "evidence_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567570472",
+                "game_name": "PUBG",
+                "source_name": "Steam",
+                "source_type": "news",
+                "title": "PGC 2026: Survival Stage Day 2 is LIVE!",
+                "excerpt": "Make PGC 2026 even more special in PUBG: BATTLEGROUNDS!\n[p align=\"start\"]\n[p align=\"start\"]As the world's top teams prepare to compete for the title at PUBG Global Championship 2026 (PGC 2026), PUBG Fantasy, first introduced at PNC 2026, is back! Build your own dream roster and compete with players around the world for the top spot.\n[p align=\"start\"]\n[p align=\"start\"]Check out what's new for PGC 2026!\n[p align=\"start\"]\n[p align=\"start\"]Key Updates for PUBG Fantasy: PGC 2026\nPC and Console Support: PUBG Fantasy is now available on both PC and console.\nNine Game Days: PUBG Fantasy runs across nine Game Days, from the Qualifying Stage through the Grand Finals.\nExtended Roster Selection Period: Team selection now opens earlier, allowing players to select their roster for the next Game Day after the previous Game Day's scores have been updated.\nUpdated Event Pass Missions: The Event Pass feat",
+                "published_at": "2026-12-02T21:59:08Z",
+                "collected_at": "2026-12-06T08:39:20.338995Z",
+                "is_mock": false
+              },
+              {
+                "evidence_id": "ev_18bc1964d0df61b56660",
+                "evidence_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567575024",
+                "game_name": "PUBG",
+                "source_name": "Steam",
+                "source_type": "news",
+                "title": "PGC 2026: Survival Stage Day 3 is LIVE!",
+                "excerpt": "Make PGC 2026 even more special in PUBG: BATTLEGROUNDS!\n[p align=\"start\"]\n[p align=\"start\"]As the world's top teams prepare to compete for the title at PUBG Global Championship 2026 (PGC 2026), PUBG Fantasy, first introduced at PNC 2026, is back! Build your own dream roster and compete with players around the world for the top spot.\n[p align=\"start\"]\n[p align=\"start\"]Check out what's new for PGC 2026!\n[p align=\"start\"]\n[p align=\"start\"]Key Updates for PUBG Fantasy: PGC 2026\nPC and Console Support: PUBG Fantasy is now available on both PC and console.\nNine Game Days: PUBG Fantasy runs across nine Game Days, from the Qualifying Stage through the Grand Finals.\nExtended Roster Selection Period: Team selection now opens earlier, allowing players to select their roster for the next Game Day after the previous Game Day's scores have been updated.\nUpdated Event Pass Missions: The Event Pass feat",
+                "published_at": "2026-12-03T20:58:47Z",
+                "collected_at": "2026-12-06T08:39:20.338956Z",
+                "is_mock": false
+              },
+              {
+                "evidence_id": "ev_66887c49f1b4ca8c8d9b",
+                "evidence_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567580985",
+                "game_name": "PUBG",
+                "source_name": "Steam",
+                "source_type": "news",
+                "title": "PGC 2026: Survival Stage Day 4 is LIVE!",
+                "excerpt": "Make PGC 2026 even more special in PUBG: BATTLEGROUNDS!\n[p align=\"start\"]\n[p align=\"start\"]As the world's top teams prepare to compete for the title at PUBG Global Championship 2026 (PGC 2026), PUBG Fantasy, first introduced at PNC 2026, is back! Build your own dream roster and compete with players around the world for the top spot.\n[p align=\"start\"]\n[p align=\"start\"]Check out what's new for PGC 2026!\n[p align=\"start\"]\n[p align=\"start\"]Key Updates for PUBG Fantasy: PGC 2026\nPC and Console Support: PUBG Fantasy is now available on both PC and console.\nNine Game Days: PUBG Fantasy runs across nine Game Days, from the Qualifying Stage through the Grand Finals.\nExtended Roster Selection Period: Team selection now opens earlier, allowing players to select their roster for the next Game Day after the previous Game Day's scores have been updated.\nUpdated Event Pass Missions: The Event Pass feat",
+                "published_at": "2026-12-05T08:00:17Z",
+                "collected_at": "2026-12-06T08:39:20.338896Z",
+                "is_mock": false
+              },
+              {
+                "evidence_id": "ev_06ab1384ff0fa1fc9063",
+                "evidence_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567583956",
+                "game_name": "PUBG",
+                "source_name": "Steam",
+                "source_type": "news",
+                "title": "PGC 2026: Survival Stage Day 5 is LIVE!",
+                "excerpt": "Make PGC 2026 even more special in PUBG: BATTLEGROUNDS!\n[p align=\"start\"]\n[p align=\"start\"]As the world's top teams prepare to compete for the title at PUBG Global Championship 2026 (PGC 2026), PUBG Fantasy, first introduced at PNC 2026, is back! Build your own dream roster and compete with players around the world for the top spot.\n[p align=\"start\"]\n[p align=\"start\"]Check out what's new for PGC 2026!\n[p align=\"start\"]\n[p align=\"start\"]Key Updates for PUBG Fantasy: PGC 2026\nPC and Console Support: PUBG Fantasy is now available on both PC and console.\nNine Game Days: PUBG Fantasy runs across nine Game Days, from the Qualifying Stage through the Grand Finals.\nExtended Roster Selection Period: Team selection now opens earlier, allowing players to select their roster for the next Game Day after the previous Game Day's scores have been updated.\nUpdated Event Pass Missions: The Event Pass feat",
+                "published_at": "2026-12-06T10:09:16Z",
+                "collected_at": "2026-12-07T06:22:21.515414Z",
+                "is_mock": false
+              },
+              {
+                "evidence_id": "ev_d3545e95a5e9b24a09b6",
+                "evidence_url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru%20-%20%D0%BE%D1%84%D0%B8%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F%20%D0%B3%D1%80%D1%83%D0%BF%D0%BF%D0%B0/1851095567567730",
+                "game_name": "PUBG",
+                "source_name": "Steam",
+                "source_type": "news",
+                "title": "Настоящий аирдроп в Стамбуле, бесплатные скины и 1000 G-COIN - анонсирована кампания PUBG UNITED 2026",
+                "excerpt": "Организаторы PUBG UNITED 2026 представили специальную кампанию для зрителей киберспортивного турнира по PUBG: Battlegrounds. В её рамках поклонники смогут получить внутриигровые награды, включая эксклюзивные скины и 1000 G-COIN, а количество зрителей трансляций будет влиять на спуск настоящего контейнера с припасами, установленного в Стамбуле.\nГлавной особенностью кампании станет мероприятие PUBG UNITED DROP. Организаторы установят в Стамбуле настоящий аирдроп, который будет постепенно опускаться по мере достижения определённых показателей зрительской аудитории PUBG Global Championship 2026. Каждый новый этап спуска контейнера будет сопровождаться раскрытием промокодов на внутриигровые награды.\nСледить за происходящим можно будет на официальном YouTube-канале PUBG Esports. Промокоды также будут распространяться во время трансляций стримеров, участвующих в мероприятии. При подсчёте аудито",
+                "published_at": "2026-12-02T09:17:39Z",
+                "collected_at": "2026-12-06T08:39:20.339030Z",
+                "is_mock": false
+              },
+              {
+                "evidence_id": "ev_f69f55e571af2d2f7146",
+                "evidence_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460853002006",
+                "game_name": "PUBG",
+                "source_name": "Steam",
+                "source_type": "news",
+                "title": "Map Service Report - Update 44.2",
+                "excerpt": "Read the full announcement here!",
+                "published_at": "2026-12-01T06:00:03Z",
+                "collected_at": "2026-12-06T08:39:20.339122Z",
+                "is_mock": false
+              },
+              {
+                "evidence_id": "ev_ec84fcd072bc1dc35354",
+                "evidence_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460853002005",
+                "game_name": "PUBG",
+                "source_name": "Steam",
+                "source_type": "news",
+                "title": "December Store Update 2026",
+                "excerpt": "Read the full announcement here!",
+                "published_at": "2026-12-01T06:00:02Z",
+                "collected_at": "2026-12-06T08:39:20.339134Z",
+                "is_mock": false
+              },
+              {
+                "evidence_id": "ev_e7345cff66e727cb3271",
+                "evidence_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460853004513",
+                "game_name": "PUBG",
+                "source_name": "Steam",
+                "source_type": "news",
+                "title": "Community Custom Games return on Saturday!",
+                "excerpt": "The next edition of PUBG Saturday Custom Games is happening this Saturday, December 5th at 20:00 CET, bringing the community together once again for custom matches, creator co-streams, and G-Coin giveaways.\nTune in live on Twitch:\nJoin the games, squad up with the community, and follow the broadcast for your chance to win rewards throughout the event.\nG-Coin Giveaways\nDuring this month’s event, players will have the chance to win:\nMain broadcast raffle\n10x 1,000 G-Coin codes\nCreator giveaways\n5x 500 G-Coin codes per participating co-streaming creator\nWhether you are jumping into the custom games or watching along with your favorite creators, there will be plenty of chances to get involved.\nKeep an eye on the official PUBG Discord, the Twitch broadcast, and participating creator channels for lobby details, event updates, and giveaway information.\nSee you on the Battlegrounds this Saturday",
+                "published_at": "2026-12-01T18:00:39Z",
+                "collected_at": "2026-12-06T08:39:20.339109Z",
+                "is_mock": false
+              },
+              {
+                "evidence_id": "ev_b7115ed9df30be80f1b0",
+                "evidence_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567567218",
+                "game_name": "PUBG",
+                "source_name": "Steam",
+                "source_type": "news",
+                "title": "PUBG: BATTLEGROUNDS Weekly Bans Notice (11/23~11/29)",
+                "excerpt": "Read the full announcement here!",
+                "published_at": "2026-12-02T07:00:22Z",
+                "collected_at": "2026-12-06T08:39:20.339081Z",
+                "is_mock": false
+              },
+              {
+                "evidence_id": "ev_3282971659beb0f9b2bf",
+                "evidence_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567566955",
+                "game_name": "PUBG",
+                "source_name": "Steam",
+                "source_type": "news",
+                "title": "Special Drops - December 2026",
+                "excerpt": "Read the full announcement here!",
+                "published_at": "2026-12-02T05:00:16Z",
+                "collected_at": "2026-12-06T08:39:20.339094Z",
+                "is_mock": false
+              }
+            ],
+            "errors": [],
+            "notices": [
+              "资讯发布数量和来源数量不是玩家讨论量。",
+              "没有真实、同口径的时间序列互动快照时，trend_score=null，热点仅为资讯线索，不构成玩家热度排名。",
+              "模拟数据与真实数据分别计分和排序；模拟互动指标不用于真实热点结论。",
+              "publication_* 仅描述已采集资讯发布量变化，不是完整媒体覆盖、玩家热度或观测连续性证明。",
+              "本轮榜单使用 reviewed_score/evidence_v2；原顶层评分只为旧接口兼容保留，不能解读为当前完整评分。",
+              "关联资讯数不是玩家讨论数；证据不足的评分保持未知。"
+            ]
+          }
+        },
+        {
+          "index": 3,
+          "tool_name": "analyze_trends",
+          "arguments": {
+            "game_name": "PUBG",
+            "window": "7d",
+            "limit": 12,
+            "keyword": null,
+            "topic_category": null
+          },
+          "reason": "根据任务目标与已有执行结果查询实际资料。",
+          "started_at": "2026-12-07T07:35:12.570873Z",
+          "finished_at": "2026-12-07T07:35:12.572976Z",
+          "result": {
+            "tool_name": "analyze_trends",
+            "status": "success",
+            "data": {
+              "series": [
+                {
+                  "bucket": "2026-12-01T00:00:00+08:00",
+                  "publication_count": 2
+                },
+                {
+                  "bucket": "2026-12-02T00:00:00+08:00",
+                  "publication_count": 5
+                },
+                {
+                  "bucket": "2026-12-03T00:00:00+08:00",
+                  "publication_count": 1
+                },
+                {
+                  "bucket": "2026-12-04T00:00:00+08:00",
+                  "publication_count": 1
+                },
+                {
+                  "bucket": "2026-12-05T00:00:00+08:00",
+                  "publication_count": 1
+                },
+                {
+                  "bucket": "2026-12-06T00:00:00+08:00",
+                  "publication_count": 1
+                }
+              ],
+              "publication_count": 11,
+              "evidence_sample_count": 11,
+              "truncated": false,
+              "metric": "资讯发布数量"
+            },
+            "evidence": [
+              {
+                "evidence_id": "ev_06ab1384ff0fa1fc9063",
+                "evidence_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567583956",
+                "game_name": "PUBG",
+                "source_name": "Steam",
+                "source_type": "news",
+                "title": "PGC 2026: Survival Stage Day 5 is LIVE!",
+                "excerpt": "Make PGC 2026 even more special in PUBG: BATTLEGROUNDS!\n[p align=\"start\"]\n[p align=\"start\"]As the world's top teams prepare to compete for the title at PUBG Global Championship 2026 (PGC 2026), PUBG Fantasy, first introduced at PNC 2026, is back! Build your own dream roster and compete with players around the world for the top spot.\n[p align=\"start\"]\n[p align=\"start\"]Check out what's new for PGC 2026!\n[p align=\"start\"]\n[p align=\"start\"]Key Updates for PUBG Fantasy: PGC 2026\nPC and Console Support: PUBG Fantasy is now available on both PC and console.\nNine Game Days: PUBG Fantasy runs across nine Game Days, from the Qualifying Stage through the Grand Finals.\nExtended Roster Selection Period: Team selection now opens earlier, allowing players to select their roster for the next Game Day after the previous Game Day's scores have been updated.\nUpdated Event Pass Missions: The Event Pass feat",
+                "published_at": "2026-12-06T10:09:16Z",
+                "collected_at": "2026-12-07T06:22:21.515414Z",
+                "is_mock": false
+              },
+              {
+                "evidence_id": "ev_66887c49f1b4ca8c8d9b",
+                "evidence_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567580985",
+                "game_name": "PUBG",
+                "source_name": "Steam",
+                "source_type": "news",
+                "title": "PGC 2026: Survival Stage Day 4 is LIVE!",
+                "excerpt": "Make PGC 2026 even more special in PUBG: BATTLEGROUNDS!\n[p align=\"start\"]\n[p align=\"start\"]As the world's top teams prepare to compete for the title at PUBG Global Championship 2026 (PGC 2026), PUBG Fantasy, first introduced at PNC 2026, is back! Build your own dream roster and compete with players around the world for the top spot.\n[p align=\"start\"]\n[p align=\"start\"]Check out what's new for PGC 2026!\n[p align=\"start\"]\n[p align=\"start\"]Key Updates for PUBG Fantasy: PGC 2026\nPC and Console Support: PUBG Fantasy is now available on both PC and console.\nNine Game Days: PUBG Fantasy runs across nine Game Days, from the Qualifying Stage through the Grand Finals.\nExtended Roster Selection Period: Team selection now opens earlier, allowing players to select their roster for the next Game Day after the previous Game Day's scores have been updated.\nUpdated Event Pass Missions: The Event Pass feat",
+                "published_at": "2026-12-05T08:00:17Z",
+                "collected_at": "2026-12-06T08:39:20.338896Z",
+                "is_mock": false
+              },
+              {
+                "evidence_id": "ev_18bc1964d0df61b56660",
+                "evidence_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567575024",
+                "game_name": "PUBG",
+                "source_name": "Steam",
+                "source_type": "news",
+                "title": "PGC 2026: Survival Stage Day 3 is LIVE!",
+                "excerpt": "Make PGC 2026 even more special in PUBG: BATTLEGROUNDS!\n[p align=\"start\"]\n[p align=\"start\"]As the world's top teams prepare to compete for the title at PUBG Global Championship 2026 (PGC 2026), PUBG Fantasy, first introduced at PNC 2026, is back! Build your own dream roster and compete with players around the world for the top spot.\n[p align=\"start\"]\n[p align=\"start\"]Check out what's new for PGC 2026!\n[p align=\"start\"]\n[p align=\"start\"]Key Updates for PUBG Fantasy: PGC 2026\nPC and Console Support: PUBG Fantasy is now available on both PC and console.\nNine Game Days: PUBG Fantasy runs across nine Game Days, from the Qualifying Stage through the Grand Finals.\nExtended Roster Selection Period: Team selection now opens earlier, allowing players to select their roster for the next Game Day after the previous Game Day's scores have been updated.\nUpdated Event Pass Missions: The Event Pass feat",
+                "published_at": "2026-12-03T20:58:47Z",
+                "collected_at": "2026-12-06T08:39:20.338956Z",
+                "is_mock": false
+              },
+              {
+                "evidence_id": "ev_7b0ffd3cb666ac49bf3f",
+                "evidence_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567570472",
+                "game_name": "PUBG",
+                "source_name": "Steam",
+                "source_type": "news",
+                "title": "PGC 2026: Survival Stage Day 2 is LIVE!",
+                "excerpt": "Make PGC 2026 even more special in PUBG: BATTLEGROUNDS!\n[p align=\"start\"]\n[p align=\"start\"]As the world's top teams prepare to compete for the title at PUBG Global Championship 2026 (PGC 2026), PUBG Fantasy, first introduced at PNC 2026, is back! Build your own dream roster and compete with players around the world for the top spot.\n[p align=\"start\"]\n[p align=\"start\"]Check out what's new for PGC 2026!\n[p align=\"start\"]\n[p align=\"start\"]Key Updates for PUBG Fantasy: PGC 2026\nPC and Console Support: PUBG Fantasy is now available on both PC and console.\nNine Game Days: PUBG Fantasy runs across nine Game Days, from the Qualifying Stage through the Grand Finals.\nExtended Roster Selection Period: Team selection now opens earlier, allowing players to select their roster for the next Game Day after the previous Game Day's scores have been updated.\nUpdated Event Pass Missions: The Event Pass feat",
+                "published_at": "2026-12-02T21:59:08Z",
+                "collected_at": "2026-12-06T08:39:20.338995Z",
+                "is_mock": false
+              },
+              {
+                "evidence_id": "ev_d3545e95a5e9b24a09b6",
+                "evidence_url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru%20-%20%D0%BE%D1%84%D0%B8%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F%20%D0%B3%D1%80%D1%83%D0%BF%D0%BF%D0%B0/1851095567567730",
+                "game_name": "PUBG",
+                "source_name": "Steam",
+                "source_type": "news",
+                "title": "Настоящий аирдроп в Стамбуле, бесплатные скины и 1000 G-COIN - анонсирована кампания PUBG UNITED 2026",
+                "excerpt": "Организаторы PUBG UNITED 2026 представили специальную кампанию для зрителей киберспортивного турнира по PUBG: Battlegrounds. В её рамках поклонники смогут получить внутриигровые награды, включая эксклюзивные скины и 1000 G-COIN, а количество зрителей трансляций будет влиять на спуск настоящего контейнера с припасами, установленного в Стамбуле.\nГлавной особенностью кампании станет мероприятие PUBG UNITED DROP. Организаторы установят в Стамбуле настоящий аирдроп, который будет постепенно опускаться по мере достижения определённых показателей зрительской аудитории PUBG Global Championship 2026. Каждый новый этап спуска контейнера будет сопровождаться раскрытием промокодов на внутриигровые награды.\nСледить за происходящим можно будет на официальном YouTube-канале PUBG Esports. Промокоды также будут распространяться во время трансляций стримеров, участвующих в мероприятии. При подсчёте аудито",
+                "published_at": "2026-12-02T09:17:39Z",
+                "collected_at": "2026-12-06T08:39:20.339030Z",
+                "is_mock": false
+              },
+              {
+                "evidence_id": "ev_dc9043a55d5701321a1b",
+                "evidence_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567567499",
+                "game_name": "PUBG",
+                "source_name": "Steam",
+                "source_type": "news",
+                "title": "PGC 2026: Survival Stage Day 1 is LIVE!",
+                "excerpt": "Make PGC 2026 even more special in PUBG: BATTLEGROUNDS!\n[p align=\"start\"]\n[p align=\"start\"]As the world's top teams prepare to compete for the title at PUBG Global Championship 2026 (PGC 2026), PUBG Fantasy, first introduced at PNC 2026, is back! Build your own dream roster and compete with players around the world for the top spot.\n[p align=\"start\"]\n[p align=\"start\"]Check out what's new for PGC 2026!\n[p align=\"start\"]\n[p align=\"start\"]Key Updates for PUBG Fantasy: PGC 2026\nPC and Console Support: PUBG Fantasy is now available on both PC and console.\nNine Game Days: PUBG Fantasy runs across nine Game Days, from the Qualifying Stage through the Grand Finals.\nExtended Roster Selection Period: Team selection now opens earlier, allowing players to select their roster for the next Game Day after the previous Game Day's scores have been updated.\nUpdated Event Pass Missions: The Event Pass feat",
+                "published_at": "2026-12-02T08:35:16Z",
+                "collected_at": "2026-12-06T08:39:20.339067Z",
+                "is_mock": false
+              },
+              {
+                "evidence_id": "ev_b7115ed9df30be80f1b0",
+                "evidence_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567567218",
+                "game_name": "PUBG",
+                "source_name": "Steam",
+                "source_type": "news",
+                "title": "PUBG: BATTLEGROUNDS Weekly Bans Notice (11/23~11/29)",
+                "excerpt": "Read the full announcement here!",
+                "published_at": "2026-12-02T07:00:22Z",
+                "collected_at": "2026-12-06T08:39:20.339081Z",
+                "is_mock": false
+              },
+              {
+                "evidence_id": "ev_3282971659beb0f9b2bf",
+                "evidence_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567566955",
+                "game_name": "PUBG",
+                "source_name": "Steam",
+                "source_type": "news",
+                "title": "Special Drops - December 2026",
+                "excerpt": "Read the full announcement here!",
+                "published_at": "2026-12-02T05:00:16Z",
+                "collected_at": "2026-12-06T08:39:20.339094Z",
+                "is_mock": false
+              },
+              {
+                "evidence_id": "ev_e7345cff66e727cb3271",
+                "evidence_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460853004513",
+                "game_name": "PUBG",
+                "source_name": "Steam",
+                "source_type": "news",
+                "title": "Community Custom Games return on Saturday!",
+                "excerpt": "The next edition of PUBG Saturday Custom Games is happening this Saturday, December 5th at 20:00 CET, bringing the community together once again for custom matches, creator co-streams, and G-Coin giveaways.\nTune in live on Twitch:\nJoin the games, squad up with the community, and follow the broadcast for your chance to win rewards throughout the event.\nG-Coin Giveaways\nDuring this month’s event, players will have the chance to win:\nMain broadcast raffle\n10x 1,000 G-Coin codes\nCreator giveaways\n5x 500 G-Coin codes per participating co-streaming creator\nWhether you are jumping into the custom games or watching along with your favorite creators, there will be plenty of chances to get involved.\nKeep an eye on the official PUBG Discord, the Twitch broadcast, and participating creator channels for lobby details, event updates, and giveaway information.\nSee you on the Battlegrounds this Saturday",
+                "published_at": "2026-12-01T18:00:39Z",
+                "collected_at": "2026-12-06T08:39:20.339109Z",
+                "is_mock": false
+              },
+              {
+                "evidence_id": "ev_f69f55e571af2d2f7146",
+                "evidence_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460853002006",
+                "game_name": "PUBG",
+                "source_name": "Steam",
+                "source_type": "news",
+                "title": "Map Service Report - Update 44.2",
+                "excerpt": "Read the full announcement here!",
+                "published_at": "2026-12-01T06:00:03Z",
+                "collected_at": "2026-12-06T08:39:20.339122Z",
+                "is_mock": false
+              },
+              {
+                "evidence_id": "ev_ec84fcd072bc1dc35354",
+                "evidence_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460853002005",
+                "game_name": "PUBG",
+                "source_name": "Steam",
+                "source_type": "news",
+                "title": "December Store Update 2026",
+                "excerpt": "Read the full announcement here!",
+                "published_at": "2026-12-01T06:00:02Z",
+                "collected_at": "2026-12-06T08:39:20.339134Z",
+                "is_mock": false
+              }
+            ],
+            "errors": [],
+            "notices": [
+              "仅为 SQLite 已采集资讯发布数量，不是玩家热度或讨论量；不能推断库外趋势。",
+              "来源引文只返回有上限的样本，不能用样本证明全网统计。"
+            ]
+          }
+        },
+        {
+          "index": 4,
+          "tool_name": "get_player_insights",
+          "arguments": {
+            "game_name": "PUBG",
+            "window": "7d",
+            "limit": 12,
+            "keyword": null,
+            "topic_category": null
+          },
+          "reason": "根据任务目标与已有执行结果查询实际资料。",
+          "started_at": "2026-12-07T07:35:12.572981Z",
+          "finished_at": "2026-12-07T07:35:12.573170Z",
+          "result": {
+            "tool_name": "get_player_insights",
+            "status": "insufficient_data",
+            "data": {
+              "comments": [],
+              "sample_count": 0,
+              "analysis_level": "raw_feedback_evidence"
+            },
+            "evidence": [],
+            "errors": [],
+            "notices": [
+              "返回真实原始评论及已有标签，未伪装成已持久化的 LLM 洞察；语义推断由 Agent 明确标记。",
+              "评论样本不等于独立玩家人数或总体需求；没有真实评论时不会用新闻/模拟数据替代。",
+              "已按任务范围读取实际评论。"
+            ]
+          }
+        },
+        {
+          "index": 5,
+          "tool_name": "verify_evidence",
+          "arguments": {
+            "claims": [
+              {
+                "kind": "source_fact",
+                "text": "Make PGC 2026 even more special in PUBG: BATTLEGROUNDS!\n[p align=\"start\"]\n[p align=\"start\"]As the world's top teams prepare to compete for the title at PUBG Global Championship 2026 (PGC 2026), PUBG Fantasy, first introduced at PNC 2026, is back! Build your own dream roster and compete with players around the world for",
+                "citations": [
+                  {
+                    "evidence_id": "ev_06ab1384ff0fa1fc9063",
+                    "evidence_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567583956"
+                  }
+                ]
+              },
+              {
+                "kind": "source_fact",
+                "text": "Make PGC 2026 even more special in PUBG: BATTLEGROUNDS!\n[p align=\"start\"]\n[p align=\"start\"]As the world's top teams prepare to compete for the title at PUBG Global Championship 2026 (PGC 2026), PUBG Fantasy, first introduced at PNC 2026, is back! Build your own dream roster and compete with players around the world for",
+                "citations": [
+                  {
+                    "evidence_id": "ev_66887c49f1b4ca8c8d9b",
+                    "evidence_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567580985"
+                  }
+                ]
+              },
+              {
+                "kind": "source_fact",
+                "text": "Make PGC 2026 even more special in PUBG: BATTLEGROUNDS!\n[p align=\"start\"]\n[p align=\"start\"]As the world's top teams prepare to compete for the title at PUBG Global Championship 2026 (PGC 2026), PUBG Fantasy, first introduced at PNC 2026, is back! Build your own dream roster and compete with players around the world for",
+                "citations": [
+                  {
+                    "evidence_id": "ev_18bc1964d0df61b56660",
+                    "evidence_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567575024"
+                  }
+                ]
+              },
+              {
+                "kind": "source_fact",
+                "text": "Make PGC 2026 even more special in PUBG: BATTLEGROUNDS!\n[p align=\"start\"]\n[p align=\"start\"]As the world's top teams prepare to compete for the title at PUBG Global Championship 2026 (PGC 2026), PUBG Fantasy, first introduced at PNC 2026, is back! Build your own dream roster and compete with players around the world for",
+                "citations": [
+                  {
+                    "evidence_id": "ev_7b0ffd3cb666ac49bf3f",
+                    "evidence_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567570472"
+                  }
+                ]
+              },
+              {
+                "kind": "source_fact",
+                "text": "Организаторы PUBG UNITED 2026 представили специальную кампанию для зрителей киберспортивного турнира по PUBG: Battlegrounds. В её рамках поклонники смогут получить внутриигровые награды, включая эксклюзивные скины и 1000 G-COIN, а количество зрителей трансляций будет влиять на спуск настоящего контейнера с припасами, у",
+                "citations": [
+                  {
+                    "evidence_id": "ev_d3545e95a5e9b24a09b6",
+                    "evidence_url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru%20-%20%D0%BE%D1%84%D0%B8%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F%20%D0%B3%D1%80%D1%83%D0%BF%D0%BF%D0%B0/1851095567567730"
+                  }
+                ]
+              },
+              {
+                "kind": "source_fact",
+                "text": "Make PGC 2026 even more special in PUBG: BATTLEGROUNDS!\n[p align=\"start\"]\n[p align=\"start\"]As the world's top teams prepare to compete for the title at PUBG Global Championship 2026 (PGC 2026), PUBG Fantasy, first introduced at PNC 2026, is back! Build your own dream roster and compete with players around the world for",
+                "citations": [
+                  {
+                    "evidence_id": "ev_dc9043a55d5701321a1b",
+                    "evidence_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567567499"
+                  }
+                ]
+              }
+            ]
+          },
+          "reason": "报告发布前强制回查原始证据。",
+          "started_at": "2026-12-07T07:35:12.573228Z",
+          "finished_at": "2026-12-07T07:35:12.574985Z",
+          "result": {
+            "tool_name": "verify_evidence",
+            "status": "success",
+            "data": {
+              "valid": true,
+              "checked_claims": 6,
+              "issues": [],
+              "meaning": "验证输入溯源与原文引句，不证明事实真实或推断/运营效果正确。"
+            },
+            "evidence": [],
+            "errors": [],
+            "notices": [
+              "验证输入溯源与原文引句，不证明事实真实或推断/运营效果正确。"
+            ]
+          }
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_06ab1384ff0fa1fc9063",
+          "evidence_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567583956",
+          "game_name": "PUBG",
+          "source_name": "Steam",
+          "source_type": "news",
+          "title": "PGC 2026: Survival Stage Day 5 is LIVE!",
+          "excerpt": "Make PGC 2026 even more special in PUBG: BATTLEGROUNDS!\n[p align=\"start\"]\n[p align=\"start\"]As the world's top teams prepare to compete for the title at PUBG Global Championship 2026 (PGC 2026), PUBG Fantasy, first introduced at PNC 2026, is back! Build your own dream roster and compete with players around the world for the top spot.\n[p align=\"start\"]\n[p align=\"start\"]Check out what's new for PGC 2026!\n[p align=\"start\"]\n[p align=\"start\"]Key Updates for PUBG Fantasy: PGC 2026\nPC and Console Support: PUBG Fantasy is now available on both PC and console.\nNine Game Days: PUBG Fantasy runs across nine Game Days, from the Qualifying Stage through the Grand Finals.\nExtended Roster Selection Period: Team selection now opens earlier, allowing players to select their roster for the next Game Day after the previous Game Day's scores have been updated.\nUpdated Event Pass Missions: The Event Pass feat",
+          "published_at": "2026-12-06T10:09:16Z",
+          "collected_at": "2026-12-07T06:22:21.515414Z",
+          "is_mock": false
+        },
+        {
+          "evidence_id": "ev_66887c49f1b4ca8c8d9b",
+          "evidence_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567580985",
+          "game_name": "PUBG",
+          "source_name": "Steam",
+          "source_type": "news",
+          "title": "PGC 2026: Survival Stage Day 4 is LIVE!",
+          "excerpt": "Make PGC 2026 even more special in PUBG: BATTLEGROUNDS!\n[p align=\"start\"]\n[p align=\"start\"]As the world's top teams prepare to compete for the title at PUBG Global Championship 2026 (PGC 2026), PUBG Fantasy, first introduced at PNC 2026, is back! Build your own dream roster and compete with players around the world for the top spot.\n[p align=\"start\"]\n[p align=\"start\"]Check out what's new for PGC 2026!\n[p align=\"start\"]\n[p align=\"start\"]Key Updates for PUBG Fantasy: PGC 2026\nPC and Console Support: PUBG Fantasy is now available on both PC and console.\nNine Game Days: PUBG Fantasy runs across nine Game Days, from the Qualifying Stage through the Grand Finals.\nExtended Roster Selection Period: Team selection now opens earlier, allowing players to select their roster for the next Game Day after the previous Game Day's scores have been updated.\nUpdated Event Pass Missions: The Event Pass feat",
+          "published_at": "2026-12-05T08:00:17Z",
+          "collected_at": "2026-12-06T08:39:20.338896Z",
+          "is_mock": false
+        },
+        {
+          "evidence_id": "ev_18bc1964d0df61b56660",
+          "evidence_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567575024",
+          "game_name": "PUBG",
+          "source_name": "Steam",
+          "source_type": "news",
+          "title": "PGC 2026: Survival Stage Day 3 is LIVE!",
+          "excerpt": "Make PGC 2026 even more special in PUBG: BATTLEGROUNDS!\n[p align=\"start\"]\n[p align=\"start\"]As the world's top teams prepare to compete for the title at PUBG Global Championship 2026 (PGC 2026), PUBG Fantasy, first introduced at PNC 2026, is back! Build your own dream roster and compete with players around the world for the top spot.\n[p align=\"start\"]\n[p align=\"start\"]Check out what's new for PGC 2026!\n[p align=\"start\"]\n[p align=\"start\"]Key Updates for PUBG Fantasy: PGC 2026\nPC and Console Support: PUBG Fantasy is now available on both PC and console.\nNine Game Days: PUBG Fantasy runs across nine Game Days, from the Qualifying Stage through the Grand Finals.\nExtended Roster Selection Period: Team selection now opens earlier, allowing players to select their roster for the next Game Day after the previous Game Day's scores have been updated.\nUpdated Event Pass Missions: The Event Pass feat",
+          "published_at": "2026-12-03T20:58:47Z",
+          "collected_at": "2026-12-06T08:39:20.338956Z",
+          "is_mock": false
+        },
+        {
+          "evidence_id": "ev_7b0ffd3cb666ac49bf3f",
+          "evidence_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567570472",
+          "game_name": "PUBG",
+          "source_name": "Steam",
+          "source_type": "news",
+          "title": "PGC 2026: Survival Stage Day 2 is LIVE!",
+          "excerpt": "Make PGC 2026 even more special in PUBG: BATTLEGROUNDS!\n[p align=\"start\"]\n[p align=\"start\"]As the world's top teams prepare to compete for the title at PUBG Global Championship 2026 (PGC 2026), PUBG Fantasy, first introduced at PNC 2026, is back! Build your own dream roster and compete with players around the world for the top spot.\n[p align=\"start\"]\n[p align=\"start\"]Check out what's new for PGC 2026!\n[p align=\"start\"]\n[p align=\"start\"]Key Updates for PUBG Fantasy: PGC 2026\nPC and Console Support: PUBG Fantasy is now available on both PC and console.\nNine Game Days: PUBG Fantasy runs across nine Game Days, from the Qualifying Stage through the Grand Finals.\nExtended Roster Selection Period: Team selection now opens earlier, allowing players to select their roster for the next Game Day after the previous Game Day's scores have been updated.\nUpdated Event Pass Missions: The Event Pass feat",
+          "published_at": "2026-12-02T21:59:08Z",
+          "collected_at": "2026-12-06T08:39:20.338995Z",
+          "is_mock": false
+        },
+        {
+          "evidence_id": "ev_d3545e95a5e9b24a09b6",
+          "evidence_url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru%20-%20%D0%BE%D1%84%D0%B8%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F%20%D0%B3%D1%80%D1%83%D0%BF%D0%BF%D0%B0/1851095567567730",
+          "game_name": "PUBG",
+          "source_name": "Steam",
+          "source_type": "news",
+          "title": "Настоящий аирдроп в Стамбуле, бесплатные скины и 1000 G-COIN - анонсирована кампания PUBG UNITED 2026",
+          "excerpt": "Организаторы PUBG UNITED 2026 представили специальную кампанию для зрителей киберспортивного турнира по PUBG: Battlegrounds. В её рамках поклонники смогут получить внутриигровые награды, включая эксклюзивные скины и 1000 G-COIN, а количество зрителей трансляций будет влиять на спуск настоящего контейнера с припасами, установленного в Стамбуле.\nГлавной особенностью кампании станет мероприятие PUBG UNITED DROP. Организаторы установят в Стамбуле настоящий аирдроп, который будет постепенно опускаться по мере достижения определённых показателей зрительской аудитории PUBG Global Championship 2026. Каждый новый этап спуска контейнера будет сопровождаться раскрытием промокодов на внутриигровые награды.\nСледить за происходящим можно будет на официальном YouTube-канале PUBG Esports. Промокоды также будут распространяться во время трансляций стримеров, участвующих в мероприятии. При подсчёте аудито",
+          "published_at": "2026-12-02T09:17:39Z",
+          "collected_at": "2026-12-06T08:39:20.339030Z",
+          "is_mock": false
+        },
+        {
+          "evidence_id": "ev_dc9043a55d5701321a1b",
+          "evidence_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567567499",
+          "game_name": "PUBG",
+          "source_name": "Steam",
+          "source_type": "news",
+          "title": "PGC 2026: Survival Stage Day 1 is LIVE!",
+          "excerpt": "Make PGC 2026 even more special in PUBG: BATTLEGROUNDS!\n[p align=\"start\"]\n[p align=\"start\"]As the world's top teams prepare to compete for the title at PUBG Global Championship 2026 (PGC 2026), PUBG Fantasy, first introduced at PNC 2026, is back! Build your own dream roster and compete with players around the world for the top spot.\n[p align=\"start\"]\n[p align=\"start\"]Check out what's new for PGC 2026!\n[p align=\"start\"]\n[p align=\"start\"]Key Updates for PUBG Fantasy: PGC 2026\nPC and Console Support: PUBG Fantasy is now available on both PC and console.\nNine Game Days: PUBG Fantasy runs across nine Game Days, from the Qualifying Stage through the Grand Finals.\nExtended Roster Selection Period: Team selection now opens earlier, allowing players to select their roster for the next Game Day after the previous Game Day's scores have been updated.\nUpdated Event Pass Missions: The Event Pass feat",
+          "published_at": "2026-12-02T08:35:16Z",
+          "collected_at": "2026-12-06T08:39:20.339067Z",
+          "is_mock": false
+        },
+        {
+          "evidence_id": "ev_b7115ed9df30be80f1b0",
+          "evidence_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567567218",
+          "game_name": "PUBG",
+          "source_name": "Steam",
+          "source_type": "news",
+          "title": "PUBG: BATTLEGROUNDS Weekly Bans Notice (11/23~11/29)",
+          "excerpt": "Read the full announcement here!",
+          "published_at": "2026-12-02T07:00:22Z",
+          "collected_at": "2026-12-06T08:39:20.339081Z",
+          "is_mock": false
+        },
+        {
+          "evidence_id": "ev_3282971659beb0f9b2bf",
+          "evidence_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567566955",
+          "game_name": "PUBG",
+          "source_name": "Steam",
+          "source_type": "news",
+          "title": "Special Drops - December 2026",
+          "excerpt": "Read the full announcement here!",
+          "published_at": "2026-12-02T05:00:16Z",
+          "collected_at": "2026-12-06T08:39:20.339094Z",
+          "is_mock": false
+        },
+        {
+          "evidence_id": "ev_e7345cff66e727cb3271",
+          "evidence_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460853004513",
+          "game_name": "PUBG",
+          "source_name": "Steam",
+          "source_type": "news",
+          "title": "Community Custom Games return on Saturday!",
+          "excerpt": "The next edition of PUBG Saturday Custom Games is happening this Saturday, December 5th at 20:00 CET, bringing the community together once again for custom matches, creator co-streams, and G-Coin giveaways.\nTune in live on Twitch:\nJoin the games, squad up with the community, and follow the broadcast for your chance to win rewards throughout the event.\nG-Coin Giveaways\nDuring this month’s event, players will have the chance to win:\nMain broadcast raffle\n10x 1,000 G-Coin codes\nCreator giveaways\n5x 500 G-Coin codes per participating co-streaming creator\nWhether you are jumping into the custom games or watching along with your favorite creators, there will be plenty of chances to get involved.\nKeep an eye on the official PUBG Discord, the Twitch broadcast, and participating creator channels for lobby details, event updates, and giveaway information.\nSee you on the Battlegrounds this Saturday",
+          "published_at": "2026-12-01T18:00:39Z",
+          "collected_at": "2026-12-06T08:39:20.339109Z",
+          "is_mock": false
+        },
+        {
+          "evidence_id": "ev_f69f55e571af2d2f7146",
+          "evidence_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460853002006",
+          "game_name": "PUBG",
+          "source_name": "Steam",
+          "source_type": "news",
+          "title": "Map Service Report - Update 44.2",
+          "excerpt": "Read the full announcement here!",
+          "published_at": "2026-12-01T06:00:03Z",
+          "collected_at": "2026-12-06T08:39:20.339122Z",
+          "is_mock": false
+        },
+        {
+          "evidence_id": "ev_ec84fcd072bc1dc35354",
+          "evidence_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460853002005",
+          "game_name": "PUBG",
+          "source_name": "Steam",
+          "source_type": "news",
+          "title": "December Store Update 2026",
+          "excerpt": "Read the full announcement here!",
+          "published_at": "2026-12-01T06:00:02Z",
+          "collected_at": "2026-12-06T08:39:20.339134Z",
+          "is_mock": false
+        }
+      ],
+      "report": {
+        "title": "PUBG · 7d 游戏情报",
+        "claims": [
+          {
+            "kind": "source_fact",
+            "text": "Make PGC 2026 even more special in PUBG: BATTLEGROUNDS!\n[p align=\"start\"]\n[p align=\"start\"]As the world's top teams prepare to compete for the title at PUBG Global Championship 2026 (PGC 2026), PUBG Fantasy, first introduced at PNC 2026, is back! Build your own dream roster and compete with players around the world for",
+            "citations": [
+              {
+                "evidence_id": "ev_06ab1384ff0fa1fc9063",
+                "evidence_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567583956"
+              }
+            ]
+          },
+          {
+            "kind": "source_fact",
+            "text": "Make PGC 2026 even more special in PUBG: BATTLEGROUNDS!\n[p align=\"start\"]\n[p align=\"start\"]As the world's top teams prepare to compete for the title at PUBG Global Championship 2026 (PGC 2026), PUBG Fantasy, first introduced at PNC 2026, is back! Build your own dream roster and compete with players around the world for",
+            "citations": [
+              {
+                "evidence_id": "ev_66887c49f1b4ca8c8d9b",
+                "evidence_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567580985"
+              }
+            ]
+          },
+          {
+            "kind": "source_fact",
+            "text": "Make PGC 2026 even more special in PUBG: BATTLEGROUNDS!\n[p align=\"start\"]\n[p align=\"start\"]As the world's top teams prepare to compete for the title at PUBG Global Championship 2026 (PGC 2026), PUBG Fantasy, first introduced at PNC 2026, is back! Build your own dream roster and compete with players around the world for",
+            "citations": [
+              {
+                "evidence_id": "ev_18bc1964d0df61b56660",
+                "evidence_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567575024"
+              }
+            ]
+          },
+          {
+            "kind": "source_fact",
+            "text": "Make PGC 2026 even more special in PUBG: BATTLEGROUNDS!\n[p align=\"start\"]\n[p align=\"start\"]As the world's top teams prepare to compete for the title at PUBG Global Championship 2026 (PGC 2026), PUBG Fantasy, first introduced at PNC 2026, is back! Build your own dream roster and compete with players around the world for",
+            "citations": [
+              {
+                "evidence_id": "ev_7b0ffd3cb666ac49bf3f",
+                "evidence_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567570472"
+              }
+            ]
+          },
+          {
+            "kind": "source_fact",
+            "text": "Организаторы PUBG UNITED 2026 представили специальную кампанию для зрителей киберспортивного турнира по PUBG: Battlegrounds. В её рамках поклонники смогут получить внутриигровые награды, включая эксклюзивные скины и 1000 G-COIN, а количество зрителей трансляций будет влиять на спуск настоящего контейнера с припасами, у",
+            "citations": [
+              {
+                "evidence_id": "ev_d3545e95a5e9b24a09b6",
+                "evidence_url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru%20-%20%D0%BE%D1%84%D0%B8%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F%20%D0%B3%D1%80%D1%83%D0%BF%D0%BF%D0%B0/1851095567567730"
+              }
+            ]
+          },
+          {
+            "kind": "source_fact",
+            "text": "Make PGC 2026 even more special in PUBG: BATTLEGROUNDS!\n[p align=\"start\"]\n[p align=\"start\"]As the world's top teams prepare to compete for the title at PUBG Global Championship 2026 (PGC 2026), PUBG Fantasy, first introduced at PNC 2026, is back! Build your own dream roster and compete with players around the world for",
+            "citations": [
+              {
+                "evidence_id": "ev_dc9043a55d5701321a1b",
+                "evidence_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567567499"
+              }
+            ]
+          }
+        ],
+        "limitations": [
+          "仅使用实际 SQLite 资料；资讯数不是玩家讨论量。原文说法未独立核验，推断与运营假设不能当作事实。",
+          "规则模式只引用工具原文并提出假设，没有伪装为模型推断。",
+          "没有真实社区评论；不能声称已识别真实玩家需求、抱怨或共识。",
+          "get_player_insights：数据不足。"
+        ]
+      },
+      "llm_calls": [],
+      "errors": [],
+      "notices": [
+        "仅使用实际 SQLite 资料；资讯数不是玩家讨论量。原文说法未独立核验，推断与运营假设不能当作事实。"
+      ],
+      "max_tool_calls": 8
+    }
+  ],
+  "browser": {
+    "startedAt": "2026-12-07T07:32:28.576Z",
+    "javascriptErrors": [],
+    "llmOptInOff": true,
+    "verificationCallVisible": true,
+    "operationalHypotheses": 3,
+    "evidenceLinks": 9,
+    "missingRealFeedbackDisclosed": true,
+    "unhandledExceptionCount": 0,
+    "finishedAt": "2026-12-07T07:32:31.897Z"
+  },
+  "database_sha256_before": "48c0edb62a8a4d80c47b874cc727f40c144aaf5e568f6e1f34b8c6c520576170",
+  "database_sha256_after": "48c0edb62a8a4d80c47b874cc727f40c144aaf5e568f6e1f34b8c6c520576170",
+  "validation_modes": [
+    "Actual SQLite tools with rules",
+    "Offline Mock LLM with actual temporary SQLite tools",
+    "Offline Mock LLM plus Mock tools"
+  ],
+  "live_agent_llm_verified": false,
+  "no_api_credentials_or_private_configuration_inspected": true,
+  "pytest": {
+    "passed": 638,
+    "seconds": 8.53,
+    "previous_scenarios_preserved": 601,
+    "new_agent_scenarios": 35,
+    "existing_page_scenarios_added": 2,
+    "command": ".venv/bin/python -B -m pytest -q -p no:cacheprovider --tb=short"
+  }
+}

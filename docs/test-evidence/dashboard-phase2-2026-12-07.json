@@ -1,0 +1,121 @@
+{
+  "startedAt": "2026-12-07T05:21:25.730Z",
+  "pages": [
+    {
+      "slug": "overview",
+      "title": "首页概览",
+      "passed": true
+    },
+    {
+      "slug": "news",
+      "title": "热点资讯列表",
+      "passed": true
+    },
+    {
+      "slug": "steam",
+      "title": "Steam 游戏动态",
+      "passed": true
+    },
+    {
+      "slug": "community",
+      "title": "社区讨论",
+      "passed": true
+    },
+    {
+      "slug": "collect",
+      "title": "采集管理",
+      "passed": true
+    },
+    {
+      "slug": "hotspots",
+      "title": "热点排行榜",
+      "passed": true
+    },
+    {
+      "slug": "trends",
+      "title": "热点趋势分析",
+      "passed": true
+    },
+    {
+      "slug": "insights",
+      "title": "玩家洞察",
+      "passed": true
+    },
+    {
+      "slug": "growth",
+      "title": "增长创意中心",
+      "passed": true
+    },
+    {
+      "slug": "hotspots",
+      "title": "热点排行榜",
+      "passed": true
+    },
+    {
+      "slug": "trends",
+      "title": "热点趋势分析",
+      "passed": true
+    },
+    {
+      "slug": "insights",
+      "title": "玩家洞察",
+      "passed": true
+    },
+    {
+      "slug": "overview",
+      "title": "首页概览",
+      "passed": true
+    }
+  ],
+  "javascriptErrors": [],
+  "credentialExposure": false,
+  "apiCalls": 0,
+  "growthTypes": [
+    {
+      "name": "内容运营",
+      "cards": 2
+    },
+    {
+      "name": "活动运营",
+      "cards": 2
+    },
+    {
+      "name": "用户增长",
+      "cards": 2
+    }
+  ],
+  "ruleModeClearlyLabelled": true,
+  "regenerated": true,
+  "refreshClearsGeneratedResult": true,
+  "mockGrowthLabel": true,
+  "rankShowsEvidence": true,
+  "rankRefresh": true,
+  "trendTitle": {
+    "axes": "资讯条数",
+    "traces": 3
+  },
+  "trendMockWarning": true,
+  "trendHeatDisclaimer": true,
+  "realInsightInsufficientData": true,
+  "mockInsightReady": true,
+  "overviewMetrics": [
+    "130",
+    "50",
+    "0",
+    "80",
+    "12/06 18:31"
+  ],
+  "finishedAt": "2026-12-07T05:21:30.655Z",
+  "validation_notes": [
+    "LLM success/failure payload rendering is covered with offline fixtures; no live model request was made in this browser run.",
+    "Steam/all collection buttons were not clicked again in this browser run; existing automated button coverage remains."
+  ],
+  "pytest": {
+    "passed": 484,
+    "failed": 0,
+    "skipped": 0,
+    "duration_seconds": 7.05
+  },
+  "database_sha256": "9bc56046e0d22887e96a26e75af1a63c0717e381ef655b23a071bdcbfbfddfa0",
+  "database_unchanged": true
+}

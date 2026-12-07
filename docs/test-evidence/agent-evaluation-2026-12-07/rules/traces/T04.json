@@ -1,0 +1,781 @@
+{
+  "task_id": "T04",
+  "run_mode": "rules",
+  "fixture_profile": "standard",
+  "fixture_hash": "ded9216b665ec1aee4ba93d0c60456d0b2dad08a0edbaa0e833f63ace3a638c4",
+  "synthetic_source_data": true,
+  "actual_agent_result": {
+    "status": "success",
+    "mode": "rules",
+    "user_task": "查找 Apex Legends 最近一周游戏动态。",
+    "plan": {
+      "user_task": "查找 Apex Legends 最近一周游戏动态。",
+      "game_name": "Apex Legends",
+      "window": "7d",
+      "as_of": "2026-12-07T12:00:00Z",
+      "goals": [
+        "综合情报报告"
+      ],
+      "topic_category": null,
+      "suggestion_count": 3,
+      "idea_type": "全部",
+      "planned_tools": [
+        "search_game_news",
+        "get_hotspots",
+        "analyze_trends",
+        "get_player_insights",
+        "verify_evidence"
+      ],
+      "assumptions": []
+    },
+    "calls": [
+      {
+        "index": 1,
+        "tool_name": "search_game_news",
+        "arguments": {
+          "game_name": "Apex Legends",
+          "window": "7d",
+          "limit": 12,
+          "keyword": null,
+          "topic_category": null
+        },
+        "reason": "根据任务目标与已有执行结果查询实际资料。",
+        "started_at": "2026-12-07T08:27:18.208341Z",
+        "finished_at": "2026-12-07T08:27:18.211919Z",
+        "result": {
+          "tool_name": "search_game_news",
+          "status": "success",
+          "data": {
+            "items": [
+              {
+                "title": "Apex Legends limited-time event rewards",
+                "evidence_id": "ev_36dfb8e50a3381891fe7",
+                "category": "游戏活动",
+                "relevance": {
+                  "category": "游戏活动",
+                  "score": 90.0,
+                  "confidence": 0.85,
+                  "status": "relevant",
+                  "reasons": [
+                    "游戏身份与原文行动/对象上下文相互支持，而非单个关键词命中。",
+                    "原文明确提及目标游戏。"
+                  ],
+                  "evidence_spans": [
+                    "Apex Legends limited-time event rewards",
+                    "apex legends event rewards support a new gameplay mode",
+                    "teams can play event matches and review the schedule."
+                  ],
+                  "notice": "规则置信度未经人工标注集校准；相关性不证明事实或玩家需求。"
+                }
+              },
+              {
+                "title": "Apex Legends Patch 7.42 Update",
+                "evidence_id": "ev_6abbf427a8dadc27986b",
+                "category": "版本更新",
+                "relevance": {
+                  "category": "游戏版本更新",
+                  "score": 90.0,
+                  "confidence": 0.85,
+                  "status": "relevant",
+                  "reasons": [
+                    "游戏身份与原文行动/对象上下文相互支持，而非单个关键词命中。",
+                    "原文明确提及目标游戏。"
+                  ],
+                  "evidence_spans": [
+                    "Apex Legends Patch 7.42 Update",
+                    "ranked matches receive gameplay balance changes to maps and weapons."
+                  ],
+                  "notice": "规则置信度未经人工标注集校准；相关性不证明事实或玩家需求。"
+                }
+              },
+              {
+                "title": "Apex Legends Patch 7.42 Update",
+                "evidence_id": "ev_2cd63ad400de851ba4e8",
+                "category": "版本更新",
+                "relevance": {
+                  "category": "游戏版本更新",
+                  "score": 90.0,
+                  "confidence": 0.85,
+                  "status": "relevant",
+                  "reasons": [
+                    "游戏身份与原文行动/对象上下文相互支持，而非单个关键词命中。",
+                    "原文明确提及目标游戏。"
+                  ],
+                  "evidence_spans": [
+                    "Apex Legends Patch 7.42 Update",
+                    "ranked matches receive gameplay balance changes to maps and weapons."
+                  ],
+                  "notice": "规则置信度未经人工标注集校准；相关性不证明事实或玩家需求。"
+                }
+              }
+            ],
+            "matched_count": 3,
+            "truncated": false
+          },
+          "evidence": [
+            {
+              "evidence_id": "ev_36dfb8e50a3381891fe7",
+              "evidence_url": "https://fixture-1.invalid/apex-legends/event",
+              "game_name": "Apex Legends",
+              "source_name": "Synthetic publisher 1",
+              "source_type": "news",
+              "title": "Apex Legends limited-time event rewards",
+              "excerpt": "Apex Legends event rewards support a new gameplay mode. Teams can play event matches and review the schedule.",
+              "published_at": "2026-12-07T11:00:00Z",
+              "collected_at": "2026-12-07T11:40:00Z",
+              "is_mock": false
+            },
+            {
+              "evidence_id": "ev_6abbf427a8dadc27986b",
+              "evidence_url": "https://fixture-2.invalid/apex-legends/patch742",
+              "game_name": "Apex Legends",
+              "source_name": "Synthetic publisher 2",
+              "source_type": "news",
+              "title": "Apex Legends Patch 7.42 Update",
+              "excerpt": "Apex Legends patch 7.42 fixes matchmaking crashes. Ranked matches receive gameplay balance changes to maps and weapons.",
+              "published_at": "2026-12-07T10:00:00Z",
+              "collected_at": "2026-12-07T11:30:00Z",
+              "is_mock": false
+            },
+            {
+              "evidence_id": "ev_2cd63ad400de851ba4e8",
+              "evidence_url": "https://fixture-1.invalid/apex-legends/patch742",
+              "game_name": "Apex Legends",
+              "source_name": "Synthetic publisher 1",
+              "source_type": "news",
+              "title": "Apex Legends Patch 7.42 Update",
+              "excerpt": "Apex Legends patch 7.42 fixes matchmaking crashes. Ranked matches receive gameplay balance changes to maps and weapons.",
+              "published_at": "2026-12-07T09:00:00Z",
+              "collected_at": "2026-12-07T11:30:00Z",
+              "is_mock": false
+            }
+          ],
+          "errors": [],
+          "notices": [
+            "真实 SQLite 资讯样本；明确低相关记录仅从本结果排除，未删除原文。",
+            "未返回全部记录或查询截断时，不能据此判断完整网络覆盖。"
+          ]
+        }
+      },
+      {
+        "index": 2,
+        "tool_name": "get_hotspots",
+        "arguments": {
+          "game_name": "Apex Legends",
+          "window": "7d",
+          "limit": 12,
+          "keyword": null,
+          "topic_category": null
+        },
+        "reason": "根据任务目标与已有执行结果查询实际资料。",
+        "started_at": "2026-12-07T08:27:18.211927Z",
+        "finished_at": "2026-12-07T08:27:18.215682Z",
+        "result": {
+          "tool_name": "get_hotspots",
+          "status": "success",
+          "data": {
+            "hotspots": [
+              {
+                "hotspot_id": "f9260ec6e8916829e003",
+                "title": "Apex Legends Patch 7.42 Update",
+                "category": "版本更新",
+                "news_count": 2,
+                "source_count": 2,
+                "review_required": false,
+                "reviewed_score": {
+                  "version": "evidence_v2",
+                  "reliability_score": null,
+                  "trend_score": null,
+                  "consistency_score": null,
+                  "relevance_score": 89.5,
+                  "composite_score": null,
+                  "information_value_score": null,
+                  "player_heat_score": null,
+                  "information_evidence_coverage": 0.2667,
+                  "missing_metrics": [
+                    "R",
+                    "T",
+                    "C"
+                  ],
+                  "evidence": {
+                    "R": "证据不足：至少一个来源没有明确评级，不自动给 Steam 或聚合转载高分。",
+                    "T": "热度证据不足：需要每条关联记录在所选窗口内至少三个同口径真实互动快照，覆盖至少半个窗口且观测不早于发布；不使用新闻条数或单次累计互动数推算。",
+                    "C": "证据不足：不足两个独立候选来源单元；单一来源或完全转载不等于观点不一致。",
+                    "G": "逐条计算后等权平均：已知游戏25 + 原文明确提及游戏15 + 非其他主题的规则置信值×35 + 玩家相关操作主题词种类min(k,3)/3×25；不因新闻数或AppID加满分。本组各项均值=[25.0, 15.0, 24.5, 25.0]。该规则未校准，不是玩家需求测量；聚合条数不增加分值。",
+                    "S": "S=αR+βT+γC+δG；正权重维度有缺失则为空，不填零、不重分配权重。",
+                    "information": "信息价值=(αR+γC+δG)/(α+γ+δ)，仅全部正权重信息维度可用时计算。"
+                  },
+                  "weights": {
+                    "alpha": 0.3,
+                    "beta": 0.25,
+                    "gamma": 0.25,
+                    "delta": 0.2
+                  },
+                  "heat_notice": "暂无真实热度数据",
+                  "score_notice": "信息价值评分证据不足；只展示已知维度，不生成伪完整分数。"
+                },
+                "evidence_ids": [
+                  "ev_2cd63ad400de851ba4e8",
+                  "ev_6abbf427a8dadc27986b"
+                ]
+              },
+              {
+                "hotspot_id": "acdf8299ccb3b77344f8",
+                "title": "Apex Legends limited-time event rewards",
+                "category": "游戏活动",
+                "news_count": 1,
+                "source_count": 1,
+                "review_required": false,
+                "reviewed_score": {
+                  "version": "evidence_v2",
+                  "reliability_score": null,
+                  "trend_score": null,
+                  "consistency_score": null,
+                  "relevance_score": 81.58,
+                  "composite_score": null,
+                  "information_value_score": null,
+                  "player_heat_score": null,
+                  "information_evidence_coverage": 0.2667,
+                  "missing_metrics": [
+                    "R",
+                    "T",
+                    "C"
+                  ],
+                  "evidence": {
+                    "R": "证据不足：至少一个来源没有明确评级，不自动给 Steam 或聚合转载高分。",
+                    "T": "热度证据不足：需要每条关联记录在所选窗口内至少三个同口径真实互动快照，覆盖至少半个窗口且观测不早于发布；不使用新闻条数或单次累计互动数推算。",
+                    "C": "证据不足：不足两个独立候选来源单元；单一来源或完全转载不等于观点不一致。",
+                    "G": "逐条计算后等权平均：已知游戏25 + 原文明确提及游戏15 + 非其他主题的规则置信值×35 + 玩家相关操作主题词种类min(k,3)/3×25；不因新闻数或AppID加满分。本组各项均值=[25.0, 15.0, 33.25, 8.33]。该规则未校准，不是玩家需求测量；聚合条数不增加分值。",
+                    "S": "S=αR+βT+γC+δG；正权重维度有缺失则为空，不填零、不重分配权重。",
+                    "information": "信息价值=(αR+γC+δG)/(α+γ+δ)，仅全部正权重信息维度可用时计算。"
+                  },
+                  "weights": {
+                    "alpha": 0.3,
+                    "beta": 0.25,
+                    "gamma": 0.25,
+                    "delta": 0.2
+                  },
+                  "heat_notice": "暂无真实热度数据",
+                  "score_notice": "信息价值评分证据不足；只展示已知维度，不生成伪完整分数。"
+                },
+                "evidence_ids": [
+                  "ev_36dfb8e50a3381891fe7"
+                ]
+              },
+              {
+                "hotspot_id": "2c3583f3f2c98882e7e9",
+                "title": "Apex Legends community feedback",
+                "category": "玩家反馈",
+                "news_count": 1,
+                "source_count": 1,
+                "review_required": false,
+                "reviewed_score": {
+                  "version": "evidence_v2",
+                  "reliability_score": null,
+                  "trend_score": null,
+                  "consistency_score": null,
+                  "relevance_score": 78.08,
+                  "composite_score": null,
+                  "information_value_score": null,
+                  "player_heat_score": null,
+                  "information_evidence_coverage": 0.2667,
+                  "missing_metrics": [
+                    "R",
+                    "T",
+                    "C"
+                  ],
+                  "evidence": {
+                    "R": "证据不足：至少一个来源没有明确评级，不自动给 Steam 或聚合转载高分。",
+                    "T": "热度证据不足：需要每条关联记录在所选窗口内至少三个同口径真实互动快照，覆盖至少半个窗口且观测不早于发布；不使用新闻条数或单次累计互动数推算。",
+                    "C": "证据不足：不足两个独立候选来源单元；单一来源或完全转载不等于观点不一致。",
+                    "G": "逐条计算后等权平均：已知游戏25 + 原文明确提及游戏15 + 非其他主题的规则置信值×35 + 玩家相关操作主题词种类min(k,3)/3×25；不因新闻数或AppID加满分。本组各项均值=[25.0, 15.0, 29.75, 8.33]。该规则未校准，不是玩家需求测量；聚合条数不增加分值。",
+                    "S": "S=αR+βT+γC+δG；正权重维度有缺失则为空，不填零、不重分配权重。",
+                    "information": "信息价值=(αR+γC+δG)/(α+γ+δ)，仅全部正权重信息维度可用时计算。"
+                  },
+                  "weights": {
+                    "alpha": 0.3,
+                    "beta": 0.25,
+                    "gamma": 0.25,
+                    "delta": 0.2
+                  },
+                  "heat_notice": "暂无真实热度数据",
+                  "score_notice": "信息价值评分证据不足；只展示已知维度，不生成伪完整分数。"
+                },
+                "evidence_ids": [
+                  "ev_5d249da32a355f13daca"
+                ]
+              },
+              {
+                "hotspot_id": "3fc299302e74fa4b6118",
+                "title": "Apex Legends community feedback",
+                "category": "玩家反馈",
+                "news_count": 1,
+                "source_count": 1,
+                "review_required": false,
+                "reviewed_score": {
+                  "version": "evidence_v2",
+                  "reliability_score": null,
+                  "trend_score": null,
+                  "consistency_score": null,
+                  "relevance_score": 72.83,
+                  "composite_score": null,
+                  "information_value_score": null,
+                  "player_heat_score": null,
+                  "information_evidence_coverage": 0.2667,
+                  "missing_metrics": [
+                    "R",
+                    "T",
+                    "C"
+                  ],
+                  "evidence": {
+                    "R": "证据不足：至少一个来源没有明确评级，不自动给 Steam 或聚合转载高分。",
+                    "T": "热度证据不足：需要每条关联记录在所选窗口内至少三个同口径真实互动快照，覆盖至少半个窗口且观测不早于发布；不使用新闻条数或单次累计互动数推算。",
+                    "C": "证据不足：不足两个独立候选来源单元；单一来源或完全转载不等于观点不一致。",
+                    "G": "逐条计算后等权平均：已知游戏25 + 原文明确提及游戏15 + 非其他主题的规则置信值×35 + 玩家相关操作主题词种类min(k,3)/3×25；不因新闻数或AppID加满分。本组各项均值=[25.0, 15.0, 24.5, 8.33]。该规则未校准，不是玩家需求测量；聚合条数不增加分值。",
+                    "S": "S=αR+βT+γC+δG；正权重维度有缺失则为空，不填零、不重分配权重。",
+                    "information": "信息价值=(αR+γC+δG)/(α+γ+δ)，仅全部正权重信息维度可用时计算。"
+                  },
+                  "weights": {
+                    "alpha": 0.3,
+                    "beta": 0.25,
+                    "gamma": 0.25,
+                    "delta": 0.2
+                  },
+                  "heat_notice": "暂无真实热度数据",
+                  "score_notice": "信息价值评分证据不足；只展示已知维度，不生成伪完整分数。"
+                },
+                "evidence_ids": [
+                  "ev_01b3f48c46ea536e43c1"
+                ]
+              }
+            ],
+            "input_count": 5,
+            "excluded_count": 0
+          },
+          "evidence": [
+            {
+              "evidence_id": "ev_2cd63ad400de851ba4e8",
+              "evidence_url": "https://fixture-1.invalid/apex-legends/patch742",
+              "game_name": "Apex Legends",
+              "source_name": "Synthetic publisher 1",
+              "source_type": "news",
+              "title": "Apex Legends Patch 7.42 Update",
+              "excerpt": "Apex Legends patch 7.42 fixes matchmaking crashes. Ranked matches receive gameplay balance changes to maps and weapons.",
+              "published_at": "2026-12-07T09:00:00Z",
+              "collected_at": "2026-12-07T11:30:00Z",
+              "is_mock": false
+            },
+            {
+              "evidence_id": "ev_6abbf427a8dadc27986b",
+              "evidence_url": "https://fixture-2.invalid/apex-legends/patch742",
+              "game_name": "Apex Legends",
+              "source_name": "Synthetic publisher 2",
+              "source_type": "news",
+              "title": "Apex Legends Patch 7.42 Update",
+              "excerpt": "Apex Legends patch 7.42 fixes matchmaking crashes. Ranked matches receive gameplay balance changes to maps and weapons.",
+              "published_at": "2026-12-07T10:00:00Z",
+              "collected_at": "2026-12-07T11:30:00Z",
+              "is_mock": false
+            },
+            {
+              "evidence_id": "ev_36dfb8e50a3381891fe7",
+              "evidence_url": "https://fixture-1.invalid/apex-legends/event",
+              "game_name": "Apex Legends",
+              "source_name": "Synthetic publisher 1",
+              "source_type": "news",
+              "title": "Apex Legends limited-time event rewards",
+              "excerpt": "Apex Legends event rewards support a new gameplay mode. Teams can play event matches and review the schedule.",
+              "published_at": "2026-12-07T11:00:00Z",
+              "collected_at": "2026-12-07T11:40:00Z",
+              "is_mock": false
+            },
+            {
+              "evidence_id": "ev_5d249da32a355f13daca",
+              "evidence_url": "https://feedback.invalid/apex-legends/0",
+              "game_name": "Apex Legends",
+              "source_name": "Synthetic real-contract comments",
+              "source_type": "community",
+              "title": "Apex Legends community feedback",
+              "excerpt": "匹配等待太长，希望增加排队进度提示。",
+              "published_at": "2026-12-07T11:00:00Z",
+              "collected_at": "2026-12-07T11:50:00Z",
+              "is_mock": false
+            },
+            {
+              "evidence_id": "ev_01b3f48c46ea536e43c1",
+              "evidence_url": "https://feedback.invalid/apex-legends/1",
+              "game_name": "Apex Legends",
+              "source_name": "Synthetic real-contract comments",
+              "source_type": "community",
+              "title": "Apex Legends community feedback",
+              "excerpt": "新版本匹配正常，暂时没有其他建议。",
+              "published_at": "2026-12-07T11:00:00Z",
+              "collected_at": "2026-12-07T11:50:00Z",
+              "is_mock": false
+            }
+          ],
+          "errors": [],
+          "notices": [
+            "资讯发布数量和来源数量不是玩家讨论量。",
+            "没有真实、同口径的时间序列互动快照时，trend_score=null，热点仅为资讯线索，不构成玩家热度排名。",
+            "模拟数据与真实数据分别计分和排序；模拟互动指标不用于真实热点结论。",
+            "publication_* 仅描述已采集资讯发布量变化，不是完整媒体覆盖、玩家热度或观测连续性证明。",
+            "本轮榜单使用 reviewed_score/evidence_v2；原顶层评分只为旧接口兼容保留，不能解读为当前完整评分。",
+            "关联资讯数不是玩家讨论数；证据不足的评分保持未知。"
+          ]
+        }
+      },
+      {
+        "index": 3,
+        "tool_name": "analyze_trends",
+        "arguments": {
+          "game_name": "Apex Legends",
+          "window": "7d",
+          "limit": 12,
+          "keyword": null,
+          "topic_category": null
+        },
+        "reason": "根据任务目标与已有执行结果查询实际资料。",
+        "started_at": "2026-12-07T08:27:18.215689Z",
+        "finished_at": "2026-12-07T08:27:18.216201Z",
+        "result": {
+          "tool_name": "analyze_trends",
+          "status": "success",
+          "data": {
+            "series": [
+              {
+                "bucket": "2026-12-07T00:00:00+08:00",
+                "publication_count": 3
+              }
+            ],
+            "publication_count": 3,
+            "evidence_sample_count": 3,
+            "truncated": false,
+            "metric": "资讯发布数量"
+          },
+          "evidence": [
+            {
+              "evidence_id": "ev_36dfb8e50a3381891fe7",
+              "evidence_url": "https://fixture-1.invalid/apex-legends/event",
+              "game_name": "Apex Legends",
+              "source_name": "Synthetic publisher 1",
+              "source_type": "news",
+              "title": "Apex Legends limited-time event rewards",
+              "excerpt": "Apex Legends event rewards support a new gameplay mode. Teams can play event matches and review the schedule.",
+              "published_at": "2026-12-07T11:00:00Z",
+              "collected_at": "2026-12-07T11:40:00Z",
+              "is_mock": false
+            },
+            {
+              "evidence_id": "ev_6abbf427a8dadc27986b",
+              "evidence_url": "https://fixture-2.invalid/apex-legends/patch742",
+              "game_name": "Apex Legends",
+              "source_name": "Synthetic publisher 2",
+              "source_type": "news",
+              "title": "Apex Legends Patch 7.42 Update",
+              "excerpt": "Apex Legends patch 7.42 fixes matchmaking crashes. Ranked matches receive gameplay balance changes to maps and weapons.",
+              "published_at": "2026-12-07T10:00:00Z",
+              "collected_at": "2026-12-07T11:30:00Z",
+              "is_mock": false
+            },
+            {
+              "evidence_id": "ev_2cd63ad400de851ba4e8",
+              "evidence_url": "https://fixture-1.invalid/apex-legends/patch742",
+              "game_name": "Apex Legends",
+              "source_name": "Synthetic publisher 1",
+              "source_type": "news",
+              "title": "Apex Legends Patch 7.42 Update",
+              "excerpt": "Apex Legends patch 7.42 fixes matchmaking crashes. Ranked matches receive gameplay balance changes to maps and weapons.",
+              "published_at": "2026-12-07T09:00:00Z",
+              "collected_at": "2026-12-07T11:30:00Z",
+              "is_mock": false
+            }
+          ],
+          "errors": [],
+          "notices": [
+            "仅为 SQLite 已采集资讯发布数量，不是玩家热度或讨论量；不能推断库外趋势。",
+            "来源引文只返回有上限的样本，不能用样本证明全网统计。"
+          ]
+        }
+      },
+      {
+        "index": 4,
+        "tool_name": "get_player_insights",
+        "arguments": {
+          "game_name": "Apex Legends",
+          "window": "7d",
+          "limit": 12,
+          "keyword": null,
+          "topic_category": null
+        },
+        "reason": "根据任务目标与已有执行结果查询实际资料。",
+        "started_at": "2026-12-07T08:27:18.216206Z",
+        "finished_at": "2026-12-07T08:27:18.216447Z",
+        "result": {
+          "tool_name": "get_player_insights",
+          "status": "success",
+          "data": {
+            "comments": [
+              {
+                "evidence_id": "ev_5d249da32a355f13daca",
+                "quote": "匹配等待太长，希望增加排队进度提示。",
+                "stored_topic": "玩家反馈",
+                "stored_sentiment": "negative"
+              },
+              {
+                "evidence_id": "ev_01b3f48c46ea536e43c1",
+                "quote": "新版本匹配正常，暂时没有其他建议。",
+                "stored_topic": "玩家反馈",
+                "stored_sentiment": "neutral"
+              }
+            ],
+            "sample_count": 2,
+            "analysis_level": "raw_feedback_evidence"
+          },
+          "evidence": [
+            {
+              "evidence_id": "ev_5d249da32a355f13daca",
+              "evidence_url": "https://feedback.invalid/apex-legends/0",
+              "game_name": "Apex Legends",
+              "source_name": "Synthetic real-contract comments",
+              "source_type": "community",
+              "title": "Apex Legends community feedback",
+              "excerpt": "匹配等待太长，希望增加排队进度提示。",
+              "published_at": "2026-12-07T11:00:00Z",
+              "collected_at": "2026-12-07T11:50:00Z",
+              "is_mock": false
+            },
+            {
+              "evidence_id": "ev_01b3f48c46ea536e43c1",
+              "evidence_url": "https://feedback.invalid/apex-legends/1",
+              "game_name": "Apex Legends",
+              "source_name": "Synthetic real-contract comments",
+              "source_type": "community",
+              "title": "Apex Legends community feedback",
+              "excerpt": "新版本匹配正常，暂时没有其他建议。",
+              "published_at": "2026-12-07T11:00:00Z",
+              "collected_at": "2026-12-07T11:50:00Z",
+              "is_mock": false
+            }
+          ],
+          "errors": [],
+          "notices": [
+            "返回真实原始评论及已有标签，未伪装成已持久化的 LLM 洞察；语义推断由 Agent 明确标记。",
+            "评论样本不等于独立玩家人数或总体需求；没有真实评论时不会用新闻/模拟数据替代。",
+            "已按任务范围读取实际评论。"
+          ]
+        }
+      },
+      {
+        "index": 5,
+        "tool_name": "verify_evidence",
+        "arguments": {
+          "claims": [
+            {
+              "kind": "source_fact",
+              "text": "Apex Legends event rewards support a new gameplay mode. Teams can play event matches and review the schedule.",
+              "citations": [
+                {
+                  "evidence_id": "ev_36dfb8e50a3381891fe7",
+                  "evidence_url": "https://fixture-1.invalid/apex-legends/event"
+                }
+              ]
+            },
+            {
+              "kind": "source_fact",
+              "text": "Apex Legends patch 7.42 fixes matchmaking crashes. Ranked matches receive gameplay balance changes to maps and weapons.",
+              "citations": [
+                {
+                  "evidence_id": "ev_6abbf427a8dadc27986b",
+                  "evidence_url": "https://fixture-2.invalid/apex-legends/patch742"
+                }
+              ]
+            },
+            {
+              "kind": "source_fact",
+              "text": "Apex Legends patch 7.42 fixes matchmaking crashes. Ranked matches receive gameplay balance changes to maps and weapons.",
+              "citations": [
+                {
+                  "evidence_id": "ev_2cd63ad400de851ba4e8",
+                  "evidence_url": "https://fixture-1.invalid/apex-legends/patch742"
+                }
+              ]
+            },
+            {
+              "kind": "source_fact",
+              "text": "匹配等待太长，希望增加排队进度提示。",
+              "citations": [
+                {
+                  "evidence_id": "ev_5d249da32a355f13daca",
+                  "evidence_url": "https://feedback.invalid/apex-legends/0"
+                }
+              ]
+            },
+            {
+              "kind": "source_fact",
+              "text": "新版本匹配正常，暂时没有其他建议。",
+              "citations": [
+                {
+                  "evidence_id": "ev_01b3f48c46ea536e43c1",
+                  "evidence_url": "https://feedback.invalid/apex-legends/1"
+                }
+              ]
+            }
+          ]
+        },
+        "reason": "报告发布前强制回查原始证据。",
+        "started_at": "2026-12-07T08:27:18.216511Z",
+        "finished_at": "2026-12-07T08:27:18.217194Z",
+        "result": {
+          "tool_name": "verify_evidence",
+          "status": "success",
+          "data": {
+            "valid": true,
+            "checked_claims": 5,
+            "issues": [],
+            "meaning": "验证输入溯源与原文引句，不证明事实真实或推断/运营效果正确。"
+          },
+          "evidence": [],
+          "errors": [],
+          "notices": [
+            "验证输入溯源与原文引句，不证明事实真实或推断/运营效果正确。"
+          ]
+        }
+      }
+    ],
+    "evidence": [
+      {
+        "evidence_id": "ev_36dfb8e50a3381891fe7",
+        "evidence_url": "https://fixture-1.invalid/apex-legends/event",
+        "game_name": "Apex Legends",
+        "source_name": "Synthetic publisher 1",
+        "source_type": "news",
+        "title": "Apex Legends limited-time event rewards",
+        "excerpt": "Apex Legends event rewards support a new gameplay mode. Teams can play event matches and review the schedule.",
+        "published_at": "2026-12-07T11:00:00Z",
+        "collected_at": "2026-12-07T11:40:00Z",
+        "is_mock": false
+      },
+      {
+        "evidence_id": "ev_6abbf427a8dadc27986b",
+        "evidence_url": "https://fixture-2.invalid/apex-legends/patch742",
+        "game_name": "Apex Legends",
+        "source_name": "Synthetic publisher 2",
+        "source_type": "news",
+        "title": "Apex Legends Patch 7.42 Update",
+        "excerpt": "Apex Legends patch 7.42 fixes matchmaking crashes. Ranked matches receive gameplay balance changes to maps and weapons.",
+        "published_at": "2026-12-07T10:00:00Z",
+        "collected_at": "2026-12-07T11:30:00Z",
+        "is_mock": false
+      },
+      {
+        "evidence_id": "ev_2cd63ad400de851ba4e8",
+        "evidence_url": "https://fixture-1.invalid/apex-legends/patch742",
+        "game_name": "Apex Legends",
+        "source_name": "Synthetic publisher 1",
+        "source_type": "news",
+        "title": "Apex Legends Patch 7.42 Update",
+        "excerpt": "Apex Legends patch 7.42 fixes matchmaking crashes. Ranked matches receive gameplay balance changes to maps and weapons.",
+        "published_at": "2026-12-07T09:00:00Z",
+        "collected_at": "2026-12-07T11:30:00Z",
+        "is_mock": false
+      },
+      {
+        "evidence_id": "ev_5d249da32a355f13daca",
+        "evidence_url": "https://feedback.invalid/apex-legends/0",
+        "game_name": "Apex Legends",
+        "source_name": "Synthetic real-contract comments",
+        "source_type": "community",
+        "title": "Apex Legends community feedback",
+        "excerpt": "匹配等待太长，希望增加排队进度提示。",
+        "published_at": "2026-12-07T11:00:00Z",
+        "collected_at": "2026-12-07T11:50:00Z",
+        "is_mock": false
+      },
+      {
+        "evidence_id": "ev_01b3f48c46ea536e43c1",
+        "evidence_url": "https://feedback.invalid/apex-legends/1",
+        "game_name": "Apex Legends",
+        "source_name": "Synthetic real-contract comments",
+        "source_type": "community",
+        "title": "Apex Legends community feedback",
+        "excerpt": "新版本匹配正常，暂时没有其他建议。",
+        "published_at": "2026-12-07T11:00:00Z",
+        "collected_at": "2026-12-07T11:50:00Z",
+        "is_mock": false
+      }
+    ],
+    "report": {
+      "title": "Apex Legends · 7d 游戏情报",
+      "claims": [
+        {
+          "kind": "source_fact",
+          "text": "Apex Legends event rewards support a new gameplay mode. Teams can play event matches and review the schedule.",
+          "citations": [
+            {
+              "evidence_id": "ev_36dfb8e50a3381891fe7",
+              "evidence_url": "https://fixture-1.invalid/apex-legends/event"
+            }
+          ]
+        },
+        {
+          "kind": "source_fact",
+          "text": "Apex Legends patch 7.42 fixes matchmaking crashes. Ranked matches receive gameplay balance changes to maps and weapons.",
+          "citations": [
+            {
+              "evidence_id": "ev_6abbf427a8dadc27986b",
+              "evidence_url": "https://fixture-2.invalid/apex-legends/patch742"
+            }
+          ]
+        },
+        {
+          "kind": "source_fact",
+          "text": "Apex Legends patch 7.42 fixes matchmaking crashes. Ranked matches receive gameplay balance changes to maps and weapons.",
+          "citations": [
+            {
+              "evidence_id": "ev_2cd63ad400de851ba4e8",
+              "evidence_url": "https://fixture-1.invalid/apex-legends/patch742"
+            }
+          ]
+        },
+        {
+          "kind": "source_fact",
+          "text": "匹配等待太长，希望增加排队进度提示。",
+          "citations": [
+            {
+              "evidence_id": "ev_5d249da32a355f13daca",
+              "evidence_url": "https://feedback.invalid/apex-legends/0"
+            }
+          ]
+        },
+        {
+          "kind": "source_fact",
+          "text": "新版本匹配正常，暂时没有其他建议。",
+          "citations": [
+            {
+              "evidence_id": "ev_01b3f48c46ea536e43c1",
+              "evidence_url": "https://feedback.invalid/apex-legends/1"
+            }
+          ]
+        }
+      ],
+      "limitations": [
+        "仅使用实际 SQLite 资料；资讯数不是玩家讨论量。原文说法未独立核验，推断与运营假设不能当作事实。",
+        "规则模式只引用工具原文并提出假设，没有伪装为模型推断。"
+      ]
+    },
+    "llm_calls": [],
+    "errors": [],
+    "notices": [
+      "仅使用实际 SQLite 资料；资讯数不是玩家讨论量。原文说法未独立核验，推断与运营假设不能当作事实。"
+    ],
+    "max_tool_calls": 8
+  },
+  "decision_completions": [],
+  "sdk_requests": [],
+  "metrics": {
+    "elapsed_seconds": 0.026328,
+    "llm_requests": 0,
+    "tokens": null
+  }
+}
